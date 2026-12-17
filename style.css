@@ -406,3 +406,6 @@ details p, details li { font-size: .93rem; }
   .step:nth-child(even) .shot { order: 2; }
   .step:nth-child(even) .step-body { order: 1; text-align: end; }
 }
+
+.page-head { background: var(--navy-900); color: var(--on-navy); padding-block: 34px 38px; }
+.page-head h1 { margin: 0; font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1.2; }

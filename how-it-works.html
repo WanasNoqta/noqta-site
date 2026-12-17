@@ -6,6 +6,9 @@
 <title>كيف يعمل · نقطة</title>
 <meta name="description" content="كيف يعمل — نقطة، تطبيق تخطيط رحلات المواصلات العامة في القاهرة الكبرى (مرحلة تجريبية).">
 <meta name="theme-color" content="#0F2B46">
+<link rel="canonical" href="https://moabul3inin.github.io/noqta-site/how-it-works.html">
+<link rel="alternate" hreflang="ar" href="https://moabul3inin.github.io/noqta-site/how-it-works.html">
+<link rel="alternate" hreflang="en" href="https://moabul3inin.github.io/noqta-site/en/how-it-works.html">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
@@ -20,7 +23,7 @@
         <span class="name">نقطة</span>
         <span class="latin">Noqta</span>
       </a>
-      <a class="lang-link" href="#en" data-jump>English</a>
+      <a class="lang-link" href="en/how-it-works.html" hreflang="en">English</a>
     </div>
     <nav class="site-nav" aria-label="التنقل الرئيسي">
       <ul>
@@ -37,6 +40,7 @@
   </div>
 </header>
 <main id="main">
+
 <div lang="ar" dir="rtl">
 
 <section class="block">
@@ -47,7 +51,7 @@
       <li><h3>نقطة البداية</h3><p>باسم محطة أو خط أو مكان، أو بزر «موقعي»، أو بإحداثيات مكتوبة.</p></li>
       <li><h3>الوجهة</h3><p>بالاسم بالعربية أو الإنجليزية، أو برابط خرائط جوجل يُقرأ على الجهاز ولا يُرسل، أو بالإحداثيات. تُقبل النقطة الواقعة خارج الشبكة وتُعرض كنقطة بلا محطة ولا مسار محسوب، وتُستعاد بعد إعادة التشغيل.</p></li>
       <li><h3>الرحلات الممكنة</h3><p>رحلات مباشرة، ورحلات بتحويل واحد أو تحويلين كحد أقصى، مرتبة بعدد المواقف والتحويلات فقط.</p></li>
-      <li><h3>تفاصيل الرحلة</h3><p>لكل رحلة خطواتها: الوسيلة، والخط، وعدد المواقف. وتُعرض الأجزاء التي لها إحداثيات على الخريطة فقط.</p></li>
+      <li><h3>تفاصيل الرحلة</h3><p>لكل رحلة خطواتها: الوسيلة، والخط، وعدد المواقف، والزمن التقديري لكل انتقال. وتُعرض الأجزاء التي لها إحداثيات على الخريطة فقط.</p></li>
       <li><h3>التثبيت والاختصارات</h3><p>يمكن تثبيت رحلة لمتابعتها، وحفظ اختصارات المنزل والعمل، واستعادة آخر اختيار. تُخزَّن هذه العناصر على الجهاز.</p></li>
     </ol>
   </div>
@@ -58,10 +62,10 @@
     <h2>ما لا يفعله التطبيق</h2>
     <p class="lede">حدود مقصودة، مكتوبة كما هي في التطبيق.</p>
     <ul class="list">
-      <li><strong>لا يعرض زمنًا كاملًا للرحلة.</strong> توجد تقديرات للركوب فقط، بشكل تجريبي، لخطي المترو 1 و2، بشروط معلنة، وهي تستثني الانتظار والمشي والتحويلات والاضطرابات.</li>
+      <li><strong>الزمن نطاق تقديري لا وقت مضمون.</strong> يعرض التطبيق نطاقًا مثل «من 20 إلى 30 دقيقة»، مبنيًا على افتراضات معلنة تشمل الركوب والمشي والانتظار، ويوضح أن بعض المسافات والمسارات تقديرية.</li>
       <li><strong>لا يصنّف الرحلات بأنها الأسرع أو الأرخص.</strong> الترتيب بعدد المواقف والتحويلات فقط.</li>
       <li><strong>لا يحسب مسار المشي</strong> بين النقطة والمحطة. تُعرض النقطة مع أقرب محطة بخط مستقيم.</li>
-      <li><strong>لا يجمع الأسعار</strong> في رحلة مختلطة أو متعددة الخطوط، ولا يخمّن سعرًا غير معروف.</li>
+      <li><strong>السعر تقديري.</strong> يُعرض بالجنيه حين تتوفر بيانات أجرة للرحلة، ويظهر غير متاح عند غيابها، ولا يُخمَّن سعر.</li>
       <li><strong>لا يبحث بعنوان شارع مكتوب.</strong> المدخلات المتاحة: الأسماء، وروابط الخرائط، والإحداثيات.</li>
     </ul>
   </div>
@@ -70,7 +74,8 @@
 <section class="block">
   <div class="wrap">
     <h2>الأسعار</h2>
-    <p>يُعرض إجمالي السعر لرحلة بوسيلة واحدة على خط واحد تتوفر له جداول أسعار فقط. رحلات المترو تتبع جدول أسعار المترو. الرحلات المختلطة والرحلات متعددة الخطوط لا يُعرض لها إجمالي، لأن الجمع غير متحقق منه. والسعر غير المعروف يظهر غير متاح، ولا يُعرض صفرًا.</p>
+    <p>يعرض التطبيق سعرًا تقديريًا بالجنيه للرحلة حين تتوفر لها بيانات أجرة، ويظهر السعر غير متاح عند غيابها، ولا يُعرض صفرًا. والسعر تقديري، ويخضع لتعريفة الجهة المشغّلة وقد يتغير.</p>
+    <p>ويعرض التطبيق نطاقًا زمنيًا تقديريًا للرحلة، مثل «من 20 إلى 30 دقيقة»، مع بيان الافتراضات التي بُني عليها: زمن الركوب، والمشي، والانتظار. والنطاق تقديري لا وقت مضمون.</p>
     <p class="small muted mt">أسعار الاشتراكات الرسمية للمترو وLRT ومونوريل شرق النيل معروضة في <a href="subscriptions.html">صفحة الاشتراكات</a> بمصدرها وتاريخها.</p>
   </div>
 </section>
@@ -89,64 +94,6 @@
       <article class="card"><h3>اللغة</h3><p>عربية أو إنجليزية، مع تبديل من الإعدادات، واتجاه الواجهة يتبع اللغة.</p></article>
       <article class="card"><h3>حجم النص</h3><p>مفتاح لنص أكبر. وهو تفضيل عرض لا وضع وصول مكتمل.</p></article>
       <article class="card"><h3>الاتصال</h3><p>وضع متصل ووضع غير متصل. في الوضع غير المتصل تُطفأ خلفية الخريطة، وتبقى المسارات والمحطات من البيانات المضمّنة.</p></article>
-    </div>
-  </div>
-</section>
-
-</div>
-<div id="en" lang="en" dir="ltr" class="lang-split">
-<section class="block"><div class="wrap"><div class="en-head"><h2 style="margin-bottom:0">How it works</h2><a class="lang-jump" href="#main" data-jump>العربية ↑</a></div></div></section>
-
-<section class="block">
-  <div class="wrap">
-    <h2>The journey path</h2>
-    <p class="lede">What happens in the application, from entering a starting point to following a journey.</p>
-    <ol class="steps">
-      <li><h3>Starting point</h3><p>By station, line or place name, with the "My location" button, or by typed coordinates.</p></li>
-      <li><h3>Destination</h3><p>By name in Arabic or English, by a Google Maps link read on the device and not sent anywhere, or by coordinates. A point outside the network is accepted, shown as a point with no station and no computed route, and restored after a restart.</p></li>
-      <li><h3>Available journeys</h3><p>Direct journeys, and journeys with one or two transfers at most, ranked by stop and transfer counts only.</p></li>
-      <li><h3>Journey details</h3><p>Each journey lists its steps: the mode, the line, and the number of stops. Only legs with coordinates are drawn on the map.</p></li>
-      <li><h3>Pinning and shortcuts</h3><p>A journey can be pinned to follow it, Home and Work shortcuts saved, and the last selection restored. These items are stored on the device.</p></li>
-    </ol>
-  </div>
-</section>
-
-<section class="block">
-  <div class="wrap">
-    <h2>What the application does not do</h2>
-    <p class="lede">Deliberate limits, stated as they are in the application.</p>
-    <ul class="list">
-      <li><strong>It does not show a complete journey time.</strong> Riding-only estimates exist, experimentally, for metro lines 1 and 2, under stated assumptions, and they exclude waiting, walking, transfers and disruptions.</li>
-      <li><strong>It does not describe journeys as fastest or cheapest.</strong> Ranking is by stop and transfer counts only.</li>
-      <li><strong>It does not compute a walking route</strong> between the point and the station. The point is shown with the nearest station by straight line.</li>
-      <li><strong>It does not combine fares</strong> for a mixed or multi-line journey, and does not guess an unknown fare.</li>
-      <li><strong>It does not search a written street address.</strong> The available inputs are names, map links, and coordinates.</li>
-    </ul>
-  </div>
-</section>
-
-<section class="block">
-  <div class="wrap">
-    <h2>Fares</h2>
-    <p>A total is shown only for a journey on a single mode and a single route that has a fare table. Metro journeys follow the metro fare table. Mixed and multi-line journeys show no total, because no combined fare is verified. An unknown fare is shown as unavailable, not as zero.</p>
-    <p class="small muted mt">Official subscription prices for the metro, the LRT and Monorail East are shown on the <a href="subscriptions.html">Subscriptions page</a>, with their source and date.</p>
-  </div>
-</section>
-
-<section class="block">
-  <div class="wrap">
-    <h2>Bus arrival reports</h2>
-    <p>Each bus leg in a journey result carries one button: "Bus arrived? Report it". Tapping it asks for location permission, takes one foreground position fix, and sends one report for that leg's boarding stop and route. The report is accepted only if the rider is within 250 metres of the stop, and the server answers 202 without saying whether a quorum formed. Every refusal has a readable message: no permission, no fix, no connection, already reported, daily caps exceeded, too far, or an unsupported stop or route. Nothing is sent without the tap, and nothing is sent when permission is refused.</p>
-  </div>
-</section>
-
-<section class="block">
-  <div class="wrap">
-    <h2>Display options</h2>
-    <div class="grid three">
-      <article class="card"><h3>Language</h3><p>Arabic or English, switched in Settings, with the interface direction following the language.</p></article>
-      <article class="card"><h3>Text size</h3><p>A larger-text switch. It is a display preference, not a complete accessibility mode.</p></article>
-      <article class="card"><h3>Connection</h3><p>Online and offline settings. In offline mode the map background is off, and routes and stations continue from the bundled data.</p></article>
     </div>
   </div>
 </section>

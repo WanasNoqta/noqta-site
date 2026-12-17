@@ -6,6 +6,9 @@
 <title>نقطة: تخطيط رحلات المواصلات العامة · نقطة</title>
 <meta name="description" content="نقطة: تخطيط رحلات المواصلات العامة — نقطة، تطبيق تخطيط رحلات المواصلات العامة في القاهرة الكبرى (مرحلة تجريبية).">
 <meta name="theme-color" content="#0F2B46">
+<link rel="canonical" href="https://moabul3inin.github.io/noqta-site/">
+<link rel="alternate" hreflang="ar" href="https://moabul3inin.github.io/noqta-site/">
+<link rel="alternate" hreflang="en" href="https://moabul3inin.github.io/noqta-site/en/">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
@@ -20,7 +23,7 @@
         <span class="name">نقطة</span>
         <span class="latin">Noqta</span>
       </a>
-      <a class="lang-link" href="#en" data-jump>English</a>
+      <a class="lang-link" href="en/index.html" hreflang="en">English</a>
     </div>
     <nav class="site-nav" aria-label="التنقل الرئيسي">
       <ul>
@@ -53,6 +56,7 @@
     <img class="mascot" src="hoopoe-wave.webp" alt="الهدهد، شخصية نقطة، يلوّح بجناحه" width="640" height="640">
   </div>
 </section>
+
 <div lang="ar" dir="rtl">
 
 <section class="block">
@@ -62,7 +66,7 @@
     <div class="grid three">
       <article class="card">
         <h3>تخطيط الرحلة</h3>
-        <p>يحدد المستخدم نقطة البداية والوجهة، فيعرض التطبيق الرحلات المباشرة والرحلات التي تتضمن تحويلين كحد أقصى. الترتيب قائم على عدد المواقف والتحويلات فقط، ولا يصنّف التطبيق أي رحلة بأنها الأسرع أو الأرخص، ولا يعرض زمنًا كاملًا للرحلة.</p>
+        <p>يحدد المستخدم نقطة البداية والوجهة، فيعرض التطبيق الرحلات المباشرة والرحلات التي تتضمن تحويلين كحد أقصى، ولكل رحلة عدد التحويلات وعدد المحطات ونطاق زمني تقديري وسعر تقديري بالجنيه. الترتيب قائم على عدد المواقف والتحويلات، ولا يصنّف التطبيق أي رحلة بأنها الأسرع أو الأرخص.</p>
       </article>
       <article class="card">
         <h3>الوسائل والخطوط</h3>
@@ -78,7 +82,7 @@
       </article>
       <article class="card">
         <h3>الأسعار</h3>
-        <p>يُعرض إجمالي السعر لرحلة بوسيلة واحدة على خط واحد تتوفر له جداول أسعار فقط. الرحلات المختلطة لا يُعرض لها إجمالي، والسعر غير المعروف يظهر غير متاح لا صفرًا.</p>
+        <p>يُعرض السعر تقديريًا بالجنيه للرحلة حين تتوفر لها بيانات أجرة، ويظهر غير متاح عند غيابها، ولا يُعرض صفرًا. والسعر تقديري لا نهائي.</p>
       </article>
       <article class="card">
         <h3>العمل دون اتصال</h3>
@@ -94,26 +98,38 @@
     <p class="lede">خمس خطوات، من تحديد الوجهة إلى الوصول.</p>
     <ol class="reel">
       <li class="step">
-        <div class="shot shot--empty" role="img" aria-label="لقطة من التطبيق: شاشة تحديد الوجهة"><span>لقطة من التطبيق</span></div>
-        <div class="step-body"><span class="step-no">1</span><h3>حدد الوجهة</h3><p>اكتب اسم المكان أو المحطة، أو الصق رابط خرائط، أو أدخل إحداثيات.</p></div>
+        <div class="shot"><img src="../step-1-plan.webp" alt="شاشة بدء الرحلة: موقعك الحالي كنقطة انطلاق، وحقل لإدخال الوجهة" width="585" height="1266"></div>
+        <div class="step-body"><span class="step-no">1</span><h3>حدد الوجهة</h3><p>افتح شاشة الرحلة، فتبدأ من موقعك الحالي أو من محطة تختارها.</p></div>
       </li>
       <li class="step">
-        <div class="shot shot--empty" role="img" aria-label="لقطة من التطبيق: شاشة نتائج البحث"><span>لقطة من التطبيق</span></div>
-        <div class="step-body"><span class="step-no">2</span><h3>ابحث عن الطرق</h3><p>يعرض التطبيق الرحلات التي يمكن بناؤها من البيانات المضمّنة، مباشرة أو بتحويلين كحد أقصى.</p></div>
+        <div class="shot"><img src="../step-2-typing.webp" alt="كتابة اسم المحطة، وتظهر النتائج بوسيلتها: مترو ومونوريل وأتوبيس" width="585" height="1266" loading="lazy"></div>
+        <div class="step-body"><span class="step-no">2</span><h3>اكتب اسم المحطة</h3><p>اكتب اسم المحطة أو المكان، ويعرض التطبيق النتائج بوسيلتها: مترو أو مونوريل أو أتوبيس.</p></div>
       </li>
       <li class="step">
-        <div class="shot shot--empty" role="img" aria-label="لقطة من التطبيق: كارت الطريق"><span>لقطة من التطبيق</span></div>
-        <div class="step-body"><span class="step-no">3</span><h3>كارت الطريق</h3><p>تفتح الرحلة لترى وسائلها وخطوطها وعدد مواقفها خطوة بخطوة.</p></div>
+        <div class="shot"><img src="../step-3-routes.webp" alt="قائمة المسارات، ولكل مسار عدد التحويلات والمحطات ونطاق زمني وسعر تقديري" width="585" height="1266" loading="lazy"></div>
+        <div class="step-body"><span class="step-no">3</span><h3>شاهد المسارات المتاحة</h3><p>لكل مسار عدد التحويلات وعدد المحطات ونطاق زمني تقديري وسعر تقديري بالجنيه.</p></div>
       </li>
       <li class="step">
-        <div class="shot shot--empty" role="img" aria-label="لقطة من التطبيق: مقارنة الطرق"><span>لقطة من التطبيق</span></div>
-        <div class="step-body"><span class="step-no">4</span><h3>قارن بين الطرق</h3><p>الترتيب بعدد المواقف والتحويلات، دون وصف أي رحلة بأنها الأسرع أو الأرخص.</p></div>
+        <div class="shot"><img src="../step-4-card.webp" alt="تفاصيل المسار: الركوب والمشي والتحويل، مع الزمن التقديري لكل انتقال" width="585" height="1266" loading="lazy"></div>
+        <div class="step-body"><span class="step-no">4</span><h3>افتح تفاصيل المسار</h3><p>تظهر خطوات المسار: الركوب، والمشي، والتحويل، والزمن التقديري لكل انتقال.</p></div>
       </li>
       <li class="step">
-        <div class="shot shot--empty" role="img" aria-label="لقطة من التطبيق: متابعة الرحلة"><span>لقطة من التطبيق</span></div>
-        <div class="step-body"><span class="step-no">5</span><h3>اتبع الخطوات حتى الوصول</h3><p>ثبّت الرحلة لمتابعتها على الخريطة، واستخدم اختصارات المنزل والعمل.</p></div>
+        <div class="shot"><img src="../step-5-steps.webp" alt="شرح الرحلة خطوة بخطوة من الركوب إلى الوصول" width="585" height="1266" loading="lazy"></div>
+        <div class="step-body"><span class="step-no">5</span><h3>اتبع الرحلة خطوة بخطوة</h3><p>يشرح التطبيق كل انتقال من الركوب إلى الوصول، ويعرض مجموع الفواصل والزمن التقديري.</p></div>
       </li>
     </ol>
+    <div class="grid two mt-lg">
+      <article class="card">
+        <div class="shot"><img src="../landmarks.webp" alt="شاشة المعالم: قائمة معالم مرتبطة بالمحطات مع فلاتر بالعصر والنوع والخط" width="585" height="1266" loading="lazy"></div>
+        <h3 class="mt">المعالم</h3>
+        <p>قائمة معالم مرتبطة بالمحطات، مع فلترة بالعصر والنوع والخط.</p>
+      </article>
+      <article class="card">
+        <div class="shot"><img src="../coverage.webp" alt="رسالة داخل التطبيق: لا توجد مسارات بين المحطتين في بياناتنا الحالية" width="585" height="1266" loading="lazy"></div>
+        <h3 class="mt">التغطية</h3>
+        <p>حين لا توجد مسارات في البيانات، يذكر التطبيق ذلك بوضوح بدل أن يخترع مسارًا.</p>
+      </article>
+    </div>
     <p class="reel-cta"><span class="btn btn-primary is-disabled" aria-disabled="true">تحميل التطبيق</span><span class="small muted">لا يوجد إصدار عام بعد. يُفتح التحميل عند بدء الإصدار.</span></p>
     <p class="mt small"><a href="how-it-works.html">التفاصيل الكاملة في صفحة كيف يعمل</a></p>
   </div>
@@ -143,102 +159,6 @@
         <p>التطبيق مغلق للتجربة في الوقت الحالي، ولا توجد قائمة انتظار منشورة.</p>
       </div>
       <a class="btn btn-primary" href="faq.html">الأسئلة الشائعة</a>
-    </div>
-  </div>
-</section>
-
-</div>
-<div id="en" lang="en" dir="ltr" class="lang-split">
-<section class="block"><div class="wrap"><div class="en-head"><h2 style="margin-bottom:0">Noqta: public transport journey planning</h2><a class="lang-jump" href="#main" data-jump>العربية ↑</a></div></div></section>
-
-<section class="block">
-  <div class="wrap">
-    <h2>What the application does</h2>
-    <p class="lede">Six functions, described as they are in the application, with their limits.</p>
-    <div class="grid three">
-      <article class="card">
-        <h3>Journey planning</h3>
-        <p>The user selects a starting point and a destination, and the application lists direct journeys and journeys with up to two transfers. Ranking is based on stop and transfer counts only; the application does not describe any journey as fastest or cheapest, and does not show a complete journey time.</p>
-      </article>
-      <article class="card">
-        <h3>Modes and lines</h3>
-        <p>Bus and minibus, Cairo Metro lines 1 to 3, the LRT (12 stations and two branches in Badr), Monorail East, and the BRT. Monorail West is shown for information only and is not used in planning.</p>
-      </article>
-      <article class="card">
-        <h3>Destinations</h3>
-        <p>By name in Arabic or English, by a Google Maps link read on the device and not sent anywhere, or by coordinates in several formats, including Arabic-Indic digits.</p>
-      </article>
-      <article class="card">
-        <h3>Places</h3>
-        <p>A list of landmarks linked to metro stations, each with a card that states the source of its information.</p>
-      </article>
-      <article class="card">
-        <h3>Fares</h3>
-        <p>A total is shown only for a journey on a single mode and a single route that has a fare table. Mixed journeys show no total, and an unknown fare is shown as unavailable rather than zero.</p>
-      </article>
-      <article class="card">
-        <h3>Offline operation</h3>
-        <p>Routes and stations work from the bundled data without a network connection; the map background is optional and is loaded only in online mode.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="block">
-  <div class="wrap">
-    <h2>How it works</h2>
-    <p class="lede">Five steps, from setting the destination to arrival.</p>
-    <ol class="reel">
-      <li class="step">
-        <div class="shot shot--empty" role="img" aria-label="Application screenshot: destination screen"><span>Application screenshot</span></div>
-        <div class="step-body"><span class="step-no">1</span><h3>Set the destination</h3><p>Type a place or station name, paste a map link, or enter coordinates.</p></div>
-      </li>
-      <li class="step">
-        <div class="shot shot--empty" role="img" aria-label="Application screenshot: journey results"><span>Application screenshot</span></div>
-        <div class="step-body"><span class="step-no">2</span><h3>Search for routes</h3><p>The application lists the journeys it can build from the bundled data, direct or with up to two transfers.</p></div>
-      </li>
-      <li class="step">
-        <div class="shot shot--empty" role="img" aria-label="Application screenshot: journey card"><span>Application screenshot</span></div>
-        <div class="step-body"><span class="step-no">3</span><h3>The journey card</h3><p>Open a journey to see its modes, lines and stop count, step by step.</p></div>
-      </li>
-      <li class="step">
-        <div class="shot shot--empty" role="img" aria-label="Application screenshot: comparing journeys"><span>Application screenshot</span></div>
-        <div class="step-body"><span class="step-no">4</span><h3>Compare the routes</h3><p>Ranking is by stop and transfer counts, without describing any journey as fastest or cheapest.</p></div>
-      </li>
-      <li class="step">
-        <div class="shot shot--empty" role="img" aria-label="Application screenshot: following the journey"><span>Application screenshot</span></div>
-        <div class="step-body"><span class="step-no">5</span><h3>Follow the steps to arrival</h3><p>Pin the journey to follow it on the map, and use the Home and Work shortcuts.</p></div>
-      </li>
-    </ol>
-    <p class="reel-cta"><span class="btn btn-primary is-disabled" aria-disabled="true">Download the application</span><span class="small muted">There is no public release yet. Download opens when the release begins.</span></p>
-    <p class="mt small"><a href="how-it-works.html">Full details on the How it works page</a></p>
-  </div>
-</section>
-
-<section class="block">
-  <div class="wrap">
-    <h2>Project status</h2>
-    <p>Noqta is in beta. There is no public release and no announced date. Coverage is Greater Cairo and partial: it does not include Monorail West, trams, Alexandria, other governorates, or intercity transport. The bus data is a historical 2025 dataset whose lines may have changed. The data rights review is open.</p>
-    <p class="mt"><a href="news.html">Project milestones on the News page</a></p>
-  </div>
-</section>
-
-<section class="block">
-  <div class="wrap">
-    <h2>Privacy</h2>
-    <p>The application contains no analytics or tracking. Location is read in three cases only, with the user's permission: the "My location" button, the empty journey screen, and while a trip is being recorded. There is no background location and no location history, and a recorded trip is deleted from the device after it is sent or after seven days.</p>
-    <p class="mt"><a href="privacy.html">Privacy details</a></p>
-  </div>
-</section>
-
-<section class="block">
-  <div class="wrap">
-    <div class="cta">
-      <div>
-        <h2>Beta</h2>
-        <p>The application is closed for testing at present, and no waiting list is published.</p>
-      </div>
-      <a class="btn btn-primary" href="faq.html">FAQ</a>
     </div>
   </div>
 </section>
