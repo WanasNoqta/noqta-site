@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الخطوط والوسائل · نقطة</title>
+<meta name="description" content="الخطوط والوسائل — نقطة، تطبيق تخطيط رحلات المواصلات العامة في القاهرة الكبرى (مرحلة تجريبية).">
+<meta name="theme-color" content="#0F2B46">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">تجاوز إلى المحتوى</a>
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-bar">
+      <a class="brand" href="index.html">
+        <img src="logo.png" alt="" width="26" height="30">
+        <span class="name">نقطة</span>
+        <span class="latin">Noqta</span>
+      </a>
+      <a class="lang-link" href="#en" data-jump>English</a>
+    </div>
+    <nav class="site-nav" aria-label="التنقل الرئيسي">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="how-it-works.html">كيف يعمل</a></li>
+        <li><a href="network.html" aria-current="page">الخطوط والوسائل</a></li>
+        <li><a href="places.html">المعالم</a></li>
+        <li><a href="subscriptions.html">الاشتراكات</a></li>
+        <li><a href="faq.html">الأسئلة الشائعة</a></li>
+        <li><a href="news.html">الأخبار</a></li>
+        <li><a href="about.html">عن نقطة</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div lang="ar" dir="rtl">
+
+<section class="block">
+  <div class="wrap">
+    <h2>الوسائل والخطوط في البيانات</h2>
+    <p class="lede">ما تحتويه البيانات المضمّنة في التطبيق، وحدود كل وسيلة.</p>
+    <div class="table-scroll">
+      <table>
+        <caption>الوسائل المضمّنة في بيانات التطبيق</caption>
+        <thead><tr><th>الوسيلة</th><th>ما في البيانات</th><th>الحدود</th></tr></thead>
+        <tbody>
+          <tr><td><span class="dot metro"></span>مترو الأنفاق</td><td>الخطوط 1 و2 و3، بإحداثيات 83 محطة من 84.</td><td>الإحداثيات مشتقة من OpenStreetMap، ومراجعة الترخيص مفتوحة.</td></tr>
+          <tr><td><span class="dot lrt"></span>القطار الكهربائي الخفيف (LRT)</td><td>12 محطة، وفرعان في بدر.</td><td>لا إحداثيات للخط في البيانات، فلا تُرسم مقاطعه على الخريطة.</td></tr>
+          <tr><td><span class="dot monorail"></span>مونوريل شرق النيل</td><td>المرحلتان الأولى والثانية، 22 محطة، ولها إحداثيات لمحطتين فقط.</td><td>الجزء الأكبر من المحطات بلا إحداثيات، فلا يُرسم.</td></tr>
+          <tr><td><span class="dot brt"></span>BRT</td><td>حلقة BRT.</td><td>لا إحداثيات في البيانات، فلا تُرسم مقاطعها.</td></tr>
+          <tr><td><span class="dot bus"></span>أتوبيس وميني باص</td><td>1280 موقفًا و157 خطًا، وكل المواقف بإحداثيات.</td><td>بيانات تاريخية من 2025، وقد تكون الخطوط تغيّرت.</td></tr>
+          <tr><td><span class="dot monorail"></span>مونوريل غرب النيل</td><td>يُعرض للاستعلام فقط.</td><td>لا يدخل في تخطيط الرحلات.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>كيف تُقرأ الخريطة</h2>
+    <ul class="list">
+      <li>الخريطة تخطيطية: المقاطع بين المواقف خطوط مستقيمة، وليست مسار السكة أو الطريق الفعلي.</li>
+      <li>تُرسم المواقف التي لها إحداثيات فقط.</li>
+      <li>الخلفية المضمّنة مبسّطة، وتشمل النيل والطرق الرئيسية، وهي مشتقة من بيانات OpenStreetMap وليست خريطة أساس كاملة.</li>
+      <li>طبقة خرائط OpenStreetMap اختيارية، وتُحمَّل في وضع الاتصال فقط عند تشغيلها، وللمنطقة الظاهرة فقط.</li>
+      <li>روابط المشي بين المحطات لا تُستنتج.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>ما لا يغطيه التطبيق</h2>
+    <p>التغطية الحالية داخل القاهرة الكبرى وهي جزئية. ولا تشمل: مونوريل غرب النيل في التخطيط، ولا الترام، ولا الإسكندرية، ولا بقية المحافظات، ولا النقل بين المحافظات.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>الأسماء واللغات</h2>
+    <p>تُعرض أسماء المحطات والخطوط والأماكن بالعربية والإنجليزية، مع مرادفات عربية للبحث. وتُطبَّع الأرقام في الإدخال والعرض إلى الأرقام 0 إلى 9. وتبقى بعض الحالات العميقة في التسمية بلا تغطية، وهي مسجّلة في المشروع.</p>
+  </div>
+</section>
+
+</div>
+<div id="en" lang="en" dir="ltr" class="lang-split">
+<section class="block"><div class="wrap"><div class="en-head"><h2 style="margin-bottom:0">Network</h2><a class="lang-jump" href="#main" data-jump>العربية ↑</a></div></div></section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>Modes and lines in the data</h2>
+    <p class="lede">What the bundled data contains, and the limits of each mode.</p>
+    <div class="table-scroll">
+      <table>
+        <caption>Modes included in the application data</caption>
+        <thead><tr><th>Mode</th><th>What the data contains</th><th>Limits</th></tr></thead>
+        <tbody>
+          <tr><td><span class="dot metro"></span>Cairo Metro</td><td>Lines 1, 2 and 3, with coordinates for 83 of 84 stations.</td><td>Coordinates are derived from OpenStreetMap, and the licence review is open.</td></tr>
+          <tr><td><span class="dot lrt"></span>Light Rail Transit (LRT)</td><td>12 stations and two branches in Badr.</td><td>No line coordinates in the data, so its segments are not drawn on the map.</td></tr>
+          <tr><td><span class="dot monorail"></span>Monorail East</td><td>Phases one and two, 22 stations, with coordinates for two stations only.</td><td>Most stations have no coordinates and are not drawn.</td></tr>
+          <tr><td><span class="dot brt"></span>BRT</td><td>The BRT ring.</td><td>No coordinates in the data, so its segments are not drawn.</td></tr>
+          <tr><td><span class="dot bus"></span>Bus and minibus</td><td>1,280 stops and 157 routes, with coordinates for every stop.</td><td>A historical 2025 dataset; lines may have changed.</td></tr>
+          <tr><td><span class="dot monorail"></span>Monorail West</td><td>Shown for information only.</td><td>Not used in journey planning.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>How to read the map</h2>
+    <ul class="list">
+      <li>The map is schematic: segments between stops are straight lines, not the real rail or road path.</li>
+      <li>Only stops with coordinates are drawn.</li>
+      <li>The bundled background is simplified and includes the Nile and the main roads. It is derived from OpenStreetMap data and is not a complete basemap.</li>
+      <li>The OpenStreetMap tile layer is optional, loaded only in online mode when switched on, and only for the visible area.</li>
+      <li>Walking links between stations are not inferred.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>What the application does not cover</h2>
+    <p>Coverage is Greater Cairo and partial. It does not include Monorail West in planning, trams, Alexandria, other governorates, or intercity transport.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>Names and languages</h2>
+    <p>Station, line and place names are shown in Arabic and English, with Arabic aliases for search. Digits in input and display are normalised to 0 to 9. Some deep naming states remain uncovered, and they are recorded in the project.</p>
+  </div>
+</section>
+
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <div class="footer-brand"><img src="logo.png" alt="" width="22" height="25"><span>نقطة · Noqta</span></div>
+      <p class="footer-note">رحلتك تبدأ مع Noqta</p>
+      <p class="footer-note">© <span id="year">2026</span> نقطة. جميع البيانات المذكورة في هذا الموقع موصوفة بمصادرها.</p>
+    </div>
+    <nav aria-label="روابط التذييل">
+      <ul class="footer-links">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="how-it-works.html">كيف يعمل</a></li>
+        <li><a href="network.html">الخطوط والوسائل</a></li>
+        <li><a href="places.html">المعالم</a></li>
+        <li><a href="subscriptions.html">الاشتراكات</a></li>
+        <li><a href="faq.html">الأسئلة الشائعة</a></li>
+        <li><a href="news.html">الأخبار</a></li>
+        <li><a href="about.html">عن نقطة</a></li>
+        <li><a href="privacy.html">الخصوصية</a></li>
+        <li><a href="terms.html">الشروط</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
