@@ -3,15 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy · Noqta</title>
-<meta name="description" content="Privacy — Noqta, an application for planning public transport journeys in Greater Cairo (beta).">
+<title>Privacy policy · Noqta</title>
+<meta name="description" content="Noqta privacy policy: what the app reads, what it stores on your device, what it sends to our servers, and how long it is kept.">
 <meta name="theme-color" content="#0F2B46">
-<link rel="canonical" href="https://moabul3inin.github.io/noqta-site/en/privacy.html">
-<link rel="alternate" hreflang="ar" href="https://moabul3inin.github.io/noqta-site/en/privacy.html">
-<link rel="alternate" hreflang="en" href="https://moabul3inin.github.io/noqta-site/privacy.html">
+<link rel="canonical" href="https://wanasnoqta.github.io/noqta-site/en/privacy.html">
+<link rel="alternate" hreflang="ar" href="https://wanasnoqta.github.io/noqta-site/privacy.html">
+<link rel="alternate" hreflang="en" href="https://wanasnoqta.github.io/noqta-site/en/privacy.html">
 <link rel="icon" href="../favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../style.css">
+<style>
+.block h3 { margin: 20px 0 6px; font-size: 1.02rem; line-height: 1.5; color: var(--heading); }
+.block p { max-width: 74ch; }
+.block .list li { max-width: 74ch; }
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -41,56 +46,140 @@
   </div>
 </header>
 <main id="main">
-<section class="page-head"><div class="wrap"><h1>Privacy</h1></div></section>
+
+<section class="page-head">
+  <div class="wrap">
+    <h1>Privacy policy</h1>
+    <p class="lede">Last updated: 17 December 2026. Applies to the Noqta app for Android (com.noqta.app).</p>
+  </div>
+</section>
 
 <div lang="en" dir="ltr">
 
 <section class="block">
   <div class="wrap">
-    <h2>Privacy</h2>
-    <p class="lede">What is read, what is stored, what is sent, and where.</p>
-    <p>The application contains no analytics or tracking tools.</p>
-  </div>
-</section>
-
-<section class="block">
-  <div class="wrap">
-    <h2>Location reads</h2>
+    <h2>In short</h2>
     <ul class="list">
-      <li>The "My location" button.</li>
-      <li>The empty journey screen.</li>
-      <li>While a trip is being recorded with "Record your trip", where the reader continues until the rider stops it.</li>
-    </ul>
-    <p>A bus arrival report reads one foreground fix, used for that single report.</p>
-    <p>There is no background location, and no location history.</p>
-  </div>
-</section>
-
-<section class="block">
-  <div class="wrap">
-    <h2>What is stored on the device</h2>
-    <p>The trip being recorded and a finished trip waiting to be sent are the only coordinates written to local storage. A trip is deleted from the device after it is sent or after seven days, whichever comes first.</p>
-    <p>Selections, shortcuts and settings are kept in local device storage, and Settings provides a clear action for them.</p>
-  </div>
-</section>
-
-<section class="block">
-  <div class="wrap">
-    <h2>What is sent to servers</h2>
-    <ul class="list">
-      <li><strong>Bus arrival report:</strong> the server uses the coordinates to check that the rider is within 250 metres of the stop and stores none of them. It keeps the stop, the route, the time and a daily hashed network fingerprint.</li>
-      <li><strong>Recorded trip:</strong> sent at the rider's request, kept in the trips server for thirty days, then deleted.</li>
-      <li><strong>Map tiles:</strong> requested from the public map server in online mode only, when the map background is switched on, and only for the visible area. Offline mode stops these requests.</li>
-      <li><strong>External links:</strong> opened outside the application only when tapped.</li>
+      <li>No account and no sign-up: we ask for no name, no email address and no phone number.</li>
+      <li>No ads, no analytics, no tracking, no third-party crash reporting, and no selling of data.</li>
+      <li>Journey calculation runs entirely on your device, and the app works offline except for the map, the reports and the trips.</li>
+      <li>No background location reading, and no permanent record of your movements.</li>
+      <li>Five things leave your device, and each one starts with an action by you: a bus arrival report, a trip you record, a line you add, a "Share with us" report, and map tile requests to OpenStreetMap.</li>
     </ul>
   </div>
 </section>
 
 <section class="block">
   <div class="wrap">
-    <h2>Application permissions</h2>
-    <p>The application requests foreground location permission. Its permission text states that location is read by the "My location" button and on the empty journey screen, that a bus arrival report reads location once at the time of sending to confirm proximity to the stop, and that there is no background reading and no location stored on the device.</p>
-    <p>External storage, system alert and vibration permissions are blocked, and application backup is disabled.</p>
+    <h2>1. When your location is read</h2>
+    <ul class="list">
+      <li><strong>The "My location" button and the empty journey screen:</strong> one reading on request, turned immediately into the nearest stop. The coordinate is not saved on your device and is not sent anywhere.</li>
+      <li><strong>The bus arrival report:</strong> one reading at the moment you press the button, and the coordinate is sent with the report to check that you are near the stop (section 3a).</li>
+      <li><strong>Recording a trip in "Record your trip":</strong> continuous readings during the recording only. On Android the recording runs through a foreground location service with a visible notification for as long as the recording runs, taking a point every five seconds or every twenty-five metres, and it continues with the screen off. On iOS the recording is limited to while the app is in the foreground.</li>
+    </ul>
+    <p>We do not ask for background location permission, and the reader stops when you stop the recording. Your location is not read when the app opens or when you move between screens, there is no tracking of your movements, and no location history.</p>
+    <p>The app works without the location permission, and you can refuse it and choose the stop yourself.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>2. What is saved on your device</h2>
+    <ul class="list">
+      <li>The last "from" and "to" you chose, and any journey you pinned yourself.</li>
+      <li>The Home and Work shortcuts, if you saved them yourself (a stop or landmark name only, with no coordinates).</li>
+      <li>The "comfortable reading mode" preference, your profile picture choice, the flag that the welcome screen was shown, and the connection mode (online or offline).</li>
+      <li>"Share with us" reports: their text, their sending state, and a local tracking number for each report.</li>
+      <li>A random device identifier used with the trips and the lines you add, and the report session token issued by the server.</li>
+      <li>The trip being recorded, and the finished trip waiting to be sent.</li>
+      <li>Map tiles you have viewed, cached temporarily (up to about 60 MB) so they are not downloaded every time.</li>
+    </ul>
+    <p>In Settings, the "Clear saved data" button deletes the choices, the pinned journey and the shortcuts. It does not delete "Share with us" reports, does not reset the comfortable reading preference, and does not clear the welcome flag. Settings also has a button to clear the map cache.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>3. What is sent to our servers</h2>
+
+    <h3>a. The bus arrival report</h3>
+    <p>Sent to the reports server only when you press the report button, and never automatically. What is sent: the report type (bus arrived), the stop id, the line id, your coordinate at the moment of sending, a random session token issued by the server, and the time of sending. No name, no email address, no phone number and no device identifier are sent.</p>
+    <p>The server uses the coordinate to check that you are within 250 metres of the stop, and keeps the stop, the line, the time and the session token to count reports and prevent duplicates. It turns the connection address into a daily irreversible fingerprint (HMAC) for counting only, and does not keep the address itself. Reports are deleted automatically within two days at most.</p>
+
+    <h3>b. The recorded trip</h3>
+    <p>Sent to the trips server only when you confirm. What is sent: your location points along the ride (position, time and signal accuracy), the start and end times, the distance, duration and average speed, the line you chose or typed, the fare you entered, the alighting stop, and a random device identifier. No name, no email address and no phone number are sent, and the connection address is not kept.</p>
+    <p>The trip is kept on the server for thirty days and then deleted automatically. If sending fails (no internet, or the app was closed), the trip stays on your device until it is sent, and for seven days at most; after that it is discarded and deleted from your device as soon as you open the app. A trip the server refuses permanently is deleted from the device. The limit is twelve trips per device per day.</p>
+
+    <h3>c. A line you add</h3>
+    <p>If you add a line that is not in our data, the line name, its direction, its kind and a random device identifier are sent to the trips server. The name is kept as you wrote it and becomes visible to other riders once it is accepted. Write only what you are willing to publish, and do not put your name, your number or any personal details in it. The limit is five lines per device per day.</p>
+
+    <h3>d. The "Share with us" report</h3>
+    <p>Sent automatically to the reports server when the internet is available. Without a connection it stays on your device and is sent when the network returns; in "offline" mode it is not sent. What is sent: the report text, its type, the stop or line it relates to if you typed one, the contact method if you typed one (it is optional), the app version, the device platform, the app language, the time it was written, and a random tracking number for the report. We do not collect your name, email address or number automatically. The report is kept on the server for sixty days at most and then deleted. Sending guarantees neither review nor reply.</p>
+
+    <h3>e. Map tiles</h3>
+    <p>When the map is shown, the app requests tiles for the area on screen only from <span dir="ltr">tile.openstreetmap.org</span>, so the OpenStreetMap server sees your connection address (IP) and the area shown. We do not send stop names or your journey text, but the area shown may indicate an interest in a particular place. You can turn the background off with a button at the bottom of the map, and "offline" mode stops these requests.</p>
+
+    <h3>f. Links and sharing</h3>
+    <p>Links to sources, licences and the landmark card open in the browser or in the system share sheet only when you press them; the app makes no connection of its own when you do. The landmark card image is created on your device, and you choose which app to share it in; nothing is posted automatically.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>4. Identifiers and personal data</h2>
+    <ul class="list">
+      <li>We collect no name, no email address and no phone number, ask for no account, and use no advertising identifier.</li>
+      <li>The identifiers used are random and do not point to you: a device identifier the app creates for trips and lines, a session token for reports, and a tracking number for each report.</li>
+      <li>Connection addresses (IP) are not kept on our servers; they are turned into a daily irreversible fingerprint used only for counting and preventing duplicates.</li>
+      <li>We do not sell or share data with third parties, and the app contains no third party that takes data.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>5. App permissions</h2>
+    <ul class="list">
+      <li><strong>Location while in use:</strong> for the "My location" button, the empty journey screen, the bus arrival report, and trip recording.</li>
+      <li><strong>Notifications (Android 13 and later):</strong> to show the trip recording notification. Refusing it does not stop the recording.</li>
+      <li><strong>Foreground service (Android):</strong> to record a trip with the screen off.</li>
+    </ul>
+    <p>External storage, system alert windows and vibration permissions are blocked. Backup of the app's data is disabled.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>6. Deletion and retention</h2>
+    <ul class="list">
+      <li><strong>On your device:</strong> the "Clear saved data" button, the button that clears the map cache, deleting the app's data in Android settings, or uninstalling the app.</li>
+      <li><strong>"Share with us" reports:</strong> the "My contributions" list is read-only, the app has no button to delete a single report, and the clear-data button does not delete them. To remove them from your device, delete the app's data or uninstall it. The copy that reached the server is deleted after sixty days at most.</li>
+      <li><strong>Trips and bus reports:</strong> deleted automatically from the server after thirty days for trips, and after two days at most for bus reports.</li>
+      <li>A trip or a report cannot be linked to you personally, because we keep no name, no number, no email address and no connection address.</li>
+      <li>For any question about your data, or to request deletion, write to the address below and quote the tracking number if you have one.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>7. Children</h2>
+    <p>The app is not directed at children, creates no accounts and no profiles, and collects no personal data from anyone, child or adult.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>8. Changes to this policy</h2>
+    <p>If the behaviour changes, this page is updated before the release that changes it, and the date above changes.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>9. Contact</h2>
+    <p>Developer: Noqta. Email: <a href="mailto:wanas.noqta@outlook.com">wanas.noqta@outlook.com</a>. Package name: com.noqta.app.</p>
+    <p class="note">This page is readable in full without signing in and without JavaScript. The Arabic version is <a href="../privacy.html" hreflang="ar">here</a>.</p>
   </div>
 </section>
 
@@ -99,9 +188,9 @@
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div>
-      <div class="footer-brand"><img src="../logo.png" alt="" width="22" height="25"><span>Noqta · نقطة</span></div>
-      <p class="footer-note">Your journey starts with Noqta</p>
-      <p class="footer-note">© <span id="year">2026</span> Noqta. Every data point on this site is described with its source.</p>
+      <div class="footer-brand"><img src="../logo.png" alt="" width="22" height="25"><span>نقطة · Noqta</span></div>
+      <p class="footer-note">رحلتك تبدأ مع Noqta</p>
+      <p class="footer-note">© <span id="year">2026</span> Noqta. Every figure on this site is described with its source.</p>
     </div>
     <nav aria-label="Footer links">
       <ul class="footer-links">
@@ -120,6 +209,6 @@
     </nav>
   </div>
 </footer>
-<script src="../main.js"></script>
+<script src="main.js"></script>
 </body>
 </html>
