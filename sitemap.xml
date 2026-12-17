@@ -120,4 +120,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://moabul3inin.github.io/noqta-site/en/terms.html"/>
     <lastmod>2026-12-17</lastmod>
   </url>
+  <url>
+    <loc>https://moabul3inin.github.io/noqta-site/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moabul3inin.github.io/noqta-site/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moabul3inin.github.io/noqta-site/en/contact.html"/>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://moabul3inin.github.io/noqta-site/en/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://moabul3inin.github.io/noqta-site/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://moabul3inin.github.io/noqta-site/en/contact.html"/>
+    <lastmod>2026-12-17</lastmod>
+  </url>
 </urlset>
