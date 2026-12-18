@@ -1,6 +1,6 @@
 # noqta-site
 
-Static pages for the Noqta project, published with GitHub Pages.
+Static pages for the Noqta project, published with GitHub Pages at https://noqtaegypt.com (Arabic at `/`, English at `/en/`).
 
 - Arabic first, right to left, with an English version under each page.
 - Plain HTML, CSS and JavaScript. No build step.
