@@ -36,3 +36,11 @@ html[dir="rtl"] .np-hero .np-cm-3{width:119px;left:18.5%;top:max(410px,65.0%);z-
 html[dir="ltr"] .np-hero .np-cm-3{width:119px;right:18.5%;top:max(410px,65.0%);z-index:4;transform:rotate(-17deg)}
 html[dir="rtl"] .np-hero .np-cm-4{width:125px;left:10.0%;top:max(448px,71.0%);z-index:5;transform:rotate(-6deg)}
 html[dir="ltr"] .np-hero .np-cm-4{width:125px;right:10.0%;top:max(448px,71.0%);z-index:5;transform:rotate(6deg)}
+
+/* موبايل: النسخة المعتمدة — هيرو ٧٠٠px، الكروت مرفوعة ٣٠px، الهدهد ٧٢٪ قدام الكروت */
+@media (max-width:819px){
+ .np-hero{min-height:700px}
+ .np-hero .np-arts{transform:translateY(-30px)}
+ .np-hero .np-mascot{z-index:6;transform-origin:left bottom;transition:none}
+ html[lang="en"] .np-hero .np-mascot{transform-origin:right bottom}
+}
