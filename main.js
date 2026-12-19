@@ -3,6 +3,46 @@
   var y = document.getElementById('year');
   if (y) { y.textContent = String(new Date().getFullYear()); }
 
+
+  // زر القائمة أعلى الصفحة: يفتح كل التبويبات في لستة، ويقفل بعد الاختيار.
+  var nav = document.querySelector('.site-nav');
+  var bar = document.querySelector('.header-bar');
+  if (nav && bar && !bar.querySelector('.nav-toggle')) {
+    var isAr = (document.documentElement.getAttribute('lang') || 'ar').indexOf('ar') === 0;
+    var label = isAr ? '\u0627\u0644\u0642\u0627\u0626\u0645\u0629' : 'Menu';
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'nav-toggle';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-controls', 'site-nav');
+    btn.setAttribute('aria-label', label);
+    btn.title = label;
+    btn.innerHTML = '<span class="nav-toggle-bars" aria-hidden="true"></span>';
+    bar.appendChild(btn);
+    if (!nav.id) { nav.id = 'site-nav'; }
+    document.documentElement.classList.add('has-nav-toggle');
+
+    var setOpen = function (open) {
+      nav.classList.toggle('is-open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      setOpen(!nav.classList.contains('is-open'));
+    });
+    nav.addEventListener('click', function (e) {
+      if (e.target.closest('a')) { setOpen(false); }
+    });
+    document.addEventListener('click', function (e) {
+      if (!nav.classList.contains('is-open')) { return; }
+      if (nav.contains(e.target) || btn.contains(e.target)) { return; }
+      setOpen(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { setOpen(false); }
+    });
+  }
+
   // روابط اللغة تقفز إلى القسم المقابل مع مراعاة الشريط الثابت.
   document.querySelectorAll('[data-jump]').forEach(function (link) {
     link.addEventListener('click', function (e) {
