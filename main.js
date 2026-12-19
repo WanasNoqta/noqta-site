@@ -72,5 +72,6 @@
     window.addEventListener('load', placeMascot);
     window.addEventListener('resize', placeMascot);
     if (document.fonts && document.fonts.ready) { document.fonts.ready.then(placeMascot); }
+    if (window.ResizeObserver) { new ResizeObserver(placeMascot).observe(heroEl); }
   }
 })();
