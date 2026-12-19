@@ -44,3 +44,9 @@ html[dir="ltr"] .np-hero .np-cm-4{width:125px;right:10.0%;top:max(448px,71.0%);z
  .np-hero .np-mascot{z-index:6;transform-origin:left bottom;transition:none}
  html[lang="en"] .np-hero .np-mascot{transform-origin:right bottom}
 }
+
+/* موبايل: نزول الموك-أب ٢٢px تحت (محمد، ١٩ ديسمبر) */
+@media (max-width:819px){
+ .np-hero .np-phone{transform:translateY(22px)}
+ .np-hero .np-ground{bottom:-28px}
+}
