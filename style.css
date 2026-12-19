@@ -411,6 +411,7 @@ details p, details li { font-size: .93rem; }
 
 .page-head { background: var(--navy-900); color: var(--on-navy); padding-block: 34px 38px; }
 .page-head h1 { margin: 0; font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1.2; }
+.page-head .lede { color: var(--on-navy-body); margin: 10px 0 0; }
 
 /* Keep anchored headings clear of the sticky header, and centre the step reel
    so short step text does not leave a wide empty column on wide screens. */
