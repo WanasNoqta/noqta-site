@@ -1,17 +1,19 @@
-/* نقطة — لوحات رسم المعالم في خلفية الهيرو (كومة مبعثرة، الأهرامات أول وأكبر) */
+﻿/* نقطة — لوحات رسم المعالم في خلفية الهيرو (كومة مبعثرة، الأهرامات أول وأكبر) */
 .np-hero .np-arts{position:absolute;inset:0;z-index:1;pointer-events:none}
 .np-hero .np-art{position:absolute;transform-origin:50% 50%;display:block;height:auto;
-  border-radius:8px;opacity:.9;
-  filter:brightness(.9) drop-shadow(0 16px 30px rgba(3,13,24,.5)) drop-shadow(0 2px 6px rgba(3,13,24,.3))}
+ border-radius:8px;opacity:.9;
+ filter:brightness(.9) drop-shadow(0 16px 30px rgba(3,13,24,.5)) drop-shadow(0 2px 6px rgba(3,13,24,.3))}
 .np-hero .np-art.np-mob{display:none}
 .np-hero .np-scrim{position:absolute;left:50%;top:-6%;z-index:1;width:min(820px,96%);height:86%;
-  transform:translateX(-50%);pointer-events:none;
-  background:radial-gradient(ellipse at 50% 32%,rgba(15,43,70,.97) 0%,rgba(15,43,70,.93) 40%,rgba(15,43,70,.55) 60%,rgba(15,43,70,0) 76%)}
+ transform:translateX(-50%);pointer-events:none;
+ background:radial-gradient(ellipse at 50% 32%,rgba(15,43,70,.97) 0%,rgba(15,43,70,.93) 40%,rgba(15,43,70,.55) 60%,rgba(15,43,70,0) 76%)}
 @media (max-width:819px){
-  .np-hero .np-art.np-main{display:none}
-  .np-hero .np-art.np-mob{display:block}
-  .np-hero .np-scrim{width:126%;top:-2%;height:58%;
-    background:radial-gradient(ellipse at 50% 30%,rgba(15,43,70,.98) 0%,rgba(15,43,70,.95) 44%,rgba(15,43,70,.5) 64%,rgba(15,43,70,0) 80%)}
+ .np-hero .np-art.np-main{display:none}
+ .np-hero .np-art.np-mob{display:block}
+ .np-hero .np-scrim{width:126%;top:-2%;height:58%;
+ background:radial-gradient(ellipse at 50% 30%,rgba(15,43,70,.98) 0%,rgba(15,43,70,.95) 44%,rgba(15,43,70,.5) 64%,rgba(15,43,70,0) 80%)}
+ /* الطائر أمام اللوحات على الموبايل عشان يفضل واضح */
+ .np-hero .np-mascot{z-index:6}
 }
 
 /* ديسكتوب */
@@ -25,14 +27,14 @@ html[dir="rtl"] .np-hero .np-ci-3{width:220px;right:2.5%;top:5.1%;z-index:1;tran
 html[dir="ltr"] .np-hero .np-ci-3{width:220px;left:2.5%;top:5.1%;z-index:1;transform:rotate(-9deg)}
 html[dir="rtl"] .np-hero .np-ci-4{width:188px;right:12.5%;top:34.3%;z-index:2;transform:rotate(-12deg)}
 html[dir="ltr"] .np-hero .np-ci-4{width:188px;left:12.5%;top:34.3%;z-index:2;transform:rotate(12deg)}
-/* موبايل */
-html[dir="rtl"] .np-hero .np-cm-0{width:110px;left:2.6%;top:37.6%;z-index:1;transform:rotate(-14deg)}
-html[dir="ltr"] .np-hero .np-cm-0{width:110px;right:2.6%;top:37.6%;z-index:1;transform:rotate(14deg)}
-html[dir="rtl"] .np-hero .np-cm-1{width:116px;left:11.8%;top:40.9%;z-index:2;transform:rotate(7deg)}
-html[dir="ltr"] .np-hero .np-cm-1{width:116px;right:11.8%;top:40.9%;z-index:2;transform:rotate(-7deg)}
-html[dir="rtl"] .np-hero .np-cm-2{width:112px;left:3.1%;top:45.1%;z-index:3;transform:rotate(-6deg)}
-html[dir="ltr"] .np-hero .np-cm-2{width:112px;right:3.1%;top:45.1%;z-index:3;transform:rotate(6deg)}
-html[dir="rtl"] .np-hero .np-cm-3{width:119px;left:13.8%;top:48.4%;z-index:4;transform:rotate(13deg)}
-html[dir="ltr"] .np-hero .np-cm-3{width:119px;right:13.8%;top:48.4%;z-index:4;transform:rotate(-13deg)}
-html[dir="rtl"] .np-hero .np-cm-4{width:125px;left:20.0%;top:51.9%;z-index:5;transform:rotate(-5deg)}
-html[dir="ltr"] .np-hero .np-cm-4{width:125px;right:20.0%;top:51.9%;z-index:5;transform:rotate(5deg)}
+/* موبايل — اللوحات الخمس مفرودة تحت الأزرار، كل واحدة باينة، من غير تصغير */
+html[dir="rtl"] .np-hero .np-cm-0{width:110px;left:4.4%;top:max(300px,48.0%);z-index:1;transform:rotate(-16deg)}
+html[dir="ltr"] .np-hero .np-cm-0{width:110px;right:4.4%;top:max(300px,48.0%);z-index:1;transform:rotate(16deg)}
+html[dir="rtl"] .np-hero .np-cm-1{width:116px;left:17.4%;top:max(336px,53.5%);z-index:2;transform:rotate(12deg)}
+html[dir="ltr"] .np-hero .np-cm-1{width:116px;right:17.4%;top:max(336px,53.5%);z-index:2;transform:rotate(-12deg)}
+html[dir="rtl"] .np-hero .np-cm-2{width:112px;left:5.5%;top:max(374px,59.5%);z-index:3;transform:rotate(-9deg)}
+html[dir="ltr"] .np-hero .np-cm-2{width:112px;right:5.5%;top:max(374px,59.5%);z-index:3;transform:rotate(9deg)}
+html[dir="rtl"] .np-hero .np-cm-3{width:119px;left:18.5%;top:max(410px,65.0%);z-index:4;transform:rotate(17deg)}
+html[dir="ltr"] .np-hero .np-cm-3{width:119px;right:18.5%;top:max(410px,65.0%);z-index:4;transform:rotate(-17deg)}
+html[dir="rtl"] .np-hero .np-cm-4{width:125px;left:10.0%;top:max(448px,71.0%);z-index:5;transform:rotate(-6deg)}
+html[dir="ltr"] .np-hero .np-cm-4{width:125px;right:10.0%;top:max(448px,71.0%);z-index:5;transform:rotate(6deg)}
