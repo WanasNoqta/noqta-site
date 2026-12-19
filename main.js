@@ -79,6 +79,7 @@
         phoneEl.style.transform = 'translateY(' + pdy + 'px)';
       }
     };
+    if (phoneEl) { phoneEl.style.transition = 'none'; }
     placeHero();
     window.addEventListener('load', placeHero);
     window.addEventListener('resize', placeHero);
