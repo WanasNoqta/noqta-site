@@ -72,6 +72,17 @@
     window.addEventListener('load', placeMascot);
     window.addEventListener('resize', placeMascot);
     if (document.fonts && document.fonts.ready) { document.fonts.ready.then(placeMascot); }
-    if (window.ResizeObserver) { new ResizeObserver(placeMascot).observe(heroEl); }
+    var stageEl = heroEl.querySelector('.np-stage');
+    if (window.ResizeObserver) {
+      var ro = new ResizeObserver(placeMascot);
+      ro.observe(heroEl);
+      if (stageEl) { ro.observe(stageEl); }
+    }
+    // الخطوط بتغيّر ارتفاع النص بعد التحميل، فنعيد الضبط أول ثانية ونص
+    var t0 = Date.now();
+    (function tick() {
+      placeMascot();
+      if (Date.now() - t0 < 1500) { window.requestAnimationFrame(tick); }
+    })();
   }
 })();
