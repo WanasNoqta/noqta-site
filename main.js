@@ -55,4 +55,22 @@
       target.focus({ preventScroll: true });
     });
   });
+
+  // الهدهد على الموبايل: ينزل لآخر الهيرو ويكبر لـ٧٢٪ (النسخة المعتمدة).
+  var heroEl = document.querySelector('.np-hero');
+  var mascotEl = heroEl ? heroEl.querySelector('.np-mascot') : null;
+  if (heroEl && mascotEl) {
+    var placeMascot = function () {
+      if (window.innerWidth >= 820) { mascotEl.style.transform = ''; return; }
+      mascotEl.style.transform = 'none';
+      var hb = heroEl.getBoundingClientRect().bottom;
+      var mb = mascotEl.getBoundingClientRect().bottom;
+      var dy = Math.max(0, Math.min(140, Math.round(hb - 6 - mb)));
+      mascotEl.style.transform = 'translateY(' + dy + 'px) scale(.72)';
+    };
+    placeMascot();
+    window.addEventListener('load', placeMascot);
+    window.addEventListener('resize', placeMascot);
+    if (document.fonts && document.fonts.ready) { document.fonts.ready.then(placeMascot); }
+  }
 })();
