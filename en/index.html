@@ -56,20 +56,91 @@
 </header>
 <main id="main">
 
-<section class="hero">
-  <div class="wrap hero-inner">
-    <div>
-      <h1>Your journey starts with us</h1>
-      <p class="status">Beta · not yet released</p>
-      <p class="lead">Noqta brings all public transport together in one place<br>Enter your start and destination, and we'll plan your route</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="how-it-works.html">How it works</a>
-        <a class="btn btn-secondary" href="faq.html">FAQ</a>
+<!-- ═══ الهيرو (نسخة معتمدة) — بداية البلوك ═══ -->
+<style>
+/* ============ Noqta hero (approved) ============ */
+.np-hero{position:relative;overflow:hidden;background:var(--navy-900,#0F2B46);color:#fff;padding-block:24px 28px}
+.np-hero *,.np-hero *::before,.np-hero *::after{box-sizing:border-box}
+.np-hero .np-wrap{position:relative;z-index:2;width:100%;max-width:1080px;margin-inline:auto;padding-inline:20px}
+.np-hero .np-inner{display:grid;gap:18px;text-align:center;justify-items:center}
+.np-hero .np-copy{display:flex;flex-direction:column;align-items:center;max-width:420px}
+.np-hero .np-badge{display:inline-flex;align-items:center;gap:7px;margin:0;padding:5px 11px;font-size:11.5px;line-height:1.5;
+ color:var(--on-navy-body,#E3EAF2);background:var(--on-navy-surface,#18364F);border:1px solid var(--on-navy-border,#71889C);border-radius:999px}
+.np-hero .np-dot{width:6px;height:6px;flex:none;border-radius:50%;background:var(--accent,#FF6B35)}
+.np-hero .np-h1{margin:12px 0 9px;font-size:34px;line-height:1.32;font-weight:700;letter-spacing:-.2px;color:#fff}
+html[lang="en"] .np-hero .np-h1{font-size:28px;letter-spacing:-.4px}
+html[lang="en"] .np-hero .np-p1{max-width:268px;text-wrap:pretty}
+.np-hero .np-p1{margin:0 0 7px;max-width:284px;text-wrap:pretty;font-size:13.9px;line-height:1.78;color:var(--on-navy-body,#E3EAF2)}
+.np-hero .np-p2{margin:0 0 14px;max-width:324px;text-wrap:balance;font-size:13.4px;line-height:1.78;color:var(--on-navy-muted,#9FB3C8)}
+.np-hero .np-actions{display:flex;flex-wrap:wrap;gap:9px;justify-content:center}
+.np-hero .np-btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border-radius:10px;
+ font-weight:700;font-size:13.5px;line-height:1.2;text-decoration:none;border:1px solid transparent}
+.np-hero .np-btn-primary{background:#fff;color:var(--navy-900,#0F2B46)}
+.np-hero .np-btn-primary:hover{background:#E3EAF2}
+.np-hero .np-btn-ghost{background:transparent;color:#fff;border-color:var(--on-navy-border,#71889C)}
+.np-hero .np-btn-ghost:hover{background:var(--on-navy-surface,#18364F)}
+.np-hero .np-stage{position:relative;display:flex;align-items:flex-end;justify-content:center}
+.np-hero .np-glow{position:absolute;left:50%;bottom:-90px;z-index:0;width:520px;height:460px;border-radius:50%;
+ transform:translateX(-50%);pointer-events:none;
+ background:radial-gradient(circle,rgba(255,107,53,.17),rgba(255,107,53,0) 62%)}
+.np-hero .np-ground{position:absolute;left:50%;bottom:-6px;width:330px;height:44px;transform:translateX(-50%);
+ pointer-events:none;background:radial-gradient(ellipse at center,rgba(0,0,0,.45),rgba(0,0,0,0) 70%)}
+.np-hero .np-phone{position:relative;z-index:2;width:196px;aspect-ratio:196/425;background:#fff;
+ border:6px solid #0A1E32;border-radius:32px;overflow:hidden;
+ box-shadow:0 26px 54px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.07)}
+.np-hero .np-phone picture{display:block;width:100%;height:100%}
+.np-hero .np-shot{display:block;width:100%;height:100%;object-fit:contain;object-position:center;background:#fff}
+.np-hero .np-mascot{position:relative;z-index:1;width:184px;height:auto;margin-inline-start:-18px;
+ filter:drop-shadow(0 16px 26px rgba(0,0,0,.5))}
+@media (min-width:820px){
+  .np-hero{padding-block:36px 36px}
+  .np-hero .np-inner{gap:20px}
+  .np-hero .np-copy{max-width:760px}
+  .np-hero .np-badge{padding:6px 14px;font-size:.85rem}
+  .np-hero .np-h1{margin:14px 0 10px;font-size:clamp(2rem,2.9vw,2.9rem)}
+  html[lang="en"] .np-hero .np-h1{font-size:clamp(1.85rem,2.5vw,2.5rem)}
+  .np-hero .np-p1{margin-bottom:8px;max-width:62ch;font-size:1.02rem}
+  .np-hero .np-p2{margin-bottom:18px;max-width:60ch;font-size:.98rem}
+  .np-hero .np-btn{padding:12px 22px;border-radius:12px;font-size:1rem}
+  .np-hero .np-phone{width:216px}
+  .np-hero .np-mascot{width:202px;margin-inline-start:-20px}
+  .np-hero .np-ground{width:400px;height:50px}
+}
+@media (prefers-reduced-motion:no-preference){
+  .np-hero .np-phone,.np-hero .np-mascot{transition:transform .4s ease}
+}
+.np-hero .np-shot{background:linear-gradient(180deg,#D8D0C5 0 1.79%,#122A42 1.79% 100%)}
+</style>
+<section class="np-hero" aria-labelledby="np-hero-title">
+  <div class="np-wrap">
+    <div class="np-inner">
+      <div class="np-copy">
+        <p class="np-badge"><span class="np-dot" aria-hidden="true"></span>Beta · not yet released</p>
+        <h1 class="np-h1" id="np-hero-title">Your journey starts with us</h1>
+        <p class="np-p1">Noqta brings all public transport together in one place</p>
+        <p class="np-p2">Enter your start and destination, and we'll plan your route</p>
+        <div class="np-actions">
+          <a class="np-btn np-btn-primary" href="how-it-works.html">How it works</a>
+          <a class="np-btn np-btn-ghost" href="faq.html">FAQ</a>
+        </div>
+      </div>
+      <div class="np-stage">
+        <span class="np-glow" aria-hidden="true"></span>
+        <span class="np-ground" aria-hidden="true"></span>
+        <div class="np-phone">
+          <picture>
+            <source srcset="../hero-app-en.webp" type="image/webp">
+            <img class="np-shot" src="../hero-app-en.png" alt="A screen from the Noqta app: a Cairo map with a trip route and route options"
+                 width="1170" height="2532" fetchpriority="high">
+          </picture>
+        </div>
+        <img class="np-mascot" src="../hoopoe-hero.webp" alt="The hoopoe, Noqta's character, waving a wing"
+             width="606" height="604">
       </div>
     </div>
-    <img class="mascot" src="../hoopoe-wave.webp" alt="The hoopoe, Noqta's character, waving a wing" width="640" height="640">
   </div>
 </section>
+<!-- ═══ الهيرو — نهاية البلوك ═══ -->
 
 <div lang="en" dir="ltr">
 
