@@ -56,32 +56,43 @@
     });
   });
 
-  // الهدهد على الموبايل: ينزل لآخر الهيرو ويكبر لـ٧٢٪ (النسخة المعتمدة).
+  // الموبايل: الهدهد والموك-أب بيتثبتوا على 6px من آخر الهيرو (النسخة المعتمدة).
   var heroEl = document.querySelector('.np-hero');
   var mascotEl = heroEl ? heroEl.querySelector('.np-mascot') : null;
+  var phoneEl = heroEl ? heroEl.querySelector('.np-phone') : null;
   if (heroEl && mascotEl) {
-    var placeMascot = function () {
-      if (window.innerWidth >= 820) { mascotEl.style.transform = ''; return; }
-      mascotEl.style.transform = 'none';
+    var placeHero = function () {
+      if (window.innerWidth >= 820) {
+        mascotEl.style.transform = '';
+        if (phoneEl) { phoneEl.style.transform = ''; }
+        return;
+      }
       var hb = heroEl.getBoundingClientRect().bottom;
+      mascotEl.style.transform = 'none';
       var mb = mascotEl.getBoundingClientRect().bottom;
-      var dy = Math.max(0, Math.min(140, Math.round(hb - 6 - mb)));
-      mascotEl.style.transform = 'translateY(' + dy + 'px) scale(.72)';
+      var mdy = Math.max(0, Math.min(140, Math.round(hb - 6 - mb)));
+      mascotEl.style.transform = 'translateY(' + mdy + 'px) scale(.72)';
+      if (phoneEl) {
+        phoneEl.style.transform = 'none';
+        var pb = phoneEl.getBoundingClientRect().bottom;
+        var pdy = Math.max(0, Math.min(200, Math.round(hb - 6 - pb)));
+        phoneEl.style.transform = 'translateY(' + pdy + 'px)';
+      }
     };
-    placeMascot();
-    window.addEventListener('load', placeMascot);
-    window.addEventListener('resize', placeMascot);
-    if (document.fonts && document.fonts.ready) { document.fonts.ready.then(placeMascot); }
+    placeHero();
+    window.addEventListener('load', placeHero);
+    window.addEventListener('resize', placeHero);
+    if (document.fonts && document.fonts.ready) { document.fonts.ready.then(placeHero); }
     var stageEl = heroEl.querySelector('.np-stage');
     if (window.ResizeObserver) {
-      var ro = new ResizeObserver(placeMascot);
+      var ro = new ResizeObserver(placeHero);
       ro.observe(heroEl);
       if (stageEl) { ro.observe(stageEl); }
     }
     // الخطوط بتغيّر ارتفاع النص بعد التحميل، فنعيد الضبط أول ثانية ونص
     var t0 = Date.now();
     (function tick() {
-      placeMascot();
+      placeHero();
       if (Date.now() - t0 < 1500) { window.requestAnimationFrame(tick); }
     })();
   }
