@@ -27,6 +27,41 @@
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
+<style>
+  .ab-kicker{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);color:#FFD2BD;font-weight:700;font-size:.82rem;padding:7px 14px;border-radius:999px;margin-bottom:16px}
+  .ab-kicker .dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+  .ab-quote{font-size:1.22rem;line-height:1.85;color:var(--heading);font-weight:700;max-width:44ch;margin:0}
+  .ab-scenes{display:grid;gap:14px;grid-template-columns:1fr}
+  @media(min-width:760px){.ab-scenes{grid-template-columns:1fr 1fr}}
+  .ab-card{background:var(--surface-card);border:1px solid var(--border-decorative);border-radius:14px;padding:18px 18px 16px}
+  .ab-card h3{margin:0 0 8px;font-size:1.02rem;color:var(--heading)}
+  .ab-card p{margin:0;color:var(--text-body);font-size:.95rem;line-height:1.75}
+  .ab-chip{width:40px;height:40px;border-radius:12px;background:var(--tint-warm);display:grid;place-items:center;margin-bottom:12px}
+  .ab-chip svg{width:21px;height:21px;stroke:var(--accent-edge);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .ab-band{background:var(--navy-900);color:var(--on-navy);padding:40px 0}
+  .ab-band h2{color:#fff;margin:0 0 10px}
+  .ab-band p{color:var(--on-navy-body);max-width:62ch;line-height:1.85;margin:0}
+  .ab-band .ab-chip{background:rgba(255,255,255,.10)}
+  .ab-band .ab-chip svg{stroke:#FFD2BD}
+  .ab-soft{background:var(--surface-tint);border:1px solid var(--border-decorative);border-radius:14px;padding:16px 18px;margin-top:14px;display:flex;gap:12px;align-items:flex-start}
+  .ab-soft svg{width:20px;height:20px;flex:0 0 auto;stroke:var(--navy-700);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-top:2px}
+  .ab-soft p{margin:0;font-size:.94rem;color:var(--text-body);line-height:1.7}
+  .ab-road{position:relative;display:grid;gap:18px;margin-top:8px}
+  @media(min-width:760px){.ab-road{grid-template-columns:repeat(3,1fr);gap:22px}
+    .ab-road::before{content:"";position:absolute;inset-inline:6%;top:15px;border-top:2px dashed var(--border-decorative)}
+    .ab-road .ab-stop{position:relative;padding-top:44px}
+    .ab-road .ab-stop::before{content:"";position:absolute;top:8px;inset-inline-start:0;width:16px;height:16px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px #fff,0 0 0 5px var(--border-decorative)}}
+  .ab-road .ab-stop{background:var(--surface-card);border:1px solid var(--border-decorative);border-radius:14px;padding:16px}
+  .ab-road .ab-stop h3{margin:0 0 6px;font-size:.99rem;color:var(--heading)}
+  .ab-road .ab-stop p{margin:0;font-size:.92rem;color:var(--text-body);line-height:1.7}
+  .ab-road-note{display:inline-block;background:var(--tint-warm);color:var(--warm-text);font-weight:700;font-size:.8rem;padding:6px 12px;border-radius:999px;margin-bottom:14px}
+  .ab-principle{display:flex;gap:14px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--border-hairline)}
+  .ab-principle .num{font-size:1.5rem;font-weight:700;color:var(--accent);line-height:1}
+  .ab-principle p{margin:0;color:var(--heading);font-weight:700;font-size:1rem}
+  .ab-limits li{margin-bottom:8px;color:var(--text-body)}
+  .ab-src{font-size:.8rem;color:var(--text-muted);border-top:1px dashed var(--border-decorative);padding-top:10px;margin-top:14px}
+  .ab-ident{font-size:.85rem;color:var(--text-muted);text-align:center;padding:22px 0 8px}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">تجاوز إلى المحتوى</a>
@@ -60,9 +95,10 @@
 <section class="hero">
   <div class="wrap hero-inner">
     <div>
+      <span class="ab-kicker"><span class="dot"></span>تطبيق مصري ١٠٠٪</span>
       <h1>عن نقطة</h1>
       <p class="slogan">رحلتك تبدأ بنا</p>
-      <p class="lead">تطبيق لتخطيط رحلات المواصلات العامة من نقطة إلى نقطة. هدفه تغطية مصر بكل وسائل المواصلات، ومرحلته الحالية هي القاهرة الكبرى، وتغطيتها جزئية.</p>
+      <p class="lead">نقطة تطبيق لتخطيط رحلات المواصلات العامة. صُنع في مصر، ولفهم الشارع المصري: كل الوسائل في خطة واحدة، من نقطة إلى نقطة.</p>
     </div>
     <img class="mascot" src="hoopoe-side.webp" alt="الهدهد، شخصية نقطة" width="520" height="520">
   </div>
@@ -72,38 +108,133 @@
 
 <section class="block">
   <div class="wrap">
-    <h2>ما هي نقطة</h2>
-    <p>نقطة تطبيق يحدد فيه المستخدم نقطة البداية والوجهة، فيعرض التطبيق الرحلات التي يمكن بناؤها من بيانات المواصلات المضمّنة فيه. والبيانات المضمّنة هي التي تحدد النتائج، وحدودها مكتوبة على الشاشة.</p>
+    <h2>الفكرة</h2>
+    <p class="ab-quote">كانت معرفة النقل العام في مصر تُروى ولا تُكتب: سائق يعرف خطًا، وراكب يعرف ميكروباصًا، ومحطة يعرفها أهلها باسم غير اسمها. جمعت نقطة هذه المعرفة، ورتّبتها، ووضعتها في تطبيق واحد.</p>
+    <p class="lede mt">لا نستورد مدينة، ولا نترجم خريطة. نبني خريطة مصر كما يسير فيها المصري.</p>
   </div>
 </section>
 
 <section class="block">
   <div class="wrap">
-    <h2>الهدف والمرحلة</h2>
-    <p>الهدف تغطية مصر بكل وسائل المواصلات. والمرحلة الحالية هي القاهرة الكبرى، وتغطيتها جزئية: لا تشمل مونوريل غرب النيل في التخطيط، ولا الترام، ولا الإسكندرية، ولا بقية المحافظات، ولا النقل بين المحافظات.</p>
+    <h2>يوم راكب</h2>
+    <p class="lede">خمس لحظات يتكرر فيها السؤال نفسه: كيف أصل؟</p>
+    <div class="ab-scenes">
+      <article class="ab-card">
+        <div class="ab-chip"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="3" width="12" height="13" rx="3"/><path d="M6 10h12M9 16l-2 4M15 16l2 4"/></svg></div>
+        <h3>في السابعة صباحًا</h3>
+        <p>على الموقف أكثر من طريق: المترو، والقطار الكهربائي الخفيف، ومونوريل شرق النيل، والأتوبيس. تعرضها نقطة في خطة واحدة، لا في أربعة تطبيقات.</p>
+      </article>
+      <article class="ab-card">
+        <div class="ab-chip"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div>
+        <h3>كم تستغرق الرحلة؟</h3>
+        <p>يعرض التطبيق نطاقًا زمنيًا تقديريًا، وسعرًا تقديريًا بالجنيه عند توفر بيانات الأجرة. النطاق والافتراضات مكتوبان على الشاشة، ولا يدّعي التطبيق دقة لا يملكها.</p>
+      </article>
+      <article class="ab-card">
+        <div class="ab-chip"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 8.5c5-4 13-4 18 0"/><path d="M6.5 12.5c3.2-2.6 7.8-2.6 11 0"/><path d="M10 16.4c1.2-1 2.8-1 4 0"/><path d="M12 20h.01"/></svg></div>
+        <h3>وتحت الأرض ينقطع الاتصال</h3>
+        <p>المسارات والمحطات مضمّنة في التطبيق، فتعمل دون إنترنت. تبقى الخطة في يدك في نفق المترو كما في الشارع.</p>
+      </article>
+      <article class="ab-card">
+        <div class="ab-chip"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="10" width="16" height="10" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0"/></svg></div>
+        <h3>بلا حساب</h3>
+        <p>لا تسجيل، ولا كلمة مرور، ولا انتظار. تفتح التطبيق وتخطط، وتبقى اختياراتك على جهازك.</p>
+      </article>
+      <article class="ab-card">
+        <div class="ab-chip"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 6h14M12 6v13M7 19h10"/></svg></div>
+        <h3>وبالعربية أولًا</h3>
+        <p>أسماء المحطات والخطوط كما ينطقها الراكب المصري، وواجهة عربية باتجاه صحيح، وإنجليزية عند الحاجة.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="ab-band">
+  <div class="wrap">
+    <div class="ab-chip"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M15 9l-2.2 4.8L8 16l2.2-4.8z"/></svg></div>
+    <h2>لك، إن كنت زائرًا</h2>
+    <p>أن ترى مصر كما يراها المصريون، لا من خلف زجاج. تركب المترو في ساعة الذروة، وتنزل في شارع لا يعرفه الدليل، وتصل إلى معلم تاريخي بعد أن عرفت الطريق إليه. تخطط نقطة لك هذه الرحلة: من محطتك إلى معلمك، بالوسائل التي يستخدمها أهل المدينة، بخطوات معلومة وحدود واضحة. أن تختلط بواقع المدينة لا يعني أن تسير بلا خطة؛ يعني أن تعرف خطتك قبل أن تخرج.</p>
   </div>
 </section>
 
 <section class="block">
   <div class="wrap">
-    <h2>الاسم والهوية</h2>
-    <ul class="list">
-      <li><strong>الاسم:</strong> نقطة، وبالإنجليزية Noqta.</li>
-      <li><strong>الشعار اللفظي:</strong> «رحلتك تبدأ بنا».</li>
-      <li><strong>اللونان:</strong> الكحلي <span class="small">(#0F2B46)</span> للرأس والأزرار والعناوين، والبرتقالي <span class="small">(#FF6B35)</span> للعلامة والتفاصيل.</li>
-      <li><strong>الخط:</strong> IBM Plex Sans Arabic، بوزنين: 400 و700، وبترخيص SIL Open Font License 1.1.</li>
-      <li><strong>الشخصية:</strong> الهدهد، برسوم خاصة بالمشروع.</li>
-    </ul>
+    <h2>القلب: راكب يفيد راكبًا</h2>
+    <p class="lede">أثر التطبيق لا يُقاس بعدد التحميلات، بل بعدد الرحلات التي كانت ستُلغى لولا وضوحها.</p>
+    <div class="ab-scenes">
+      <article class="ab-card">
+        <div class="ab-chip"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 17h16"/><rect x="6" y="7" width="12" height="7" rx="2"/><circle cx="9" cy="19" r="1.4"/><circle cx="15" cy="19" r="1.4"/></svg></div>
+        <h3>راكب يفيد راكبًا</h3>
+        <p>كل راكب يعرف ما لا تعرفه الخريطة: أن الأتوبيس وصل. زر واحد عند الموقف يرسل بلاغًا يفيد من يأتي بعده، ولا يُقبل إلا من داخل ٢٥٠ مترًا من الموقف.</p>
+      </article>
+      <article class="ab-card">
+        <div class="ab-chip"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 18c3-1 4-6 8-6s5 5 8 6"/><path d="M12 3v4"/></svg></div>
+        <h3>شارع أهدأ وهواء أنظف</h3>
+        <p>حين تصبح الرحلة أوضح، يصبح النقل الجماعي الاختيار الأسهل. قرار أسهل يعني سيارة أقل على الطريق: ازدحام أقل، وضوضاء أقل، وهواء أنظف لمن يسير في الشارع.</p>
+      </article>
+      <article class="ab-card">
+        <div class="ab-chip"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l2.2 5.2L20 9l-4 3.8.9 5.6L12 15.8 7.1 18.4 8 12.8 4 9l5.8-.8z"/></svg></div>
+        <h3>ثقافة على الطريق، وسياحة من الداخل</h3>
+        <p>تربط نقطة الرحلة بالمعالم التاريخية، فيصبح الطريق اليومي بابًا إلى الثقافة، ويجد الزائر معلومة موثوقة لا إشاعة. وحين يعلم المصري أن معلمًا يبعد محطتين، تبدأ السياحة من الداخل.</p>
+      </article>
+      <article class="ab-card">
+        <div class="ab-chip"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h9l3 3v13H6z"/><path d="M9 10h6M9 14h4"/></svg></div>
+        <h3>ما نقوله يمكن الرجوع إليه</h3>
+        <p>أسعار الاشتراكات موثّقة بمصادرها وتاريخ استلامها، والشبكة موصوفة كما هي، وما لا نعرفه نقول إننا لا نعرفه.</p>
+      </article>
+    </div>
+    <div class="ab-soft">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l7 3v6c0 4.4-3 7.4-7 9-4-1.6-7-4.6-7-9V6z"/></svg>
+      <p>والخصوصية ليست بندًا في الشروط: لا قراءة للموقع في الخلفية، ولا يُرسل بلاغ دون ضغطة.</p>
+    </div>
   </div>
 </section>
 
 <section class="block">
   <div class="wrap">
-    <h2>الحالة</h2>
-    <p>المشروع في مرحلة تجريبية، ولا يوجد إصدار عام ولا موعد معلن له. ومراجعة حقوق البيانات مفتوحة، وهي مسجّلة في المشروع كما هي دون تجاوزها في الوصف.</p>
+    <h2>ما نبنيه بعد ذلك</h2>
+    <span class="ab-road-note">اتجاهات نعمل عليها، لا ميزات مكتملة، ولا مواعيد لها</span>
+    <div class="ab-road">
+      <div class="ab-stop">
+        <h3>أمان السيدة الراكبة</h3>
+        <p>تنبيه قبل بدء الرحلة إذا كان في المسار مناطق سُجّلت فيها تحذيرات أكثر من غيرها، فتختار الوقت أو المسار عن علم. إشارات عامة مبنية على بلاغات موثّقة، لا اتهامات لأشخاص أو أماكن.</p>
+      </div>
+      <div class="ab-stop">
+        <h3>أمان المشاة</h3>
+        <p>الطريق إلى المحطة جزء من الرحلة. تعمل نقطة على أن تدل خطة السير على معابر مخصصة معلومة، وأن تنبّه عند مقاطع عبور سُجّلت فيها حوادث أكثر.</p>
+      </div>
+      <div class="ab-stop">
+        <h3>جودة البيانات</h3>
+        <p>أن تقدم المنصة الواحدة أكثر من إجابة: أسرع طريق، وأأمنه، وأرخصه، وأقصره، وأقلّه تبديلًا. يختار الراكب المعيار الذي يهمه.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>مبادئنا</h2>
+    <div class="ab-principle"><span class="num">١</span><p>تُكتب الحدود على الشاشة، ولا تُخفى.</p></div>
+    <div class="ab-principle"><span class="num">٢</span><p>لكل رقم مصدره وتاريخه.</p></div>
+    <div class="ab-principle"><span class="num">٣</span><p>لا نعلن موعد إطلاق قبل أن يصبح حقيقة.</p></div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>أين نقف اليوم</h2>
+    <div class="card">
+      <ul class="ab-limits">
+        <li>نقطة في مرحلة تجريبية على جوجل بلاي.</li>
+        <li>التغطية الحالية القاهرة الكبرى، وهي جزئية.</li>
+        <li>لا تشمل مونوريل غرب النيل في التخطيط، ولا الترام، ولا الإسكندرية، ولا بقية المحافظات، ولا النقل بين المحافظات.</li>
+      </ul>
+      <p class="ab-src">مثال على طريقة عرض المصدر: أسعار الاشتراكات الرسمية للمترو وLRT ومونوريل شرق النيل، بيان رسمي، تاريخ الاستلام ١٧ ديسمبر ٢٠٢٦.</p>
+    </div>
     <p class="mt"><a href="news.html">محطات المشروع</a></p>
   </div>
 </section>
+
+<div class="wrap"><p class="ab-ident">نقطة (Noqta) · رحلتك تبدأ بنا · الهدهد شخصية المشروع</p></div>
 
 </div>
 </main>
