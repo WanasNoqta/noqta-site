@@ -94,7 +94,7 @@
   <div class="wrap">
     <h2>Transport for Cairo: bus and microbus data</h2>
     <p><strong>Publisher:</strong> Transport for Cairo (TfC).</p>
-    <p><strong>What Noqta takes:</strong> the GTFS feed for the Cairo road transport network. The app bundles a subset of it: 157 routes, 276 directions, 1,280 stops and 6 agencies. The full feed is published as a data file below, for the app's use. TfC's page for the feed reports 2,997 features in the stops layer.</p>
+    <p><strong>What Noqta takes:</strong> the GTFS feed for the Cairo road transport network. The app bundles a subset of it: 157 routes, 276 directions, 1,280 stops and 6 agencies. The full feed is published as a data file below, for the app's use. TfC's page for the feed reports 2,997 features in the stops layer. Noqta takes the feed directly from TfC's own portal.</p>
     <p><strong>Licence:</strong> Creative Commons Attribution 4.0 (CC BY 4.0), as TfC publishes it on the dataset's own page.</p>
     <ul class="list">
       <li><a href="https://data.transportforcairo.com/data/cairo/gtfs-for-public-road-transport/">The publisher's dataset page</a>, which reads: "Licence: Creative Commons Attribution 4.0. Credit: Transport for Cairo (TfC)."</li>
@@ -174,11 +174,10 @@
 
 <section class="block">
   <div class="wrap">
-    <h2>A third-party record that conflicts with the publisher</h2>
-    <p>The Mobility Database catalogue lists the same feed as record <code>mdb-3355</code> under <strong>CC-BY-NC-SA-2.0</strong>. That is a field inside the catalogue, and the page itself says it was added by the catalogue's team: "License was added by the Mobility Database team based on either 1) a submission authorized by the transit provider 2) review of the transit providers website." Its latest stored copy is dated 9 July 2026, so it also lags the current feed.</p>
-    <p>The record is not a statement by TfC. The reference on this page is what TfC publishes on the dataset page and in its machine-readable record, and both are archived, with the catalogue record, in the <a href="https://github.com/WanasNoqta/noqta-site/tree/main/docs/licences/evidence/2026-12-20">evidence record</a> dated 2026-12-20.</p>
-  </div>
-</section>
+    <h2>A third-party catalogue record</h2>
+    <p>Transport for Cairo is the sole source and licensor of the bus data. The Mobility Database is a catalogue, not a party to the data or to its licence: it indexes feeds, and for this feed it lists record <code>mdb-3355</code> under <strong>CC-BY-NC-SA-2.0</strong>, a field inside the catalogue that its page says the catalogue's team added: "License was added by the Mobility Database team based on either 1) a submission authorized by the transit provider 2) review of the transit providers website."</p>
+    <p>We checked that record and did not adopt it, because TfC publishes the licence on the dataset page and in its machine-readable record. Both are archived, with the catalogue record, in the <a href="https://github.com/WanasNoqta/noqta-site/tree/main/docs/licences/evidence/2026-12-20">evidence record</a> dated 2026-12-20.</p>
+  </section>
 
 <section class="block">
   <div class="wrap">
@@ -187,7 +186,7 @@
       <li>The source and licence of the metro data file are not documented, as stated above, and the question is not settled.</li>
       <li>The ODbL review of the station coordinates taken from OpenStreetMap is open.</li>
       <li>The bus data is from 2025, and lines may have changed.</li>
-      <li>The conflicting Mobility Database record is recorded above as it stands and is not adopted.</li>
+      <li>The Mobility Database catalogue record is described above and was not adopted.</li>
     </ul>
   </div>
 </section>
