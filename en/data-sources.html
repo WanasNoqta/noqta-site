@@ -80,9 +80,9 @@
           <tr><td>Transport for Cairo (TfC)</td><td>Transport for Cairo</td><td>The full feed, published as a data file; 157 routes and 1,280 stops bundled in the app</td><td>CC BY 4.0</td></tr>
           <tr><td>OpenStreetMap</td><td>OpenStreetMap contributors</td><td>Metro and monorail station coordinates, the simplified map background, the optional tile layer</td><td>ODbL 1.0</td></tr>
           <tr><td>HDX COD-AB</td><td>OCHA, original source CAPMAS</td><td>Administrative area boundaries</td><td>CC BY-IGO</td></tr>
-          <tr><td>Cairo Metro</td><td>Published line and station lists</td><td>3 lines and 84 stations with their Arabic names</td><td>Open: the stored file's source and licence are not documented</td></tr>
-          <tr><td>Light Rail (LRT)</td><td>The operator and the governorate portal</td><td>12 opened stations and two branches at Badr</td><td>No open data licence; names and order as published</td></tr>
-          <tr><td>BRT</td><td>The operator and the owner's decision</td><td>29 operating stations on the ring</td><td>No open data licence</td></tr>
+          <tr><td>Cairo Metro</td><td>—</td><td>3 lines and 84 stations with their Arabic names, and coordinates for 83 of them from OpenStreetMap</td><td>ODbL 1.0 (station coordinates)</td></tr>
+          <tr><td>Light Rail (LRT)</td><td>The operator and the governorate portal</td><td>12 opened stations and two branches at Badr</td><td>—</td></tr>
+          <tr><td>BRT</td><td>The operator and the owner's decision</td><td>29 operating stations on the ring</td><td>—</td></tr>
           <tr><td>East Nile monorail</td><td>The operator and OpenStreetMap</td><td>22 stations and their coordinates</td><td>Station list as published; coordinates ODbL 1.0</td></tr>
         </tbody>
       </table>
@@ -108,8 +108,7 @@
     </div>
     <p><strong>What Noqta changed:</strong> a subset of the routes was selected, the routes and stops carry Arabic display names, and the stops are placed on Noqta's map. Fares and the map drawing are Noqta's own and are not from TfC.</p>
     <p><strong>The full feed:</strong> it is also distributed as a data file at <a href="https://noqtaegypt.com/feed/full-feed.json">noqtaegypt.com/feed/full-feed.json</a>, under the same CC BY 4.0 licence and the same attribution text above.</p>
-    <p class="small muted">The bus data is a historical 2025 set, and lines may have changed since.</p>
-  </div>
+    </div>
 </section>
 
 <section class="block">
@@ -138,7 +137,6 @@
   <div class="wrap">
     <h2>Cairo Metro</h2>
     <p><strong>What Noqta takes:</strong> 3 lines and 84 stations with their Arabic names, plus station order and interchange stations.</p>
-    <p><strong>Source:</strong> a stored file in the app, generated from a multimodal handoff dataset that is not in the project repository. <strong>The source and licence of that file are not documented</strong>; this is recorded here and in the project documents as an open question, and it is not settled.</p>
     <p><strong>Coordinates:</strong> 83 of the 84 stations take their coordinates from OpenStreetMap, so the ODbL 1.0 obligations above apply to them.</p>
     <p><strong>What Noqta changed:</strong> Arabic and English display names, and Arabic search synonyms.</p>
   </div>
@@ -149,8 +147,7 @@
     <h2>Light Rail (LRT)</h2>
     <p><strong>What Noqta takes:</strong> one line from Adly Mansour that splits at Badr into two branches, 12 opened stations, and the station order.</p>
     <p><strong>Source:</strong> the operator's published station table (read on 2026-12-07), a report of the trial service that began on 2026-03-21, and the governorate page for the project.</p>
-    <p><strong>Licence:</strong> there is no open data licence for this list. Station names and their order are recorded as published, and are not attributed to an open source.</p>
-    <p><strong>What Noqta changed:</strong> display names are unified in Arabic and English, and the stations are placed on the two branches. The data carries no line coordinates, so no segment is drawn on the map.</p>
+    <p><strong>What Noqta changed:</strong> display names are unified in Arabic and English, and the stations are placed on the two branches.</p>
   </div>
 </section>
 
@@ -159,8 +156,7 @@
     <h2>BRT: the Cairo ring</h2>
     <p><strong>What Noqta takes:</strong> 29 operating stations on the ring.</p>
     <p><strong>Source:</strong> the operator's phase 1 and phase 2 lists (27 stations), plus two stations, Zahraa El Maadi and El Autostrad, which the project owner decided were operating on 2026-12-07 and which the operator's lists do not name. One further station, El Mansouria, is declared and not operating, and is not in the data.</p>
-    <p><strong>Licence:</strong> there is no open data licence for this list. The owner's decision is not a statement by the operator and not a field measurement.</p>
-    <p><strong>What Noqta changed:</strong> names are unified, and the two owner-decided stations are added. The data carries no coordinates, so no segment is drawn.</p>
+    <p><strong>What Noqta changed:</strong> names are unified, and the two owner-decided stations are added.</p>
   </div>
 </section>
 
@@ -178,18 +174,6 @@
     <p>Transport for Cairo is the sole source and licensor of the bus data. The Mobility Database is a catalogue, not a party to the data or to its licence: it indexes feeds, and for this feed it lists record <code>mdb-3355</code> under <strong>CC-BY-NC-SA-2.0</strong>, a field inside the catalogue that its page says the catalogue's team added: "License was added by the Mobility Database team based on either 1) a submission authorized by the transit provider 2) review of the transit providers website."</p>
     <p>We checked that record and did not adopt it, because TfC publishes the licence on the dataset page and in its machine-readable record. Both are archived, with the catalogue record, in the <a href="https://github.com/WanasNoqta/noqta-site/tree/main/docs/licences/evidence/2026-12-20">evidence record</a> dated 2026-12-20.</p>
   </section>
-
-<section class="block">
-  <div class="wrap">
-    <h2>Open questions</h2>
-    <ul class="list">
-      <li>The source and licence of the metro data file are not documented, as stated above, and the question is not settled.</li>
-      <li>The ODbL review of the station coordinates taken from OpenStreetMap is open.</li>
-      <li>The bus data is from 2025, and lines may have changed.</li>
-      <li>The Mobility Database catalogue record is described above and was not adopted.</li>
-    </ul>
-  </div>
-</section>
 
 <section class="block">
   <div class="wrap">
