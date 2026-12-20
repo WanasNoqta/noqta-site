@@ -33,7 +33,7 @@
 ده اللي بيخلي لينك `https://noqtaegypt.com/...` يفتح التطبيق على أندرويد.
 
 محتاج:
-- `package_name`: اسم حزمة التطبيق.
+- `package_name`: **com.noqta.app** (متأكد من app.json ومن docs/releases/0.4.17.md).
 - `sha256_cert_fingerprints`: بصمة شهادة التوقيع من Play Console → App integrity → App signing. لو فيه أكتر من شهادة (توقيع جوجل + مفتاح الرفع) تحط الاتنين في المصفوفة.
 
 ومحتاج كمان من فريق التطبيق: intent filter في `AndroidManifest.xml` بـ`android:autoVerify="true"` للهوست `noqtaegypt.com`.
@@ -44,6 +44,8 @@
 ده اللي بيخلي نفس اللينك يفتح تطبيق iOS لو موجود.
 
 محتاج: `TEAM_ID` و`BUNDLE_ID` من حساب Apple Developer.
+
+**مفيش نسخة iOS دلوقتي:** app.json مفيهوش مفتاح ios، ومفيش مجلد ios، وeas.json فيه بروفايل أندرويد بس. الملف ده يفضل قالب لحد ما يبقى فيه بناء iOS فعلي، ومينفعش يتقال في أي مكان إن فيه تطبيق iOS.
 ملاحظات: الملف من غير امتداد، ويترد كـ`application/json`، ومن غير redirect. لو النسخة على iOS 12 لازم صيغة قديمة (`appID` + `paths`) بدل `appIDs` + `components`.
 
 ## اللي مستني التطبيق ينشر
