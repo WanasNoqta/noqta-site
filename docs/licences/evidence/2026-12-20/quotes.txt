@@ -23,11 +23,3 @@ Licence: Creative Commons Attribution 4.0. Credit: Transport for Cairo (TfC).
   "id": "cairo/gtfs-for-public-road-transport"
   "title": "GTFS for Public Road-Transport"
   feature count: 2997
-
-== mobilitydatabase-mdb-3355-2026-12-20.html (third-party record) ==
-  licence field: CC-BY-NC-SA-2.0
-  page title: Agyad GTFS Schedule Feed - Mobility Database
-  licence note (aria-label on the info icon): License was added by the Mobility Database team based on either 1) a submission authorized by the transit provider 2) review of the transit providers website.
-  latest stored copy: Thu Jul 09 2026
-  JSON-LD license: https://creativecommons.org/licenses/by-nc-sa/2.0/
-  JSON-LD url: https://mobilitydatabase.org/feeds/gtfs/mdb-3355
