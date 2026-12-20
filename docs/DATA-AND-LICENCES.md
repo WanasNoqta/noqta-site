@@ -19,12 +19,6 @@ Last reviewed 20 December 2026.
 - The licence statement is on the publisher's pages, not inside the GTFS zip, which carries no licence file.
 - Evidence: `docs/licences/evidence/2026-12-20/` holds the raw copies, screenshots, retrieval times and SHA-256 hashes, plus Wayback snapshots.
 
-## The Mobility Database record: checked, not adopted
-
-- Record mdb-3355 lists the same feed under CC-BY-NC-SA-2.0. The field is the catalogue's own: its page says the licence "was added by the Mobility Database team based on either 1) a submission authorized by the transit provider 2) review of the transit providers website", and its latest stored copy is 9 July 2026.
-- The Mobility Database is a catalogue. It is not a party to the data and not a party to the licence. Our licence comes from TfC's own published terms.
-- Decision: the catalogue record is recorded in the evidence folder and not adopted.
-
 ## Cairo Metro
 
 - **Gap:** the stored metro file was generated from a multimodal handoff dataset that is not in the repository. Its source and licence are not documented, and that remains unresolved. This is why the public page names no publisher and no licence for the line and station list.
