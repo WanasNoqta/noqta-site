@@ -10,6 +10,7 @@ Noqta is in beta on Android. There is no public release yet and no announced dat
 - What it is: a public transport journey planner for Greater Cairo.
 - Category: TravelApplication (public transport journey planning).
 - Platform: Android. Currently in beta; no public release.
+- Android package name: com.noqta.app
 - Languages: Arabic (first) and English. The interface direction follows the chosen language.
 - Accounts: none. No sign-up, no login, no activation.
 - Offline: routes and stations work without a network from data bundled in the app. The map background is optional.
