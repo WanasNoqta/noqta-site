@@ -17,6 +17,7 @@ Last reviewed 20 December 2026.
 - Machine-readable record: https://data.transportforcairo.com/catalog/cairo/gtfs-for-public-road-transport/collection.json — `"license": "CC-BY-4.0"`, providers = Transport for Cairo with roles producer, licensor, host.
 - Citation the publisher asks for: "Transport for Cairo (TfC) (2026). [Cairo] GTFS for Public Road-Transport [Data set]. Transport for Cairo open data. https://data.transportforcairo.com/data/cairo/gtfs-for-public-road-transport/"
 - The licence statement is on the publisher's pages, not inside the GTFS zip, which carries no licence file.
+- What Noqta ships from it: the feed's routes, directions, stops and agencies. Neither this file nor the public page carries a route or stop count for the bus data, because the app's coverage is moving from a subset of the feed to the whole feed and any count would be wrong on one side of that change. Attribution text on the page matches the app word for word.
 - Evidence: `docs/licences/evidence/2026-12-20/` holds the raw copies, screenshots, retrieval times and SHA-256 hashes, plus Wayback snapshots.
 
 ## Cairo Metro
