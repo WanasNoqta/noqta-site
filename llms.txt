@@ -4,14 +4,18 @@
 
 Noqta is in beta on Android. There is no public release yet and no announced date. Coverage is Greater Cairo and partial. There are no accounts and no sign-up, and routes and stations work offline from data bundled in the app. Time ranges and fares are estimates, not guarantees, and the app does not rank routes as fastest or cheapest; ordering is by stops and transfers.
 
-- Arabic name: نقطة
-- English name: Noqta
-- Category: public transport journey planning (TravelApplication)
-- Platform: Android (beta)
-- Languages: Arabic and English
-- Coverage: Greater Cairo, Egypt (partial; excludes the West Nile Monorail for planning, trams, Alexandria and inter-city travel)
-- Contact: info@noqtaegypt.com
-- Site languages: Arabic (default) and English
+## App
+
+- Name: نقطة (Arabic), Noqta (English). The full name used in listings is "نقطة — Noqta Egypt".
+- What it is: a public transport journey planner for Greater Cairo.
+- Category: TravelApplication (public transport journey planning).
+- Platform: Android. Currently in beta; no public release.
+- Languages: Arabic (first) and English. The interface direction follows the chosen language.
+- Accounts: none. No sign-up, no login, no activation.
+- Offline: routes and stations work without a network from data bundled in the app. The map background is optional.
+- Data: bundled, with sources named on the site. Bus data is a historical 2025 set and may be out of date.
+- Developer: Muhammad Abuleinin (محمد أبوالعينين), founder of Noqta.
+- Official site: https://noqtaegypt.com/
 
 ## Pages
 - [Home, Arabic](https://noqtaegypt.com/): what the app does, in six functions with their limits.
@@ -28,4 +32,4 @@ Noqta is in beta on Android. There is no public release yet and no announced dat
 - [Terms](https://noqtaegypt.com/terms.html)
 
 ## ملخص بالعربية
-نقطة تطبيق أندرويد لتخطيط رحلات المواصلات العامة في القاهرة الكبرى: مترو الأنفاق (الخطوط 1-3)، القطار الكهربائي الخفيف LRT، مونوريل شرق النيل، BRT، الأتوبيس والميني باص. التطبيق في مرحلة تجريبية على أندرويد، ولا يوجد إصدار عام ولا موعد معلن له. التغطية جزئية داخل القاهرة الكبرى. لا يحتاج حسابًا ولا تسجيلًا، والمسارات والمحطات تعمل دون إنترنت. الزمن والسعر تقديريان وليسا مضمونين. للتواصل: info@noqtaegypt.com
+نقطة تطبيق أندرويد لتخطيط رحلات المواصلات العامة في القاهرة الكبرى: مترو الأنفاق (الخطوط 1-3)، القطار الكهربائي الخفيف LRT، مونوريل شرق النيل، BRT، الأتوبيس والميني باص. التطبيق في مرحلة تجريبية على أندرويد، ولا يوجد إصدار عام ولا موعد معلن له. التغطية جزئية داخل القاهرة الكبرى. لا يحتاج حسابًا ولا تسجيلًا، والمسارات والمحطات تعمل دون إنترنت. الزمن والسعر تقديريان وليسا مضمونين. المؤسس: محمد أبوالعينين. للتواصل: info@noqtaegypt.com
