@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "@id": "https://noqtaegypt.com/#app",
+  "name": "نقطة",
+  "alternateName": ["Noqta", "Noqta Egypt", "نقطة — Noqta Egypt"],
+  "applicationCategory": "TravelApplication",
+  "applicationSubCategory": "Public transport journey planner",
+  "operatingSystem": "Android",
+  "inLanguage": ["ar", "en"],
+  "url": "https://noqtaegypt.com/",
+  "description": "تطبيق تخطيط رحلات المواصلات العامة في القاهرة الكبرى. يعرض المسارات المباشرة والمسارات بتحويلين كحد أقصى، ولكل مسار عدد التحويلات والمحطات ونطاق زمني تقديري وسعر تقديري بالجنيه. يعمل دون اتصال للمسارات والمحطات، ولا يحتاج حسابًا أو تسجيلًا.",
+  "featureList": [
+    "تخطيط الرحلة بين نقطة بداية ووجهة",
+    "عرض المسارات المباشرة والمسارات بتحويلين كحد أقصى",
+    "عدد التحويلات وعدد المحطات ونطاق زمني تقديري لكل مسار",
+    "سعر تقديري بالجنيه عند توفر بيانات الأجرة",
+    "العمل دون اتصال للمسارات والمحطات",
+    "قائمة معالم مرتبطة بمحطات المترو"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Muhammad Abuleinin",
+    "alternateName": "محمد أبوالعينين"
+  },
+  "publisher": { "@id": "https://noqtaegypt.com/#organization" },
+  "installUrl": "TODO_PLAY_STORE_URL",
+  "screenshot": "TODO_SCREENSHOT_URL",
+  "offers": {
+    "@type": "Offer",
+    "price": "TODO_CONFIRM_PRICE_OR_0",
+    "priceCurrency": "EGP"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "TODO_RATING_VALUE",
+    "ratingCount": "TODO_RATING_COUNT"
+  },
+  "potentialAction": {
+    "@type": "InstallAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "TODO_PLAY_STORE_URL",
+      "actionPlatform": [
+        "http://schema.org/AndroidPlatform",
+        "http://schema.org/MobileWebPlatform"
+      ],
+      "httpMethod": "GET",
+      "contentType": "text/html"
+    }
+  }
+}
