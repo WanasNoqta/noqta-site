@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["TODO_TEAM_ID.TODO_BUNDLE_ID"],
+        "components": [
+          { "/": "/", "comment": "Open every path on noqtaegypt.com in the Noqta app" }
+        ]
+      }
+    ]
+  }
+}
