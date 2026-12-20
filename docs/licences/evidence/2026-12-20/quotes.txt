@@ -1,0 +1,33 @@
+Exact strings, read 2026-12-20 (UTC 09:26) from the files in this folder.
+Each block names the file and the element it came from. Nothing here is paraphrased.
+
+== tfc-licence-page-2026-12-20.html ==
+[p.fine, under the download buttons]
+Licence: Creative Commons Attribution 4.0. Credit: Transport for Cairo (TfC).
+  licence link target: https://creativecommons.org/licenses/by/4.0/
+
+[Info table rows]
+  Place = Greater Cairo
+  Features = 2,997
+  Geometry = Point
+  Licence = Creative Commons Attribution 4.0
+  Attribution = Transport for Cairo (TfC)
+  Former portal id = document 88
+
+[h3 Cite]
+  Transport for Cairo (TfC) (2026). [Cairo] GTFS for Public Road-Transport [Data set]. Transport for Cairo open data. https://data.transportforcairo.com/data/cairo/gtfs-for-public-road-transport/
+
+== tfc-stac-collection-2026-12-20.json ==
+  "license": "CC-BY-4.0"
+  provider: name="Transport for Cairo" roles=["producer", "licensor", "host"] url="https://transportforcairo.com"
+  "id": "cairo/gtfs-for-public-road-transport"
+  "title": "GTFS for Public Road-Transport"
+  feature count: 2997
+
+== mobilitydatabase-mdb-3355-2026-12-20.html (third-party record) ==
+  licence field: CC-BY-NC-SA-2.0
+  page title: Agyad GTFS Schedule Feed - Mobility Database
+  licence note (aria-label on the info icon): License was added by the Mobility Database team based on either 1) a submission authorized by the transit provider 2) review of the transit providers website.
+  latest stored copy: Thu Jul 09 2026
+  JSON-LD license: https://creativecommons.org/licenses/by-nc-sa/2.0/
+  JSON-LD url: https://mobilitydatabase.org/feeds/gtfs/mdb-3355
