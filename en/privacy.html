@@ -68,6 +68,7 @@
     <h2>Privacy</h2>
     <p class="lede">What is read, what is stored, what is sent, and where.</p>
     <p>The application contains no analytics or tracking tools.</p>
+    <p class="mt small muted">Last updated: 22 December 2026.</p>
   </div>
 </section>
 
@@ -98,6 +99,7 @@
     <ul class="list">
       <li><strong>Bus arrival report:</strong> the server uses the coordinates to check that the rider is within 250 metres of the stop and stores none of them. It keeps the stop, the route, the time and a daily hashed network fingerprint.</li>
       <li><strong>Recorded trip:</strong> sent at the rider's request, kept in the trips server for thirty days, then deleted.</li>
+      <li><strong>Reports from «Share with us»:</strong> sent when the rider sends them, or when the connection returns if they were written offline. What is sent: the report text and its type, the app version, the device platform, the time it was written, and any details the rider types such as the station name. No name, number or email is collected automatically, and a contact method is sent only if the rider types one. Reports are used to review and correct line, landmark and fare data.</li>
       <li><strong>Map tiles:</strong> requested from the public map server in online mode only, when the map background is switched on, and only for the visible area. Offline mode stops these requests.</li>
       <li><strong>External links:</strong> opened outside the application only when tapped.</li>
     </ul>
@@ -109,6 +111,15 @@
     <h2>Application permissions</h2>
     <p>The application requests foreground location permission. Its permission text states that location is read by the "My location" button and on the empty journey screen, that a bus arrival report reads location once at the time of sending to confirm proximity to the stop, and that there is no background reading and no location stored on the device.</p>
     <p>External storage, system alert and vibration permissions are blocked, and application backup is disabled.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>Deleting data</h2>
+    <p>The app has no accounts: no sign-in and no user profile, so there is no account to delete.</p>
+    <p>All data held on the device (settings, choices, shortcuts and cached map tiles) is cleared by the clear action in the app settings. A recorded trip is deleted from the device after it is sent or after seven days, whichever comes first, and from the trips server after thirty days. The clear action does not delete reports already sent, nor a contact method typed into a report.</p>
+    <p>To request deletion of any data sent to the servers, or of any contact method typed into a report, email <a href="mailto:info@noqtaegypt.com">info@noqtaegypt.com</a> and say what you want deleted, with anything that helps identify it, such as the report text and its date.</p>
   </div>
 </section>
 
