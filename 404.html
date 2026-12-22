@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="/style.css">
 <script>
 (function () {
-  // GitHub Pages serves this page for every 404, including /en/ URLs.
+  // Serve the English 404 page for /en/ URLs.
   if (/\/en\//.test(location.pathname) && !/\/en\/404\.html$/.test(location.pathname)) {
     location.replace(location.origin + "/en/404.html");
   }
