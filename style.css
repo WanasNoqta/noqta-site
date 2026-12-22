@@ -221,6 +221,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 main { display: block; }
 .block { padding-block: 32px; }
 .block + .block { border-top: 1px solid var(--border-hairline); }
+.block h1,
 .block h2 {
   font-size: clamp(1.3rem, 3.4vw, 1.6rem);
   line-height: 1.35;
