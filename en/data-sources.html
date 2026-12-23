@@ -66,7 +66,7 @@
   <div class="wrap">
     <h1>Data sources and licences</h1>
     <p class="lede">Every source Noqta ships: who publishes it, what Noqta takes from it, its licence and the licence link, the attribution text, and what Noqta changed. This page is the reference the in-app "Data sources" card points to.</p>
-    <p class="small muted">Last updated 20 December 2026.</p>
+    <p class="small muted">Last updated 23 December 2026.</p>
   </div>
 </section>
 
@@ -80,6 +80,7 @@
         <tbody>
           <tr><td>Transport for Cairo (TfC)</td><td>Transport for Cairo</td><td>The GTFS feed for the Cairo road transport network, published as a data file</td><td>CC BY 4.0</td></tr>
           <tr><td>OpenStreetMap</td><td>OpenStreetMap contributors</td><td>Metro and monorail station coordinates, the simplified map background, the optional tile layer</td><td>ODbL 1.0</td></tr>
+          <tr><td>Mapbox</td><td>Mapbox</td><td>Turning a typed address or area into coordinates (geocoding)</td><td>Mapbox Terms of Service</td></tr>
           <tr><td>HDX COD-AB</td><td>OCHA, original source CAPMAS</td><td>Administrative area boundaries</td><td>CC BY-IGO</td></tr>
           <tr><td>Cairo Metro</td><td>—</td><td>The lines and stations with their Arabic names, and their coordinates from OpenStreetMap</td><td>ODbL 1.0 (station coordinates)</td></tr>
           <tr><td>Light Rail (LRT)</td><td>The operator and the governorate portal</td><td>The opened stations and the two branches at Badr</td><td>—</td></tr>
@@ -120,6 +121,17 @@
     <p><strong>Licence:</strong> Open Database License (ODbL) 1.0, <a href="https://opendatacommons.org/licenses/odbl/1-0/">licence text</a>.</p>
     <p><strong>Attribution text:</strong> "© OpenStreetMap contributors (ODbL)", with the licence text linked in the app.</p>
     <p><strong>What Noqta changed:</strong> the background is simplified and projected, and stations and places carry Arabic and English display names. The bundled background is not a complete basemap.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>Mapbox</h2>
+    <p><strong>Publisher:</strong> Mapbox.</p>
+    <p><strong>What Noqta takes:</strong> turning a typed address or area into coordinates (geocoding) through the Mapbox Geocoding API, to set the starting point or the destination. The result is used at that moment and is neither stored nor cached on the server.</p>
+    <p><strong>Licence:</strong> use under the <a href="https://www.mapbox.com/legal/tos">Mapbox Terms of Service</a>.</p>
+    <p><strong>Attribution text:</strong> the notice Mapbox returns with every result, shown as it is: "NOTICE: © 2023 Mapbox and its suppliers. All rights reserved. Use of this data is subject to the Mapbox Terms of Service (https://www.mapbox.com/about/maps/). This response and the information it contains may not be retained.". The year at the start of the notice follows what the API returns.</p>
+    <p><strong>What Noqta changed:</strong> nothing in the geocoding result; it is used as returned.</p>
   </div>
 </section>
 
