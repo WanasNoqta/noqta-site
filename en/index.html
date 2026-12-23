@@ -120,6 +120,17 @@ html[lang="en"] .np-hero .np-p1{max-width:268px;text-wrap:pretty}
 .np-hero .np-shot{background:linear-gradient(180deg,#D8D0C5 0 1.79%,#122A42 1.79% 100%)}
 #waitlist .btn-primary{background:#fff;color:var(--navy-900,#0F2B46)}
 #waitlist .btn-primary:hover{background:#E3EAF2}
+#wl-modal{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:16px}
+#wl-modal[hidden]{display:none}
+.wl-backdrop{position:absolute;inset:0;background:rgba(15,43,70,.58)}
+.wl-card{position:relative;width:100%;max-width:430px;background:#fff;color:#14202B;border-radius:18px;padding:24px;box-shadow:0 18px 50px rgba(15,43,70,.3);text-align:start}
+.wl-card h2{margin:0 0 8px;font-size:1.22rem;line-height:1.35;color:#0F2B46;padding-inline-end:36px}
+.wl-card p{margin:0 0 18px;line-height:1.65;font-size:.98rem}
+.wl-x{position:absolute;inset-inline-end:6px;top:6px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:0;border-radius:50%;background:transparent;color:#0F2B46;font-size:1.5rem;line-height:1;cursor:pointer}
+.wl-x:hover,.wl-x:focus-visible{background:#EEF2F7}
+.wl-card .wl-btn{display:flex;align-items:center;justify-content:center;min-height:48px;width:100%;text-align:center;font-size:1rem}
+body.wl-open{overflow:hidden}
+@media (max-width:480px){#wl-modal{padding:12px}.wl-card{padding:20px;border-radius:16px}}
 </style>
 <section class="np-hero" aria-labelledby="np-hero-title">
   <div class="np-arts" aria-hidden="true">
@@ -317,6 +328,43 @@ html[lang="en"] .np-hero .np-p1{max-width:268px;text-wrap:pretty}
     </nav>
   </div>
 </footer>
+
+<div id="wl-modal" hidden>
+  <div class="wl-backdrop" data-wl-close></div>
+  <div class="wl-card" role="dialog" aria-modal="true" aria-labelledby="wl-title" aria-describedby="wl-desc">
+    <button type="button" class="wl-x" data-wl-close aria-label="Close">&times;</button>
+    <h2 id="wl-title">Be one of the first to use Noqta</h2>
+    <p id="wl-desc">Sign up and we'll send your invite to the Android app when it's your turn.</p>
+    <a class="btn btn-primary wl-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfV7Mm3C90Q0UKKlErqkQTpop9YxvkclSNvxM3X75MSuIVisw/viewform" target="_blank" rel="noopener">Join the early access list</a>
+  </div>
+</div>
+<script>
+(function(){
+  var KEY='noqta.waitlist.seen';
+  try{ if(localStorage.getItem(KEY)) return; }catch(e){}
+  function init(){
+    var m=document.getElementById('wl-modal'); if(!m) return;
+    var last=null;
+    function open(){
+      last=document.activeElement;
+      m.hidden=false;
+      document.body.classList.add('wl-open');
+      var x=m.querySelector('.wl-x'); if(x) x.focus();
+    }
+    function close(){
+      if(m.hidden) return;
+      m.hidden=true;
+      document.body.classList.remove('wl-open');
+      try{ localStorage.setItem(KEY,'1'); }catch(e){}
+      if(last&&last.focus) last.focus();
+    }
+    m.addEventListener('click',function(e){ if(e.target.closest('[data-wl-close]')) close(); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape'||e.key==='Esc') close(); });
+    setTimeout(open,500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
+})();
+</script>
 <script src="../main.js?v=20261219f"></script>
 </body>
 </html>
