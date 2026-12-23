@@ -102,6 +102,7 @@
       <li><strong>Bus arrival report:</strong> the server uses the coordinates to check that the rider is within 250 metres of the stop and stores none of them. It keeps the stop, the route, the time and a daily hashed network fingerprint.</li>
       <li><strong>Recorded trip:</strong> sent at the rider's request, kept in the trips server for thirty days, then deleted.</li>
       <li><strong>Reports from «Share with us»:</strong> sent when the rider sends them, or when the connection returns if they were written offline. What is sent: the report text and its type, the app version, the device platform, the time it was written, and any details the rider types such as the station name. No name, number or email is collected automatically, and a contact method is sent only if the rider types one. Reports are used to review and correct line, landmark and fare data.</li>
+      <li><strong>Searching by address or area:</strong> the typed text is sent to the Mapbox Geocoding service to turn it into coordinates. The result is used to set the point, and is neither stored nor cached on our server.</li>
       <li><strong>Map tiles:</strong> requested from the public map server in online mode only, when the map background is switched on, and only for the visible area. Offline mode stops these requests.</li>
       <li><strong>External links:</strong> opened outside the application only when tapped.</li>
     </ul>
