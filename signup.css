@@ -51,7 +51,16 @@
 }
 .signup-btn:hover { filter: brightness(1.08); }
 .signup-btn:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
-.signup-btn[disabled] { opacity: .6; cursor: default; }
+.signup-btn[disabled] {
+  opacity: 1;
+  cursor: default;
+  background: var(--surface-tint);
+  border-color: var(--border-decorative);
+  color: var(--text-muted);
+}
+@media (prefers-color-scheme: dark) {
+  .signup-btn[disabled] { background: var(--surface-page); border-color: var(--border-decorative); color: var(--text-muted); }
+}
 .signup-note { margin: 2px 0 0; min-height: 1.2em; font-size: .92rem; color: var(--text-muted); }
 .signup-note.is-error { color: var(--warm-text); }
 .signup-done {
