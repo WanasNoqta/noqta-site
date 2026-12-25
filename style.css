@@ -107,7 +107,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   inset-inline-start: -9999px;
   top: 0;
   background: var(--surface-card);
-  color: var(--navy-900);
+  color: var(--heading);
   padding: 10px 16px;
   z-index: 100;
   border-radius: 0 0 var(--radius-md) 0;
