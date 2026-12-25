@@ -11,6 +11,10 @@
 .signup h2 { margin: 0 0 6px; color: var(--heading); font-size: 1.4rem; line-height: 1.4; }
 .signup .signup-sub { margin: 0; color: var(--text-muted); line-height: 1.7; }
 .signup-hp { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+.signup-check { display: flex; align-items: center; gap: 10px; margin: 4px 0 0; font-size: .95rem; font-weight: 700; color: var(--text-muted); cursor: pointer; }
+.signup-check input { width: 20px; height: 20px; accent-color: var(--accent); cursor: pointer; flex: none; }
+.signup-hint { margin: 0; font-size: .85rem; color: var(--text-muted); }
+.signup-hint[hidden] { display: none; }
 .signup-fields {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) auto;

@@ -12,6 +12,15 @@
   var note = document.getElementById('signup-note');
   var done = document.getElementById('signup-done');
   var btn = form.querySelector('button[type="submit"]');
+  var chk = document.getElementById('signup-android');
+  var hint = document.getElementById('signup-hint');
+  function syncGate() {
+    var ok = !!(chk && chk.checked);
+    if (btn) { btn.disabled = !ok; }
+    if (hint) { hint.hidden = ok; }
+  }
+  if (chk) { chk.addEventListener('change', syncGate); }
+  syncGate();
 
   var device = (function () {
     var ua = (navigator.userAgent || '').toLowerCase();
@@ -31,7 +40,8 @@
     var name = (form.elements.name.value || '').trim();
     var email = (form.elements.email.value || '').trim();
     if (name.length < 2 || !/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email)) { return; }
-    var payload = { name: name, email: email, device: device };
+    if (!chk || !chk.checked) { return; }
+    var payload = { name: name, email: email, device: device, android: !!(chk && chk.checked) };
     var hpField = form.elements.company;
     if (GUARD) {
       var hp = hpField ? hpField.value : '';
