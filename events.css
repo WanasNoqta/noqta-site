@@ -53,44 +53,6 @@
 .ev-src { margin: 10px 0 0; font-size: .8rem; color: var(--text-muted); }
 .ev-src b { font-weight: 700; }
 
-/* الفلاتر */
-.ev-filters {
-  display: grid; gap: 12px; margin: 26px 0 8px; padding: 14px 16px;
-  background: var(--surface-card);
-  border: 1px solid var(--border-decorative);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow);
-}
-.ev-field { display: grid; gap: 4px; }
-.ev-field > label { font-size: .78rem; font-weight: 700; color: var(--text-muted); }
-.ev-field select {
-  font: inherit; font-size: .95rem; color: var(--heading);
-  background: var(--surface-card);
-  border: 1px solid var(--border-default);
-  border-radius: var(--radius-md);
-  padding: 8px 10px; width: 100%;
-}
-.ev-seg {
-  display: inline-flex; width: 100%;
-  border: 1px solid var(--border-default);
-  border-radius: var(--radius-md); overflow: hidden;
-  background: var(--surface-card);
-}
-.ev-seg-btn {
-  flex: 1 1 0; font: inherit; font-size: .9rem; font-weight: 700;
-  color: var(--navy-700); background: transparent; border: 0;
-  padding: 8px 10px; cursor: pointer; white-space: nowrap;
-}
-.ev-seg-btn + .ev-seg-btn { border-inline-start: 1px solid var(--border-decorative); }
-.ev-seg-btn[aria-pressed="true"] { background: var(--fill-primary); color: #fff; }
-.ev-clear {
-  font: inherit; font-size: .86rem; color: var(--link);
-  background: transparent; border: 0; border-bottom: 1px dotted var(--border-default);
-  padding: 0 0 2px; cursor: pointer; justify-self: start; align-self: end;
-}
-@media (min-width: 820px) {
-  .ev-filters { grid-template-columns: 1.1fr 1fr 1fr auto; align-items: end; gap: 16px; }
-}
 
 /* شبكة الفعاليات */
 .ev-grid { display: grid; gap: 14px; grid-template-columns: 1fr; margin-top: 14px; }
