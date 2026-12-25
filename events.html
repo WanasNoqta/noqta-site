@@ -25,6 +25,10 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="events.css">
 <meta name="robots" content="index,follow,max-image-preview:large">
+<script>
+/* بعد إطلاق التطبيق على جوجل بلاي، غيّر الرابط ده لرابط صفحة التطبيق */
+const EVENT_CTA_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfV7Mm3C90Q0UKKlErqkQTpop9YxvkclSNvxM3X75MSuIVisw/viewform";
+</script>
 </head>
 <body class="has-ev-bar">
 <a class="skip" href="#main">تجاوز إلى المحتوى</a>
@@ -88,7 +92,7 @@
         </p>
         <p class="ev-date">٢٠ يناير – ٢ فبراير ٢٠٢٧</p>
         <p class="ev-desc">دورة جديدة من المعرض الدولي للكتاب في مركز مصر للمعارض الدولية، بدور نشر من مصر والعالم.</p>
-        <a class="btn btn-primary" href="#app">ذهاب</a>
+        <a class="btn btn-primary" data-ev-cta>ذهاب</a>
         <p class="ev-src"><b>المصدر:</b> الهيئة المصرية العامة للكتاب</p>
       </div>
     </article>
@@ -115,7 +119,7 @@
           <p class="ev-meta"><span class="ev-place">دار الأوبرا المصرية، المسرح الكبير، الزمالك</span></p>
           <p class="ev-date">٤ و٥ يناير ٢٠٢٧ · ٨ مساءً</p>
           <p class="ev-desc">حفلات بيانو لعمر خيرت بدار الأوبرا.</p>
-          <a class="btn btn-primary" href="#app">ذهاب</a>
+          <a class="btn btn-primary" data-ev-cta>ذهاب</a>
           <p class="ev-src"><b>المصدر:</b> دار الأوبرا المصرية</p>
         </div>
       </article>
@@ -136,7 +140,7 @@
           <p class="ev-meta"><span class="ev-place">دار الأوبرا المصرية، المسرح الكبير، الزمالك</span></p>
           <p class="ev-date">١١ و١٢ يناير ٢٠٢٧ · ٨ مساءً</p>
           <p class="ev-desc">أوبرا بوتشيني في أربعة فصول.</p>
-          <a class="btn btn-primary" href="#app">ذهاب</a>
+          <a class="btn btn-primary" data-ev-cta>ذهاب</a>
           <p class="ev-src"><b>المصدر:</b> دار الأوبرا المصرية</p>
         </div>
       </article>
@@ -156,7 +160,7 @@
           <p class="ev-meta"><span class="ev-place">مركز أفكا للفنون، المعادي</span></p>
           <p class="ev-date">٢١ يناير – ٢ فبراير ٢٠٢٧</p>
           <p class="ev-desc">مهرجان دولي لفنون الطفل بالمعادي.</p>
-          <a class="btn btn-primary" href="#app">ذهاب</a>
+          <a class="btn btn-primary" data-ev-cta>ذهاب</a>
           <p class="ev-src"><b>المصدر:</b> مركز أفكا للفنون</p>
         </div>
       </article>
@@ -180,7 +184,7 @@
           <p class="ev-meta"><span class="ev-place">دار الأوبرا المصرية، المسرح الكبير، الزمالك</span></p>
           <p class="ev-date">٢٨ و٢٩ و٣١ يناير ٢٠٢٧ · ٨ مساءً</p>
           <p class="ev-desc">باليه في ثلاث ليالٍ بدار الأوبرا.</p>
-          <a class="btn btn-primary" href="#app">ذهاب</a>
+          <a class="btn btn-primary" data-ev-cta>ذهاب</a>
           <p class="ev-src"><b>المصدر:</b> دار الأوبرا المصرية</p>
         </div>
       </article>
@@ -249,6 +253,14 @@
   </div>
 </div>
 
+<script>
+/* أزرار «ذهاب» الخمسة بتاخد رابطها من الثابت EVENT_CTA_URL اللي فوق */
+document.querySelectorAll("a[data-ev-cta]").forEach(function (a) {
+  a.href = EVENT_CTA_URL;
+  a.target = "_blank";
+  a.rel = "noopener";
+});
+</script>
 <script src="main.js"></script>
 </body>
 </html>
