@@ -27,6 +27,7 @@
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="/signup.css?v=20261225a">
 <link rel="stylesheet" href="/hero-panels.css?v=20261219d">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="msvalidate.01" content="BE54A91835F1EE00DAFB6ACD15B23B65">
@@ -121,19 +122,6 @@ html[lang="en"] .np-hero .np-p1{max-width:268px;text-wrap:pretty}
   .np-hero .np-phone,.np-hero .np-mascot{transition:transform .4s ease}
 }
 .np-hero .np-shot{background:linear-gradient(180deg,#D8D0C5 0 1.79%,#122A42 1.79% 100%)}
-#waitlist .btn-primary{background:#fff;color:var(--navy-900,#0F2B46)}
-#waitlist .btn-primary:hover{background:#E3EAF2}
-#wl-modal{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;padding:16px}
-#wl-modal[hidden]{display:none}
-.wl-backdrop{position:absolute;inset:0;background:rgba(15,43,70,.58)}
-.wl-card{position:relative;width:100%;max-width:430px;background:#fff;color:#14202B;border-radius:18px;padding:24px;box-shadow:0 18px 50px rgba(15,43,70,.3);text-align:start}
-.wl-card h2{margin:0 0 8px;font-size:1.22rem;line-height:1.35;color:#0F2B46;padding-inline-end:36px}
-.wl-card p{margin:0 0 18px;line-height:1.65;font-size:.98rem}
-.wl-x{position:absolute;inset-inline-end:6px;top:6px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border:0;border-radius:50%;background:transparent;color:#0F2B46;font-size:1.5rem;line-height:1;cursor:pointer}
-.wl-x:hover,.wl-x:focus-visible{background:#EEF2F7}
-.wl-card .wl-btn{display:flex;align-items:center;justify-content:center;min-height:48px;width:100%;text-align:center;font-size:1rem}
-body.wl-open{overflow:hidden}
-@media (max-width:480px){#wl-modal{padding:12px}.wl-card{padding:20px;border-radius:16px}}
 </style>
 <section class="np-hero" aria-labelledby="np-hero-title">
   <div class="np-arts" aria-hidden="true">
@@ -155,11 +143,11 @@ body.wl-open{overflow:hidden}
         <p class="np-badge"><span class="np-dot" aria-hidden="true"></span>نقطة ما زالت تحت التطوير، وقريبًا تُتاح على جوجل بلاي في مرحلة تجريبية، ثم إطلاق البيتا.</p>
         <h1 class="np-h1" id="np-hero-title">رحلتك تبدأ بنا</h1>
         <p class="np-p1">نقطة يربط بين جميع المواصلات العامة والنقل الجماعي في مكان واحد</p>
-        <p class="np-p2">اكتب بدايتك ووجهتك واحنا نخطط لك طريقك</p>
+        <p class="np-p2">اكتب نقطة البداية والوجهة، وسنخطط لك رحلتك.</p>
         <div class="np-actions">
           <a class="np-btn np-btn-primary" href="how-it-works.html">كيف يعمل</a>
           <a class="np-btn np-btn-ghost" href="faq.html">الأسئلة الشائعة</a>
-          <a class="np-btn np-btn-accent" href="https://docs.google.com/forms/d/e/1FAIpQLSfV7Mm3C90Q0UKKlErqkQTpop9YxvkclSNvxM3X75MSuIVisw/viewform" target="_blank" rel="noopener">كن أول المستخدمين</a>
+          <a class="np-btn np-btn-accent" href="#waitlist">كن أول المستخدمين</a>
         </div>
       </div>
       <div class="np-stage">
@@ -184,12 +172,29 @@ body.wl-open{overflow:hidden}
 
 <section class="block" id="waitlist">
   <div class="wrap">
-    <div class="cta">
+    <div class="signup">
       <div>
-        <h2>كن أول المستخدمين</h2>
-        <p>سجّل بريدك الإلكتروني، وسنرسل إليك دعوة لتجربة تطبيق نقطة على أندرويد عند حلول دورك.</p>
+        <h2>كن من أول من يستخدم نقطة</h2>
+        <p class="signup-sub">سجّل، وسنرسل إليك رابط التجربة على بريدك الإلكتروني فور فتحها.</p>
       </div>
-      <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSfV7Mm3C90Q0UKKlErqkQTpop9YxvkclSNvxM3X75MSuIVisw/viewform" target="_blank" rel="noopener">سجّل الآن</a>
+      <form class="signup-form" id="signup-form" novalidate>
+        <div class="signup-hp" aria-hidden="true">
+          <label>Company<input type="text" name="company" tabindex="-1" autocomplete="off"></label>
+        </div>
+        <div class="signup-fields">
+          <label class="signup-field">
+            <span class="signup-label">اسمك</span>
+            <input class="signup-input" type="text" name="name" autocomplete="name" required>
+          </label>
+          <label class="signup-field">
+            <span class="signup-label">بريدك الإلكتروني</span>
+            <input class="signup-input" type="email" name="email" dir="ltr" autocomplete="email" inputmode="email" required>
+          </label>
+          <button class="btn btn-primary signup-btn" type="submit">سجّل</button>
+        </div>
+        <p class="signup-note" id="signup-note" role="status" aria-live="polite"></p>
+      </form>
+      <p class="signup-done" id="signup-done" hidden>تم التسجيل. سنرسل إليك رابط التجربة على بريدك الإلكتروني.</p>
     </div>
   </div>
 </section>
@@ -333,42 +338,7 @@ body.wl-open{overflow:hidden}
   </div>
 </footer>
 
-<div id="wl-modal" hidden>
-  <div class="wl-backdrop" data-wl-close></div>
-  <div class="wl-card" role="dialog" aria-modal="true" aria-labelledby="wl-title" aria-describedby="wl-desc">
-    <button type="button" class="wl-x" data-wl-close aria-label="إغلاق">&times;</button>
-    <h2 id="wl-title">كن أول المستخدمين</h2>
-    <p id="wl-desc">سجّل بريدك الإلكتروني، وسنرسل إليك دعوة لتجربة تطبيق نقطة على أندرويد عند حلول دورك.</p>
-    <a class="btn btn-primary wl-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfV7Mm3C90Q0UKKlErqkQTpop9YxvkclSNvxM3X75MSuIVisw/viewform" target="_blank" rel="noopener">كن أول المستخدمين</a>
-  </div>
-</div>
-<script>
-(function(){
-  var KEY='noqta.waitlist.seen';
-  try{ if(localStorage.getItem(KEY)) return; }catch(e){}
-  function init(){
-    var m=document.getElementById('wl-modal'); if(!m) return;
-    var last=null;
-    function open(){
-      last=document.activeElement;
-      m.hidden=false;
-      document.body.classList.add('wl-open');
-      var x=m.querySelector('.wl-x'); if(x) x.focus();
-    }
-    function close(){
-      if(m.hidden) return;
-      m.hidden=true;
-      document.body.classList.remove('wl-open');
-      try{ localStorage.setItem(KEY,'1'); }catch(e){}
-      if(last&&last.focus) last.focus();
-    }
-    m.addEventListener('click',function(e){ if(e.target.closest('[data-wl-close]')) close(); });
-    document.addEventListener('keydown',function(e){ if(e.key==='Escape'||e.key==='Esc') close(); });
-    setTimeout(open,500);
-  }
-  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
-})();
-</script>
 <script src="main.js?v=20261219f"></script>
+<script src="signup.js?v=20261225a"></script>
 </body>
 </html>
