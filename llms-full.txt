@@ -1,0 +1,130 @@
+# Noqta (نقطة) — full reference
+
+This file is the long form of llms.txt: one section per page on https://noqtaegypt.com/, with the facts each page publishes. Everything here is taken from the live pages. Last generated: 2026-12-26.
+
+## Entity
+
+- App: نقطة / Noqta — a public transport journey planner for Greater Cairo, Egypt. Android package com.noqta.app. In development; no store listing, no install link, no rating, no price.
+- Founder: Muhammad Abuleinin (محمد أبوالعينين).
+- Contact: info@noqtaegypt.com
+- Official site: https://noqtaegypt.com/ (Arabic), https://noqtaegypt.com/en/ (English)
+- Coverage: Greater Cairo, partial. Not covered: West Nile Monorail in journey planning (reference only), tram, Alexandria, other governorates, inter-city travel.
+- Estimates: time ranges and fares are estimates with stated assumptions, not guarantees. Routes are ordered by stops and transfers, not by speed or price.
+- Accounts: none. No sign-up, login or activation. Settings and shortcuts are stored on the device.
+- Offline: routes and stations work from bundled data. The map background is optional and only loads online.
+
+### https://noqtaegypt.com/line-metro-1.html
+الخط الأول: حلوان - المرج الجديدة — المحطات بالترتيب | نقطة — 35 stations, in the order they appear in the app data.
+First station: حلوان. Last station: المرج الجديدة.
+
+### https://noqtaegypt.com/line-metro-2.html
+الخط الثاني: شبرا الخيمة - المنيب — المحطات بالترتيب | نقطة — 20 stations, in the order they appear in the app data.
+First station: المنيب. Last station: الشهداء.
+
+### https://noqtaegypt.com/line-metro-3.html
+الخط الثالث: عدلي منصور - الكيت كات - (محور روض الفرج / جامعة القاهرة) — المحطات بالترتيب | نقطة — 34 stations, in the order they appear in the app data.
+First station: عدلي منصور. Last station: كيت كات.
+
+### https://noqtaegypt.com/line-lrt.html
+قطار العاصمة — المحطات بالترتيب | نقطة — 14 stations, in the order they appear in the app data.
+First station: عدلي منصور. Last station: القيادة الاستراتيجية.
+
+### https://noqtaegypt.com/line-monorail-east.html
+مونوريل شرق النيل — المحطات بالترتيب | نقطة — 22 stations, in the order they appear in the app data.
+First station: استاد القاهرة. Last station: مدينة العدالة.
+The page does not publish coordinates.
+
+### https://noqtaegypt.com/line-brt.html
+أتوبيس BRT الترددي — المحطات بالترتيب | نقطة — 29 stations, in the order they appear in the app data.
+First station: إسكندرية الزراعي. Last station: صن كابيتال.
+
+### https://noqtaegypt.com/faq.html
+أسئلة شائعة عن نقطة: التغطية والأسعار والعمل دون إنترنت · نقطة — 10 questions with answers.
+- Q: هل التطبيق متاح الآن؟ — A: نقطة ما زالت تحت التطوير، وقريبًا تُتاح على جوجل بلاي في مرحلة تجريبية، ثم إطلاق البيتا.
+- Q: بأي لغة يعمل؟ — A: بالعربية والإنجليزية، مع تبديل من الإعدادات، واتجاه الواجهة يتبع اللغة المختارة.
+- Q: هل يعمل دون إنترنت؟ — A: نعم للمسارات والمحطات، لأنها من البيانات المضمّنة. أما خلفية الخريطة فاختيارية، ولا تُطلب إلا عند تشغيلها في وضع الاتصال.
+- Q: هل يعرض زمن الرحلة؟ — A: يعرض نطاقًا زمنيًا تقديريًا، مثل «من 20 إلى 30 دقيقة»، مبنيًا على افتراضات معلنة تشمل الركوب والمشي والانتظار. وهو نطاق تقديري لا وقت مضمون.
+- Q: هل يعرض سعر الرحلة؟ — A: يعرض سعرًا تقديريًا بالجنيه حين تتوفر بيانات أجرة للرحلة، ويظهر السعر غير متاح عند غيابها، ولا يُعرض صفرًا. والسعر تقديري وليس نهائيًا.
+- Q: لماذا التغطية جزئية؟ — A: لأن البيانات المضمّنة في التطبيق هي التي تحدد النتائج، والمرحلة الحالية تخص القاهرة الكبرى. وحدود البيانات مكتوبة على الشاشة.
+- Q: هل يحتاج حسابًا أو تسجيلًا؟ — A: لا. لا توجد حسابات ولا تسجيل ولا تفعيل. الاختيارات والاختصارات والإعدادات تُخزَّن على الجهاز.
+- Q: ما المقصود ببلاغ وصول الأتوبيس؟ — A: زر واحد لكل جزء أتوبيس. عند الضغط يقرأ التطبيق موقعًا واحدًا في المقدمة، ويرسل بلاغًا واحدًا يُقبل فقط إذا كان الراكب في نطاق 250 مترًا من الموقف.
+- Q: هل يُرسل موقعي دون علمي؟ — A: لا. لا قراءة للموقع في الخلفية، ولا قراءة إلا في الحالات الثلاث المذكورة في صفحة الخصوصية، والبلاغ لا يُرسل دون ضغطة.
+- Q: هل بيانات المواصلات مضمونة؟ — A: لا. البيانات مضمّنة ومصادرها موصوفة، ومراجعة حقوق البيانات مفتوحة. وبيانات الأتوبيس مجموعة تاريخية من 2025 قد تكون خطوطها تغيّرت.
+
+### https://noqtaegypt.com/en/faq.html
+Noqta FAQ: coverage, fares, offline use and privacy · Noqta — 10 questions with answers.
+- Q: Is the application available now? — A: Noqta is still in development. Coming soon to Google Play in a testing phase, then the beta launch.
+- Q: Which languages does it use? — A: Arabic and English, switched in Settings, with the interface direction following the selected language.
+- Q: Does it work without a network? — A: Yes for routes and stations, which come from the bundled data. The map background is optional and is requested only in online mode when switched on.
+- Q: Does it show journey time? — A: It shows an estimated time range, such as "20 to 30 minutes", built on stated assumptions covering riding, walking and waiting. The range is an estimate, not a guaranteed time.
+- Q: Does it show the fare? — A: It shows an estimated fare in Egyptian pounds where fare data exists for the journey, and shows it as unavailable where it does not, never as zero. The fare is an estimate, not a final price.
+- Q: Why is coverage partial? — A: Because the data bundled in the application determines the results, and the current phase covers Greater Cairo. The limits of that data are stated on screen.
+- Q: Does it need an account? — A: No. There are no accounts, no sign-up and no activation. Choices, shortcuts and settings are stored on the device.
+- Q: What is a bus arrival report? — A: One button per bus leg. Tapping it reads one foreground position fix and sends one report, accepted only if the rider is within 250 metres of the stop.
+- Q: Is my location sent without my knowledge? — A: No. There is no background location, and no location read outside the three cases listed on the Privacy page. A report is never sent without the tap.
+- Q: Is the transport data guaranteed? — A: No. The data is bundled and its sources are described, and the data rights review is open. The bus data is a historical 2025 dataset whose lines may have changed.
+
+### https://noqtaegypt.com/events.html
+Events listed on the page, each with the source named on the card:
+- معرض القاهرة الدولي للكتاب
+- حفلات عمر خيرت
+- أوبرا لابوهيم
+- مهرجان حكاوي الدولي لفنون الطفل
+- باليه «أميرة النيل»
+Dates published: 4 and 5 January 2027 at 8pm (Omar Khayrat concerts); 11 and 12 January 2027 at 8pm (La Bohème); 20 January to 2 February 2027 (Cairo International Book Fair); 21 January to 2 February 2027 (Hakawy International Festival for Children); 28, 29 and 31 January 2027 at 8pm (Ballet "Princess of the Nile").
+Venues: Cairo International Exhibition Centre, Fifth Settlement; Cairo Opera House, Main Hall, Zamalek; AFCA Arts Centre, Maadi.
+Sources named on the page: the Egyptian General Book Authority, the Cairo Opera House, and the AFCA Arts Centre.
+
+### https://noqtaegypt.com/data-sources.html
+Lists 7 data sources, each with publisher, what Noqta takes, and licence:
+- Transport for Cairo (TfC) — publisher: Transport for Cairo
+- OpenStreetMap — publisher: مساهمو OpenStreetMap
+- HDX COD-AB — publisher: OCHA، والمصدر الأصلي CAPMAS
+- مترو الأنفاق — publisher: —
+- القطار الكهربائي الخفيف (LRT) — publisher: الجهة المشغلة والبوابة الحكومية
+- BRT — publisher: الجهة المشغلة وقرار المالك
+- مونوريل شرق النيل — publisher: الجهة المشغلة وOpenStreetMap
+Public data feed: https://noqtaegypt.com/feed/full-feed.json (JSON, CC BY 4.0, derived from the Transport for Cairo GTFS open data; 1,011 routes, 2,930 stops, 1,780 directions, 1,547 names, 278 estimated stop-to-station links).
+Noqta does not sell tickets or passes; prices are reported with their official source and date.
+
+## Pages index
+
+- https://noqtaegypt.com/ — نقطة — تطبيق تخطيط رحلات المواصلات العامة في القاهرة الكبرى
+- https://noqtaegypt.com/transport-guide.html — المواصلات العامة في القاهرة الكبرى: المترو وLRT والمونوريل وBRT | نقطة
+- https://noqtaegypt.com/network.html — خطوط ووسائل المواصلات في القاهرة الكبرى: مترو وLRT ومونوريل وأتوبيس · نقطة
+- https://noqtaegypt.com/line-metro-1.html — الخط الأول: حلوان - المرج الجديدة — المحطات بالترتيب | نقطة
+- https://noqtaegypt.com/line-metro-2.html — الخط الثاني: شبرا الخيمة - المنيب — المحطات بالترتيب | نقطة
+- https://noqtaegypt.com/line-metro-3.html — الخط الثالث: عدلي منصور - الكيت كات - (محور روض الفرج / جامعة القاهرة) — المحطات بالترتيب | نقطة
+- https://noqtaegypt.com/line-lrt.html — قطار العاصمة — المحطات بالترتيب | نقطة
+- https://noqtaegypt.com/line-monorail-east.html — مونوريل شرق النيل — المحطات بالترتيب | نقطة
+- https://noqtaegypt.com/line-brt.html — أتوبيس BRT الترددي — المحطات بالترتيب | نقطة
+- https://noqtaegypt.com/events.html — فعاليات القاهرة · نقطة
+- https://noqtaegypt.com/subscriptions.html — أسعار اشتراكات المترو والـLRT ومونوريل شرق النيل 2026 · نقطة
+- https://noqtaegypt.com/how-it-works.html — كيف يعمل تطبيق نقطة: من الوجهة إلى خطوات الرحلة · نقطة
+- https://noqtaegypt.com/faq.html — أسئلة شائعة عن نقطة: التغطية والأسعار والعمل دون إنترنت · نقطة
+- https://noqtaegypt.com/news.html — أخبار نقطة وسجل المشروع بالتواريخ · نقطة
+- https://noqtaegypt.com/about.html — عن نقطة: تطبيق مواصلات القاهرة الكبرى · نقطة
+- https://noqtaegypt.com/contact.html — تواصل مع نقطة · نقطة
+- https://noqtaegypt.com/privacy.html — سياسة الخصوصية في نقطة · نقطة
+- https://noqtaegypt.com/privacy/ — سياسة خصوصية تطبيق نقطة · نقطة
+- https://noqtaegypt.com/data-sources.html — مصادر البيانات والتراخيص · نقطة
+- https://noqtaegypt.com/terms.html — شروط استخدام موقع نقطة · نقطة
+- https://noqtaegypt.com/en/ — Noqta — Public transport journey planning app for Greater Cairo
+- https://noqtaegypt.com/en/transport-guide.html — Public transport in Greater Cairo: metro, LRT, monorail and BRT | Noqta
+- https://noqtaegypt.com/en/network.html — Cairo transport modes: metro, LRT, monorail, BRT and buses · Noqta
+- https://noqtaegypt.com/en/line-metro-1.html — Metro Line 1 — stations in order | Noqta
+- https://noqtaegypt.com/en/line-metro-2.html — Metro Line 2 — stations in order | Noqta
+- https://noqtaegypt.com/en/line-metro-3.html — Metro Line 3 — stations in order | Noqta
+- https://noqtaegypt.com/en/line-lrt.html — LRT (Capital Train) — stations in order | Noqta
+- https://noqtaegypt.com/en/line-monorail-east.html — East Nile Monorail — stations in order | Noqta
+- https://noqtaegypt.com/en/line-brt.html — BRT ring — stations in order | Noqta
+- https://noqtaegypt.com/en/subscriptions.html — Cairo metro, LRT and monorail pass prices 2026 · Noqta
+- https://noqtaegypt.com/en/how-it-works.html — How Noqta works: from destination to turn-by-turn steps · Noqta
+- https://noqtaegypt.com/en/faq.html — Noqta FAQ: coverage, fares, offline use and privacy · Noqta
+- https://noqtaegypt.com/en/news.html — Noqta project log, dated · Noqta
+- https://noqtaegypt.com/en/about.html — About Noqta: a public transport app for Greater Cairo · Noqta
+- https://noqtaegypt.com/en/contact.html — Contact Noqta · Noqta
+- https://noqtaegypt.com/en/privacy.html — Noqta privacy policy · Noqta
+- https://noqtaegypt.com/en/privacy/ — Noqta app privacy policy · Noqta
+- https://noqtaegypt.com/en/data-sources.html — Data sources and licences · Noqta
+- https://noqtaegypt.com/en/terms.html — Noqta terms of use · Noqta
