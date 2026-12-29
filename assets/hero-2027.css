@@ -479,4 +479,7 @@
   [dir="ltr"] .nq-title,
   [dir="ltr"] .nq-cta,
   [dir="ltr"] .nq-url{margin-top:14px}
+  /* the English button grew to 38px here while the URL kept its cqw top, so it
+     rode up into the pill: put the URL under the button's real bottom + 8px */
+  [dir="ltr"] .nq-url{top:calc(25.2cqw + 38px + 8px)}
 }
