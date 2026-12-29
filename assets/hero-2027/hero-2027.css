@@ -1,0 +1,482 @@
+/* ==========================================================================
+   Noqta — homepage hero, 2027.
+   Built 1:1 against the approved reference frame (square).
+   Everything scales with the hero's width (cqw), so the composition keeps its
+   proportions at any size. Snow is the only motion.
+   ========================================================================== */
+
+.nq-hero{
+  position:relative;
+  container-type:inline-size;
+  isolation:isolate;
+  overflow:hidden;
+  aspect-ratio:1/1;
+  background:#0B1F33;
+  color:#fff;
+  font-family:"NoqtaPlex","IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --nq-accent:#FF6B35;
+  --nq-warm:#FFD2BD;
+  --nq-fall:118cqw;
+}
+.nq-hero *,
+.nq-hero *::before,
+.nq-hero *::after{box-sizing:border-box}
+
+/* ── 0. background: warm glow, two faint screens, faint stars ────────────── */
+.nq-bg{position:absolute;inset:0;z-index:0;pointer-events:none}
+.nq-hero::before{
+  content:"";
+  position:absolute;
+  z-index:0;
+  left:50%;
+  top:18%;
+  width:92cqw;
+  aspect-ratio:1;
+  transform:translateX(-50%);
+  background:radial-gradient(circle, rgba(255,174,120,.34) 0%, rgba(255,107,53,.16) 32%, rgba(11,31,51,0) 63%);
+  pointer-events:none;
+}
+.nq-hero::after{
+  content:"";
+  position:absolute;
+  z-index:0;
+  left:50%;
+  bottom:-26%;
+  width:76cqw;
+  aspect-ratio:1;
+  transform:translateX(-50%);
+  background:radial-gradient(circle, rgba(255,150,90,.20) 0%, rgba(255,107,53,.09) 34%, rgba(11,31,51,0) 66%);
+  pointer-events:none;
+}
+.nq-ghost{
+  position:absolute;
+  z-index:1;
+  width:34cqw;
+  height:58cqw;
+  border-radius:3cqw;
+  background:linear-gradient(180deg, rgba(255,246,236,.14) 0%, rgba(255,246,236,.05) 100%);
+  filter:blur(.5cqw);
+  opacity:.5;
+}
+.nq-ghost--l{left:13cqw;top:44cqw;transform:rotate(-3deg)}
+.nq-ghost--r{right:11cqw;top:42cqw;transform:rotate(2.5deg)}
+.nq-stars{
+  position:absolute;inset:0;
+  background-image:
+    radial-gradient(1.1cqw 1.1cqw at 12% 22%, rgba(255,255,255,.55), transparent 70%),
+    radial-gradient(.9cqw .9cqw at 27% 8%, rgba(255,255,255,.4), transparent 70%),
+    radial-gradient(.8cqw .8cqw at 63% 5%, rgba(255,255,255,.45), transparent 70%),
+    radial-gradient(1cqw 1cqw at 82% 15%, rgba(255,255,255,.4), transparent 70%),
+    radial-gradient(.8cqw .8cqw at 91% 27%, rgba(255,255,255,.35), transparent 70%),
+    radial-gradient(1cqw 1cqw at 6% 46%, rgba(255,255,255,.3), transparent 70%),
+    radial-gradient(.7cqw .7cqw at 45% 3%, rgba(255,255,255,.4), transparent 70%),
+    radial-gradient(.9cqw .9cqw at 72% 30%, rgba(255,255,255,.25), transparent 70%);
+  opacity:.7;
+}
+
+/* ── 1. logo ─────────────────────────────────────────────────────────────── */
+.nq-logo{
+  position:absolute;
+  z-index:7;
+  inset-inline-start:7.2cqw;
+  top:7.4cqw;
+  height:3.4cqw;
+  margin:0;
+  display:flex;
+  align-items:center;
+  gap:.55cqw;
+  font-size:2.6cqw;
+  font-weight:700;
+  letter-spacing:-.01em;
+  line-height:1;
+}
+.nq-logo img{width:auto;height:100%}
+.nq-logo .nq-ar{font-size:1.45cqw;font-weight:400;color:#C9D8E6;opacity:.85}
+
+/* ── 2. the copy block, placed at the reference's exact heights ──────────── */
+.nq-wrap{position:absolute;inset:0;z-index:7;pointer-events:none}
+.nq-copy{position:absolute;inset:0}
+.nq-copy > *{position:absolute;inset-inline:0;margin:0;text-align:center;pointer-events:auto}
+
+.nq-eyebrow{
+  top:10.35cqw;
+  font-size:1.2cqw;
+  font-weight:700;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:var(--nq-accent);
+  line-height:1.1;
+}
+
+.nq-title{
+  top:13.15cqw;
+  font-size:4.95cqw;
+  font-weight:700;
+  line-height:1.115;
+  letter-spacing:-.022em;
+}
+.nq-t2{display:block;color:var(--nq-accent)}
+
+.nq-cta{
+  top:25.2cqw;
+  left:50%;
+  right:auto;
+  transform:translateX(-50%);
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  height:6cqw;
+  padding:0 3.4cqw;
+  border-radius:4cqw;
+  background:var(--nq-accent);
+  color:#fff;
+  font-size:1.92cqw;
+  font-weight:700;
+  letter-spacing:-.005em;
+  text-decoration:none;
+  box-shadow:0 2cqw 4.4cqw -1.6cqw rgba(255,107,53,.6);
+  transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.nq-cta:hover{transform:translateX(-50%) translateY(-.2cqw);background:#FF7C4C;box-shadow:0 2.6cqw 5cqw -1.6cqw rgba(255,107,53,.72)}
+.nq-cta:focus-visible{outline:.3cqw solid #fff;outline-offset:.3cqw}
+
+.nq-url{
+  top:31.85cqw;
+  font-size:1.24cqw;
+  line-height:1.2;
+  color:#AEC0D1;
+}
+.nq-url a{color:inherit;text-decoration:none}
+.nq-url a:hover{color:#fff}
+
+/* Arabic typography: wider leading, and a copy block that flows so any
+   two-line slogan of any length keeps its breathing room */
+[dir="rtl"] .nq-eyebrow{letter-spacing:.02em}
+[dir="rtl"] .nq-copy{display:flex;flex-direction:column;align-items:center;padding-top:10.35cqw}
+[dir="rtl"] .nq-copy > *{position:static;inset:auto;margin:0;text-align:center}
+[dir="rtl"] .nq-title{line-height:1.30;letter-spacing:0;margin-top:1.15cqw}
+[dir="rtl"] .nq-cta{left:auto;transform:none;margin-top:1.7cqw;--nq-rise-x:0%}
+[dir="rtl"] .nq-cta:hover{transform:translateY(-.2cqw)}
+[dir="rtl"] .nq-url{margin-top:1.15cqw}
+
+/* ── 3. the stage: the app screen, four landmark cards, the hoopoe ───────── */
+.nq-stage{position:absolute;z-index:2;inset:0;pointer-events:none}
+
+.nq-shot{
+  position:absolute;
+  left:33.16cqw;
+  top:37.6cqw;
+  width:33.62cqw;
+  height:72.76cqw;
+  z-index:3;
+  border-radius:2.6cqw;
+  transform:rotate(-3.55deg);
+  transform-origin:50% 50%;
+  box-shadow:0 0 0 .3cqw #16283A, 0 4cqw 8cqw -3cqw rgba(0,0,0,.85), 0 0 0 .45cqw rgba(255,255,255,.18);
+  object-fit:cover;
+  object-position:top center;
+}
+
+/* the app screen, drawn in HTML: cream search screen, no screenshot */
+.nq-app{
+  position:relative;
+  width:100%;
+  height:100%;
+  border-radius:2.8cqw;
+  overflow:hidden;
+  background:#FBF4E9;
+  display:flex;
+  flex-direction:column;
+  font-family:"NoqtaPlex","IBM Plex Sans Arabic",system-ui,sans-serif;
+  direction:rtl;
+}
+.nq-app-logo{
+  margin:0;
+  padding:2.4cqw 2.6cqw 1.2cqw;
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+  direction:ltr;
+  gap:.6cqw;
+  font-size:1.9cqw;
+  font-weight:700;
+  color:#12314E;
+}
+.nq-app-logo img{height:2cqw;width:auto}
+.nq-app-search{
+  margin:0 1.7cqw;
+  height:4.3cqw;
+  display:flex;
+  align-items:center;
+  gap:1.1cqw;
+  padding:0 1.5cqw;
+  border-radius:1.9cqw;
+  background:#fff;
+  color:#8A9AA9;
+  font-size:1.5cqw;
+  box-shadow:0 .3cqw .8cqw rgba(18,49,78,.08);
+}
+.nq-app-search svg{width:1.9cqw;height:1.9cqw;flex:0 0 auto;color:#12314E}
+.nq-app-chips{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:.42cqw;
+  padding:1.1cqw 1.7cqw 0;
+}
+.nq-chiprow{display:flex;direction:rtl;justify-content:flex-start;gap:.45cqw;flex-wrap:nowrap;max-width:100%}
+.nq-chip{
+  display:inline-flex;
+  flex:0 0 auto;
+  align-items:center;
+  gap:.5cqw;
+  height:3.1cqw;
+  padding:0 1.05cqw;
+  border-radius:2cqw;
+  background:#fff;
+  color:#26445F;
+  font-size:1.3cqw;
+  font-weight:600;
+  border:.14cqw solid transparent;
+  white-space:nowrap;
+}
+.nq-chip svg{width:1cqw;height:1cqw;flex:0 0 auto;color:#9AA7B4}
+.nq-chip i{width:.95cqw;height:.95cqw;border-radius:50%;background:var(--c,#9AA7B4);display:block}
+.nq-chip--on{border-color:#2FA36B;background:#fff}
+.nq-app-map{
+  position:relative;
+  flex:1 1 auto;
+  margin-top:1.4cqw;
+  background:
+    linear-gradient(180deg,#F7EFE2 0%,#F3E9D9 100%);
+  overflow:hidden;
+}
+.nq-app-map > svg{position:absolute;inset:0;width:100%;height:100%}
+.nq-app-label{
+  position:absolute;
+  top:12%;
+  inset-inline-start:8%;
+  padding:.55cqw 1.1cqw;
+  border-radius:1cqw;
+  background:#fff;
+  color:#26445F;
+  font-size:1.05cqw;
+  font-weight:600;
+  box-shadow:0 .2cqw .6cqw rgba(18,49,78,.1);
+}
+.nq-app-back{
+  position:absolute;
+  bottom:8%;
+  inset-inline-start:7%;
+  width:4.2cqw;height:4.2cqw;
+  display:grid;place-items:center;
+  border-radius:50%;
+  background:#fff;
+  color:#12314E;
+  box-shadow:0 .3cqw 1cqw rgba(18,49,78,.16);
+}
+.nq-app-back svg{width:2.1cqw;height:2.1cqw}
+.nq-app-loc{
+  position:absolute;
+  bottom:9%;
+  inset-inline-end:7%;
+  display:inline-flex;
+  align-items:center;
+  gap:.6cqw;
+  height:3.6cqw;
+  padding:0 1.4cqw;
+  border-radius:2cqw;
+  background:#fff;
+  color:#26445F;
+  font-size:1.1cqw;
+  font-weight:600;
+  box-shadow:0 .3cqw 1cqw rgba(18,49,78,.16);
+}
+.nq-app-loc svg{width:1.5cqw;height:1.5cqw;color:#2FA36B}
+
+/* four landmark cards, tilted, overlapping each other and the screen */
+.nq-card{
+  position:absolute;
+  left:var(--l);
+  top:var(--t);
+  width:var(--w);
+  height:var(--h);
+  z-index:var(--z,4);
+  margin:0;
+  display:flex;
+  flex-direction:column;
+  border-radius:1.3cqw;
+  overflow:hidden;
+  background:#fff;
+  box-shadow:0 3.4cqw 7cqw -2.2cqw rgba(0,0,0,.92), 0 0 0 .1cqw rgba(255,255,255,.1) inset;
+  transform:var(--tf,none);
+  transform-origin:50% 50%;
+  transform-style:preserve-3d;
+}
+.nq-card img{display:block;width:100%;flex:1 1 auto;min-height:0;object-fit:cover;object-position:var(--pos,50% 50%)}
+.nq-card figcaption{
+  flex:0 0 22%;
+  display:flex;
+  align-items:center;
+  gap:.9cqw;
+  padding:0 1.2cqw;
+  background:#fff;
+  color:#0F2B46;
+}
+.nq-card figcaption .dot{width:.85cqw;height:.85cqw;border-radius:50%;background:#F0722F;flex:0 0 auto;display:block}
+.nq-card figcaption .bar{height:.95cqw;flex:0 1 52%;border-radius:.5cqw;background:#E7EBEF;display:block}
+
+/* ── 5. hoopoe: static, exactly where the reference has it ───────────────── */
+.nq-hoopoe{
+  position:absolute;
+  z-index:5;
+  left:1.5cqw;
+  right:auto;
+  bottom:0cqw;
+  width:28cqw;
+  height:auto;
+  pointer-events:none;
+  filter:drop-shadow(1.8cqw 2.4cqw 3cqw rgba(0,0,0,.45));
+}
+
+/* ── 6. snow: the only motion ────────────────────────────────────────────── */
+.nq-snow{
+  position:absolute;
+  inset:0;
+  z-index:6;
+  pointer-events:none;
+  overflow:hidden;
+  contain:strict;
+  -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.2) 0%,rgba(0,0,0,.28) 26%,#000 42%);
+  mask-image:linear-gradient(180deg,rgba(0,0,0,.2) 0%,rgba(0,0,0,.28) 26%,#000 42%);
+}
+.nq-flake{
+  position:absolute;
+  inset-inline-start:var(--x);
+  top:0;
+  width:var(--s);
+  height:var(--s);
+  border-radius:50%;
+  background:radial-gradient(circle at 40% 36%, #fff 0%, #fff 58%, rgba(255,255,255,.9) 72%, rgba(255,255,255,0) 86%);
+  opacity:var(--o);
+  will-change:transform;
+  animation:nq-fall var(--dur) linear var(--d) infinite;
+}
+.nq-flake--far{filter:blur(.4px)}
+.nq-flake--near{filter:blur(1.2px);box-shadow:0 0 1.2cqw rgba(255,255,255,.45)}
+.nq-flake--glow{box-shadow:0 0 1cqw rgba(255,255,255,.55)}
+@keyframes nq-fall{
+  0%  {transform:translate3d(0,-14cqw,0) rotate(0deg)}
+  50% {transform:translate3d(calc(var(--drift,1.8cqw) * .55),calc(var(--nq-fall,118cqw) * .5),0) rotate(100deg)}
+  100%{transform:translate3d(var(--drift,1.8cqw),var(--nq-fall,118cqw),0) rotate(200deg)}
+}
+
+/* ── 7. entrance ─────────────────────────────────────────────────────────── */
+.nq-eyebrow,.nq-title,.nq-cta,.nq-url{animation:nq-rise .9s cubic-bezier(.22,.68,.32,1) both;animation-delay:var(--nq-in,0s)}
+.nq-eyebrow{--nq-in:.04s}
+.nq-title  {--nq-in:.1s}
+.nq-cta    {--nq-in:.26s}
+.nq-url    {--nq-in:.32s}
+@keyframes nq-rise{
+  from{opacity:0;transform:translate3d(0,1.6cqw,0)}
+  to  {opacity:1;transform:translate3d(0,0,0)}
+}
+.nq-cta{--nq-rise-x:-50%}
+@keyframes nq-rise-cta{
+  from{opacity:0;transform:translateX(var(--nq-rise-x,-50%)) translate3d(0,1.6cqw,0)}
+  to  {opacity:1;transform:translateX(var(--nq-rise-x,-50%)) translate3d(0,0,0)}
+}
+.nq-cta{animation-name:nq-rise-cta}
+
+/* ── 8. responsive ───────────────────────────────────────────────────────── */
+@media (max-width:819px){
+  .nq-hero{aspect-ratio:auto;min-height:118cqw}
+}
+
+/* ── 9. reduced motion ───────────────────────────────────────────────────── */
+@media (prefers-reduced-motion:reduce){
+  .nq-hero *,
+  .nq-hero *::before,
+  .nq-hero *::after{animation:none !important;transition:none !important}
+  .nq-snow{display:none !important}
+  .nq-eyebrow,.nq-title,.nq-cta,.nq-url{opacity:1 !important;transform:none !important}
+  .nq-cta{transform:translateX(-50%) !important}
+  [dir="rtl"] .nq-cta{transform:none !important}
+}
+
+/* ── 7. the 2027 welcome layer: added on top, moves nothing ─────────────── */
+.nq-nye{position:absolute;inset:0;z-index:7;pointer-events:none}
+.nq-nye-glow{
+  position:absolute;top:-8cqw;inset-inline-end:-6cqw;width:40cqw;height:30cqw;
+  background:radial-gradient(closest-side,rgba(255,107,53,.26),rgba(255,107,53,.08) 52%,rgba(255,107,53,0) 100%);
+  transform-origin:70% 40%;
+  animation:nq-breathe 4s ease-in-out infinite;animation-delay:var(--nq-in,0s);
+}
+.nq-nye-year{
+  position:absolute;top:3.1cqw;inset-inline-end:5.2cqw;margin:0;
+  font-family:"NoqtaPlex","IBM Plex Sans Arabic",system-ui,sans-serif;
+  font-size:4.35cqw;font-weight:700;letter-spacing:.045em;line-height:1;
+  background-image:linear-gradient(100deg,#FFF9F3 0%,#FF6B35 25%,#FFF9F3 50%,#FF6B35 75%,#FFF9F3 100%);
+  background-size:200% 100%;background-position:0% 50%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 0 3cqw rgba(255,107,53,.5));
+  animation:nq-sheen 8s linear infinite;animation-delay:var(--nq-in,0s);
+}
+.nq-nye-wish{
+  position:absolute;top:8.95cqw;inset-inline-end:5.4cqw;margin:0;
+  font-family:"NoqtaPlex","IBM Plex Sans Arabic",system-ui,sans-serif;
+  font-size:1.72cqw;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+  color:#FFD9C4;opacity:.96;white-space:nowrap;width:max-content;max-width:none;
+}
+[dir="rtl"] .nq-nye-wish{letter-spacing:0;text-transform:none;font-size:1.95cqw;font-weight:600}
+.nq-spark{
+  position:absolute;width:1.5cqw;height:1.5cqw;opacity:.95;
+  background:radial-gradient(circle,#FFF3E6 0%,#FFC08A 46%,rgba(255,192,138,0) 72%);
+  clip-path:polygon(50% 0,57% 43%,100% 50%,57% 57%,50% 100%,43% 57%,0 50%,43% 43%);
+  animation:nq-twinkle 4s ease-in-out infinite;animation-delay:var(--nq-in,0s);
+}
+.nq-spark--a{--nq-in:.0s;top:4.4cqw;inset-inline-end:14.6cqw;width:1.25cqw;height:1.25cqw;opacity:.85}
+.nq-spark--b{--nq-in:.8s;top:10.9cqw;inset-inline-end:4.6cqw;width:1.1cqw;height:1.1cqw;opacity:.75}
+.nq-spark--c{--nq-in:1.6s;top:2.6cqw;inset-inline-end:22.4cqw;width:.9cqw;height:.9cqw;opacity:.6}
+.nq-spark--d{--nq-in:2.4s;top:12.6cqw;inset-inline-end:15.2cqw;width:.95cqw;height:.95cqw;opacity:.62}
+.nq-spark--e{--nq-in:3.2s;top:7.2cqw;inset-inline-end:10.6cqw;width:.7cqw;height:.7cqw;opacity:.5}
+
+@keyframes nq-sheen{0%{background-position:0% 50%}100%{background-position:200% 50%}}
+@keyframes nq-breathe{0%,100%{transform:scale(1);opacity:.82}50%{transform:scale(1.09);opacity:1}}
+@keyframes nq-twinkle{
+  0%,100%{opacity:.18;transform:scale(.62) rotate(0deg)}
+  45%{opacity:1;transform:scale(1.18) rotate(42deg)}
+  70%{opacity:.55;transform:scale(.92) rotate(64deg)}
+}
+@media (prefers-reduced-motion:reduce){
+  .nq-nye-year,.nq-nye-glow,.nq-spark{animation:none !important}
+  .nq-nye-year{background-position:0% 50%}
+}
+
+/* ── 10. small screens: a floor on the small type ───────────────────────────
+   Below 600px the hero is 1:1 with the viewport, so the cqw sizes that read
+   well on desktop shrink the copy to 4–8px. These floors keep the words
+   legible on a phone; every proportion above 600px stays exactly as approved. */
+@media (max-width:599px){
+  .nq-logo{font-size:11px}
+  /* tighter tracking so the eyebrow clears the greeting in the corner */
+  .nq-eyebrow{font-size:11px;letter-spacing:.02em}
+  .nq-nye-wish{letter-spacing:.06em}
+  .nq-cta{
+    font-size:14px;height:auto;min-height:38px;padding:0 18px;
+    border-radius:999px;line-height:1;white-space:nowrap;
+  }
+  .nq-url{font-size:11px;margin-top:10px}
+  [dir="rtl"] .nq-url{margin-top:10px}
+  .nq-nye-wish{font-size:11px}
+  [dir="rtl"] .nq-nye-wish{font-size:11px}
+  /* the bigger copy needs its room back: the phone and its four cards drop
+     together, so their arrangement is untouched, only lower on the frame */
+  .nq-shot{top:calc(37.6cqw + 14cqw)}
+  .nq-card{top:calc(var(--t) + 14cqw)}
+  /* English only: the centred eyebrow needs its own band under the greeting */
+  [dir="ltr"] .nq-eyebrow,
+  [dir="ltr"] .nq-title,
+  [dir="ltr"] .nq-cta,
+  [dir="ltr"] .nq-url{margin-top:14px}
+}
