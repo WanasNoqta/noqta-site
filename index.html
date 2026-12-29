@@ -29,6 +29,7 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="/signup.css?v=20261225a">
 <link rel="stylesheet" href="/hero-panels.css?v=20261219d">
+<link rel="stylesheet" href="/assets/hero-2027.css?v=20261230a">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="msvalidate.01" content="BE54A91835F1EE00DAFB6ACD15B23B65">
 <link rel="alternate" hreflang="x-default" href="https://noqtaegypt.com/">
@@ -44,7 +45,6 @@
     <div class="header-bar">
       <a class="brand" href="index.html">
         <img src="logo.png" alt="" width="26" height="30">
-        <span class="name">نقطة</span>
         <span class="latin">Noqta</span>
       </a>
       <a class="lang-link" href="en/index.html" hreflang="en">English</a>
@@ -65,103 +65,172 @@
 </header>
 <main id="main">
 
-<!-- ═══ الهيرو (نسخة معتمدة) — بداية البلوك ═══ -->
-<style>
-/* ============ Noqta hero (approved) ============ */
-.np-hero{position:relative;overflow:hidden;background:var(--navy-900,#0F2B46);color:#fff;padding-block:24px 28px}
-.np-hero *,.np-hero *::before,.np-hero *::after{box-sizing:border-box}
-.np-hero .np-wrap{position:relative;z-index:2;width:100%;max-width:1080px;margin-inline:auto;padding-inline:20px}
-.np-hero .np-inner{display:grid;gap:18px;text-align:center;justify-items:center}
-.np-hero .np-copy{display:flex;flex-direction:column;align-items:center;max-width:420px}
-.np-hero .np-badge{display:inline-flex;align-items:center;gap:7px;margin:0;padding:5px 11px;font-size:11.5px;line-height:1.5;
- color:var(--on-navy-body,#E3EAF2);background:var(--on-navy-surface,#18364F);border:1px solid var(--on-navy-border,#71889C);border-radius:999px}
-.np-hero .np-dot{width:6px;height:6px;flex:none;border-radius:50%;background:var(--accent,#FF6B35)}
-.np-hero .np-h1{margin:12px 0 9px;font-size:34px;line-height:1.32;font-weight:700;letter-spacing:-.2px;color:#fff}
-html[lang="en"] .np-hero .np-h1{font-size:28px;letter-spacing:-.4px}
-html[lang="en"] .np-hero .np-p1{max-width:268px;text-wrap:pretty}
-.np-hero .np-p1{margin:0 0 7px;max-width:284px;text-wrap:pretty;font-size:13.9px;line-height:1.78;color:var(--on-navy-body,#E3EAF2)}
-.np-hero .np-p2{margin:0 0 14px;max-width:324px;text-wrap:balance;font-size:13.4px;line-height:1.78;color:var(--on-navy-muted,#9FB3C8)}
-.np-hero .np-actions{display:flex;flex-wrap:wrap;gap:9px;justify-content:center}
-.np-hero .np-btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border-radius:10px;
- font-weight:700;font-size:13.5px;line-height:1.2;text-decoration:none;border:1px solid transparent}
-.np-hero .np-btn-primary{background:#fff;color:var(--navy-900,#0F2B46)}
-.np-hero .np-btn-primary:hover{background:#E3EAF2}
-.np-hero .np-btn-ghost{background:transparent;color:#fff;border-color:var(--on-navy-border,#71889C)}
-.np-hero .np-btn-ghost:hover{background:var(--on-navy-surface,#18364F)}
-.np-hero .np-btn-accent{background:#FF6B35;color:#0F2B46;border-color:#FF6B35}
-.np-hero .np-btn-accent:hover{background:#FF8256}
-.np-hero .np-stage{position:relative;display:flex;align-items:flex-end;justify-content:center}
-.np-hero .np-glow{position:absolute;left:50%;bottom:-90px;z-index:0;width:520px;height:460px;border-radius:50%;
- transform:translateX(-50%);pointer-events:none;
- background:radial-gradient(circle,rgba(255,107,53,.17),rgba(255,107,53,0) 62%)}
-.np-hero .np-ground{position:absolute;left:50%;bottom:-6px;width:330px;height:44px;transform:translateX(-50%);
- pointer-events:none;background:radial-gradient(ellipse at center,rgba(0,0,0,.45),rgba(0,0,0,0) 70%)}
-.np-hero .np-phone{position:relative;z-index:2;width:196px;aspect-ratio:196/425;background:#fff;
- border:6px solid #0A1E32;border-radius:32px;overflow:hidden;
- box-shadow:0 26px 54px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.07)}
-.np-hero .np-phone picture{display:block;width:100%;height:100%}
-.np-hero .np-shot{display:block;width:100%;height:100%;object-fit:contain;object-position:center;background:#fff}
-.np-hero .np-mascot{position:relative;z-index:1;width:184px;height:auto;margin-inline-start:-18px;
- filter:drop-shadow(0 16px 26px rgba(0,0,0,.5))}
-@media (min-width:820px){
-  .np-hero{padding-block:36px 36px}
-  .np-hero .np-inner{gap:20px}
-  .np-hero .np-copy{max-width:760px}
-  .np-hero .np-badge{padding:6px 14px;font-size:.85rem}
-  .np-hero .np-h1{margin:11px 0 8px;font-size:clamp(2rem,2.9vw,2.9rem)}
-  html[lang="en"] .np-hero .np-h1{font-size:clamp(1.85rem,2.5vw,2.5rem)}
-  .np-hero .np-p1{margin-bottom:6px;max-width:62ch;font-size:1.02rem;line-height:1.55}
-  .np-hero .np-p2{margin-bottom:11px;max-width:60ch;font-size:.98rem;line-height:1.55}
-  .np-hero .np-btn{padding:12px 22px;border-radius:12px;font-size:1rem}
-  .np-hero .np-phone{width:216px}
-  .np-hero .np-mascot{width:202px;margin-inline-start:-20px}
-  .np-hero .np-ground{width:400px;height:50px}
-}
-@media (prefers-reduced-motion:no-preference){
-  .np-hero .np-phone,.np-hero .np-mascot{transition:transform .4s ease}
-}
-.np-hero .np-shot{background:linear-gradient(180deg,#D8D0C5 0 1.79%,#122A42 1.79% 100%)}
-</style>
-<section class="np-hero" aria-labelledby="np-hero-title">
-  <div class="np-arts" aria-hidden="true">
-    <img class="np-art np-main np-ci-0" src="/hero-art/art2-museum.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
-    <img class="np-art np-main np-ci-1" src="/hero-art/art2-abdeen-nb.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
-    <img class="np-art np-main np-ci-2" src="/hero-art/art2-pyramids.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
-    <img class="np-art np-main np-ci-3" src="/hero-art/art2-hanging-church.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
-    <img class="np-art np-main np-ci-4" src="/hero-art/art2-citadel.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
-    <img class="np-art np-mob np-cm-0" src="/hero-art/art3-hanging-church.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
-    <img class="np-art np-mob np-cm-1" src="/hero-art/art3-abdeen.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
-    <img class="np-art np-mob np-cm-2" src="/hero-art/art3-museum.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
-    <img class="np-art np-mob np-cm-3" src="/hero-art/art3-citadel.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
-    <img class="np-art np-mob np-cm-4" src="/hero-art/art3-pyramids.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
+<!-- ═══ الهيرو (نسخة معتمدة 2027) — بداية البلوك ═══ -->
+<section class="nq-hero" aria-labelledby="nq-title">
+
+  <div class="nq-bg" aria-hidden="true">
+    <span class="nq-ghost nq-ghost--l"></span>
+    <span class="nq-ghost nq-ghost--r"></span>
+    <span class="nq-stars"></span>
   </div>
-  <span class="np-scrim" aria-hidden="true"></span>
-  <div class="np-wrap">
-    <div class="np-inner">
-      <div class="np-copy">
-        <p class="np-badge"><span class="np-dot" aria-hidden="true"></span>نقطة ما زالت تحت التطوير، وقريبًا تُتاح على جوجل بلاي في مرحلة تجريبية، ثم إطلاق البيتا.</p>
-        <h1 class="np-h1" id="np-hero-title">رحلتك تبدأ بنا</h1>
-        <p class="np-p1">نقطة يربط بين جميع المواصلات العامة والنقل الجماعي في مكان واحد</p>
-        <p class="np-p2">اكتب نقطة البداية والوجهة، وسنخطط لك رحلتك.</p>
-        <div class="np-actions">
-          <a class="np-btn np-btn-primary" href="how-it-works.html">كيف يعمل</a>
-          <a class="np-btn np-btn-ghost" href="faq.html">الأسئلة الشائعة</a>
-          <a class="np-btn np-btn-accent" href="#waitlist">كن أول المستخدمين</a>
-        </div>
-      </div>
-      <div class="np-stage">
-        <span class="np-glow" aria-hidden="true"></span>
-        <span class="np-ground" aria-hidden="true"></span>
-        <div class="np-phone">
-          <picture>
-            <source srcset="hero-app-ar.webp" type="image/webp">
-            <img class="np-shot" src="hero-app-ar.png" alt="شاشة من تطبيق نقطة: خريطة القاهرة مع مسار رحلة وخيارات المسار"
-                 width="1170" height="2532" fetchpriority="high">
-          </picture>
-        </div>
-        <img class="np-mascot" src="hoopoe-hero.webp" alt="الهدهد، شخصية نقطة، يلوّح بجناحه"
-             width="606" height="604">
-      </div>
+
+  <p class="nq-logo">
+    <img src="/logo.png" alt="" width="320" height="365" decoding="async">
+    <span>Noqta</span>
+  </p>
+
+  <div class="nq-stage">
+    <img class="nq-shot" src="/assets/hero-2027/shots/ar.webp" width="1170" height="2532" alt="شاشة من تطبيق نقطة: البحث عن محطة أو معلم مع اختيار وسائل المواصلات" decoding="async">
+    <div class="nq-wall" aria-hidden="true">
+      <figure class="nq-card nq-l1" style="--l:1.80cqw;--t:37.88cqw;--w:21.59cqw;--h:20.94cqw;--tf:perspective(16385cqw) rotateZ(-16.05deg) rotateX(-7.02deg) rotateY(19.59deg);--pos:50% 50%">
+        <img src="/assets/hero-2027/art/pyramids.webp" alt="" aria-hidden="true" decoding="async">
+        <figcaption><i class="dot"></i><i class="bar"></i></figcaption>
+      </figure>
+      <figure class="nq-card nq-l2" style="--l:9.49cqw;--t:54.67cqw;--w:18.06cqw;--h:23.76cqw;--tf:perspective(1636cqw) rotateZ(-6.17deg) rotateX(22.01deg) rotateY(-5.15deg);--pos:50% 50%">
+        <img src="/assets/hero-2027/art/citadel.webp" alt="" aria-hidden="true" decoding="async">
+        <figcaption><i class="dot"></i><i class="bar"></i></figcaption>
+      </figure>
+      <figure class="nq-card nq-l3" style="--l:76.30cqw;--t:37.91cqw;--w:20.64cqw;--h:20.59cqw;--tf:perspective(11337cqw) rotateZ(14.88deg) rotateX(0.97deg) rotateY(4.22deg);--pos:50% 50%">
+        <img src="/assets/hero-2027/art/egyptian-museum.webp" alt="" aria-hidden="true" decoding="async">
+        <figcaption><i class="dot"></i><i class="bar"></i></figcaption>
+      </figure>
+      <figure class="nq-card nq-l4" style="--l:66.43cqw;--t:53.62cqw;--w:23.01cqw;--h:28.92cqw;--tf:perspective(352cqw) rotateZ(7.11deg) rotateX(-34.54deg) rotateY(-12.57deg);--pos:50% 20%">
+        <img src="/assets/hero-2027/art/hanging-church.webp" alt="" aria-hidden="true" decoding="async">
+        <figcaption><i class="dot"></i><i class="bar"></i></figcaption>
+      </figure>
+    </div>
+    <img class="nq-hoopoe" src="/hoopoe-hero.png" alt="الهدهد، شخصية نقطة" width="606" height="604" decoding="async">
+    <div class="nq-nye" aria-hidden="true">
+      <span class="nq-nye-glow"></span>
+      <p class="nq-nye-year">2027</p>
+      <p class="nq-nye-wish">كل عام وأنتم بخير</p>
+      <span class="nq-spark nq-spark--a"></span>
+      <span class="nq-spark nq-spark--b"></span>
+      <span class="nq-spark nq-spark--c"></span>
+      <span class="nq-spark nq-spark--d"></span>
+      <span class="nq-spark nq-spark--e"></span>
+    </div>
+  </div>
+
+  <div class="nq-snow" aria-hidden="true">
+      <i class="nq-flake nq-flake--far" style="--x:47.85%;--s:0.35cqw;--o:0.57;--dur:17.8s;--d:-15.88s;--drift:-0.29cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:29.80%;--s:1.43cqw;--o:0.47;--dur:11.7s;--d:-2.99s;--drift:4.31cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:56.98%;--s:0.33cqw;--o:0.56;--dur:20.1s;--d:-8.14s;--drift:3.91cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:89.72%;--s:1.92cqw;--o:0.45;--dur:11.8s;--d:-1.13s;--drift:-1.60cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:61.60%;--s:0.60cqw;--o:0.75;--dur:16.7s;--d:-6.56s;--drift:-0.75cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:50.12%;--s:0.57cqw;--o:0.76;--dur:15.9s;--d:-11.54s;--drift:-0.12cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:39.26%;--s:0.37cqw;--o:0.47;--dur:24.0s;--d:-15.80s;--drift:-4.32cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:0.88%;--s:0.87cqw;--o:0.77;--dur:14.9s;--d:-0.99s;--drift:1.29cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:97.82%;--s:0.31cqw;--o:0.52;--dur:17.9s;--d:-17.56s;--drift:2.03cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:18.59%;--s:0.56cqw;--o:0.79;--dur:13.5s;--d:-6.93s;--drift:-4.28cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:53.94%;--s:2.16cqw;--o:0.22;--dur:13.1s;--d:-12.29s;--drift:1.49cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:7.66%;--s:0.42cqw;--o:0.63;--dur:22.9s;--d:-7.51s;--drift:2.57cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:52.80%;--s:2.92cqw;--o:0.24;--dur:14.9s;--d:-5.20s;--drift:3.60cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:49.62%;--s:1.55cqw;--o:0.50;--dur:10.4s;--d:-3.35s;--drift:-2.32cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:34.39%;--s:0.36cqw;--o:0.46;--dur:21.9s;--d:-21.61s;--drift:2.97cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:32.66%;--s:0.81cqw;--o:0.65;--dur:14.6s;--d:-6.54s;--drift:4.16cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:40.82%;--s:0.75cqw;--o:0.82;--dur:17.3s;--d:-5.25s;--drift:3.02cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:61.58%;--s:0.29cqw;--o:0.56;--dur:21.1s;--d:-5.24s;--drift:-2.57cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:41.11%;--s:1.69cqw;--o:0.39;--dur:13.0s;--d:-11.44s;--drift:4.11cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:91.97%;--s:0.33cqw;--o:0.42;--dur:22.4s;--d:-5.07s;--drift:1.76cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:66.15%;--s:2.32cqw;--o:0.26;--dur:13.2s;--d:-1.66s;--drift:-1.84cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:19.47%;--s:1.82cqw;--o:0.44;--dur:13.2s;--d:-6.14s;--drift:-2.73cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:74.32%;--s:1.96cqw;--o:0.41;--dur:12.5s;--d:-1.38s;--drift:-0.26cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:50.43%;--s:0.73cqw;--o:0.75;--dur:17.0s;--d:-4.02s;--drift:-3.90cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:80.07%;--s:0.34cqw;--o:0.49;--dur:17.8s;--d:-5.18s;--drift:1.42cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:48.24%;--s:0.41cqw;--o:0.52;--dur:21.2s;--d:-16.73s;--drift:-1.73cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:99.64%;--s:0.52cqw;--o:0.68;--dur:14.1s;--d:-4.41s;--drift:-1.10cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:55.72%;--s:0.73cqw;--o:0.80;--dur:13.4s;--d:-7.26s;--drift:-2.16cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:90.61%;--s:1.19cqw;--o:0.48;--dur:11.5s;--d:-6.35s;--drift:1.30cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:49.40%;--s:2.00cqw;--o:0.34;--dur:11.9s;--d:-5.70s;--drift:0.43cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:26.47%;--s:1.90cqw;--o:0.56;--dur:12.1s;--d:-0.52s;--drift:0.40cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:62.90%;--s:1.83cqw;--o:0.36;--dur:10.4s;--d:-8.89s;--drift:2.14cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:6.52%;--s:1.79cqw;--o:0.45;--dur:13.9s;--d:-1.99s;--drift:0.51cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:95.66%;--s:1.85cqw;--o:0.51;--dur:13.2s;--d:-2.33s;--drift:2.04cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:32.41%;--s:0.39cqw;--o:0.59;--dur:20.0s;--d:-8.27s;--drift:-4.28cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:21.31%;--s:0.36cqw;--o:0.61;--dur:19.0s;--d:-6.10s;--drift:-2.34cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:89.13%;--s:0.54cqw;--o:0.70;--dur:12.5s;--d:-10.14s;--drift:-0.87cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:72.03%;--s:0.84cqw;--o:0.73;--dur:16.7s;--d:-7.42s;--drift:-0.98cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:47.84%;--s:0.66cqw;--o:0.79;--dur:13.7s;--d:-10.41s;--drift:1.50cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:98.70%;--s:0.30cqw;--o:0.41;--dur:21.0s;--d:-20.06s;--drift:3.93cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:52.79%;--s:0.54cqw;--o:0.83;--dur:15.1s;--d:-8.83s;--drift:2.03cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:59.82%;--s:0.43cqw;--o:0.42;--dur:19.8s;--d:-2.93s;--drift:-1.30cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:18.04%;--s:2.68cqw;--o:0.25;--dur:14.3s;--d:-12.59s;--drift:4.24cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:33.99%;--s:0.36cqw;--o:0.44;--dur:22.3s;--d:-4.54s;--drift:-2.53cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:40.82%;--s:0.40cqw;--o:0.51;--dur:23.8s;--d:-4.12s;--drift:-1.01cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:19.00%;--s:0.62cqw;--o:0.78;--dur:12.4s;--d:-7.71s;--drift:-3.13cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:20.63%;--s:0.62cqw;--o:0.67;--dur:16.9s;--d:-8.50s;--drift:-2.28cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:68.03%;--s:0.51cqw;--o:0.67;--dur:16.0s;--d:-2.12s;--drift:2.35cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:39.47%;--s:0.35cqw;--o:0.56;--dur:22.9s;--d:-2.65s;--drift:-0.97cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:24.71%;--s:2.19cqw;--o:0.21;--dur:14.3s;--d:-9.33s;--drift:2.31cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:36.24%;--s:1.91cqw;--o:0.41;--dur:11.5s;--d:-10.22s;--drift:-4.05cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:57.53%;--s:0.52cqw;--o:0.87;--dur:17.2s;--d:-12.93s;--drift:-2.39cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:95.58%;--s:0.28cqw;--o:0.58;--dur:18.1s;--d:-10.27s;--drift:-4.35cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:32.99%;--s:0.43cqw;--o:0.62;--dur:17.2s;--d:-10.33s;--drift:-1.79cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:25.47%;--s:0.37cqw;--o:0.53;--dur:22.6s;--d:-17.74s;--drift:-1.75cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:72.53%;--s:2.39cqw;--o:0.20;--dur:14.3s;--d:-4.92s;--drift:-0.94cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:60.34%;--s:0.73cqw;--o:0.82;--dur:12.8s;--d:-2.05s;--drift:2.23cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:45.23%;--s:0.42cqw;--o:0.48;--dur:19.4s;--d:-3.38s;--drift:3.28cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:53.99%;--s:0.71cqw;--o:0.85;--dur:13.4s;--d:-0.71s;--drift:4.16cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:12.34%;--s:0.82cqw;--o:0.77;--dur:15.6s;--d:-6.66s;--drift:0.23cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:5.37%;--s:1.74cqw;--o:0.35;--dur:10.5s;--d:-7.76s;--drift:-2.13cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:54.83%;--s:0.43cqw;--o:0.59;--dur:23.1s;--d:-12.75s;--drift:0.52cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:26.88%;--s:0.69cqw;--o:0.85;--dur:12.8s;--d:-5.11s;--drift:0.57cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:19.59%;--s:1.60cqw;--o:0.38;--dur:11.0s;--d:-9.04s;--drift:4.33cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:84.66%;--s:0.85cqw;--o:0.78;--dur:12.7s;--d:-3.00s;--drift:2.87cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:21.49%;--s:0.65cqw;--o:0.64;--dur:13.4s;--d:-9.60s;--drift:-2.82cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:15.93%;--s:0.57cqw;--o:0.79;--dur:16.3s;--d:-5.67s;--drift:1.51cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:69.08%;--s:2.46cqw;--o:0.21;--dur:13.9s;--d:-0.17s;--drift:-4.05cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:53.01%;--s:0.78cqw;--o:0.67;--dur:15.1s;--d:-2.90s;--drift:1.65cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:18.93%;--s:0.71cqw;--o:0.77;--dur:14.1s;--d:-12.72s;--drift:-2.59cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:3.52%;--s:0.57cqw;--o:0.76;--dur:15.6s;--d:-2.50s;--drift:0.32cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:42.80%;--s:0.31cqw;--o:0.45;--dur:20.8s;--d:-16.39s;--drift:3.11cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:28.32%;--s:1.97cqw;--o:0.34;--dur:10.3s;--d:-9.99s;--drift:-4.30cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:55.56%;--s:0.53cqw;--o:0.91;--dur:13.4s;--d:-1.78s;--drift:-1.28cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:36.40%;--s:0.40cqw;--o:0.48;--dur:18.0s;--d:-8.07s;--drift:-4.49cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:40.86%;--s:1.49cqw;--o:0.57;--dur:14.0s;--d:-8.50s;--drift:-1.33cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:47.18%;--s:0.87cqw;--o:0.77;--dur:13.1s;--d:-2.51s;--drift:0.50cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:94.71%;--s:0.46cqw;--o:0.58;--dur:19.4s;--d:-8.70s;--drift:-3.05cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:27.88%;--s:1.71cqw;--o:0.37;--dur:12.4s;--d:-9.91s;--drift:-0.93cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:89.82%;--s:0.84cqw;--o:0.85;--dur:16.0s;--d:-1.19s;--drift:-0.86cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:71.06%;--s:1.82cqw;--o:0.46;--dur:11.7s;--d:-1.15s;--drift:4.53cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:79.50%;--s:0.89cqw;--o:0.79;--dur:14.5s;--d:-3.95s;--drift:0.69cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:31.69%;--s:0.45cqw;--o:0.46;--dur:20.6s;--d:-4.85s;--drift:3.72cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:9.74%;--s:1.46cqw;--o:0.56;--dur:13.4s;--d:-6.93s;--drift:-2.22cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:71.52%;--s:0.74cqw;--o:0.68;--dur:14.0s;--d:-1.39s;--drift:-4.38cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:19.31%;--s:0.39cqw;--o:0.48;--dur:16.1s;--d:-13.80s;--drift:3.90cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:14.79%;--s:0.53cqw;--o:0.68;--dur:14.1s;--d:-7.73s;--drift:-4.52cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:31.38%;--s:0.29cqw;--o:0.46;--dur:16.3s;--d:-14.20s;--drift:0.92cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:67.02%;--s:2.99cqw;--o:0.26;--dur:11.9s;--d:-8.00s;--drift:-0.35cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:18.72%;--s:0.62cqw;--o:0.70;--dur:16.6s;--d:-14.62s;--drift:-0.45cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:91.75%;--s:2.62cqw;--o:0.26;--dur:14.5s;--d:-9.70s;--drift:-1.18cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:4.04%;--s:1.54cqw;--o:0.55;--dur:12.2s;--d:-0.35s;--drift:-0.42cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:50.11%;--s:0.35cqw;--o:0.58;--dur:18.5s;--d:-3.95s;--drift:-4.23cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:26.47%;--s:0.79cqw;--o:0.74;--dur:14.8s;--d:-4.18s;--drift:-1.67cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:40.74%;--s:2.94cqw;--o:0.20;--dur:14.0s;--d:-5.92s;--drift:0.02cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:11.86%;--s:0.30cqw;--o:0.52;--dur:16.1s;--d:-8.52s;--drift:4.07cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:78.20%;--s:0.86cqw;--o:0.67;--dur:15.5s;--d:-11.86s;--drift:-2.94cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:88.27%;--s:0.33cqw;--o:0.57;--dur:16.6s;--d:-8.69s;--drift:-4.24cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:98.69%;--s:0.58cqw;--o:0.81;--dur:16.1s;--d:-6.51s;--drift:-3.24cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:76.92%;--s:0.40cqw;--o:0.55;--dur:17.2s;--d:-5.51s;--drift:-0.76cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:27.46%;--s:0.69cqw;--o:0.70;--dur:14.0s;--d:-2.04s;--drift:1.45cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:66.24%;--s:0.88cqw;--o:0.76;--dur:14.3s;--d:-5.57s;--drift:4.36cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:37.88%;--s:0.74cqw;--o:0.70;--dur:15.6s;--d:-2.28s;--drift:-2.82cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:21.36%;--s:0.34cqw;--o:0.50;--dur:23.2s;--d:-21.29s;--drift:-3.97cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:7.18%;--s:0.68cqw;--o:0.75;--dur:13.8s;--d:-5.21s;--drift:3.52cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:36.95%;--s:0.74cqw;--o:0.82;--dur:12.2s;--d:-5.77s;--drift:3.54cqw"></i>
+      <i class="nq-flake nq-flake--near" style="--x:0.90%;--s:1.43cqw;--o:0.49;--dur:13.6s;--d:-3.20s;--drift:-2.31cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:75.48%;--s:0.75cqw;--o:0.89;--dur:12.3s;--d:-11.34s;--drift:-0.80cqw"></i>
+      <i class="nq-flake nq-flake--far" style="--x:31.61%;--s:0.35cqw;--o:0.54;--dur:22.1s;--d:-3.81s;--drift:0.73cqw"></i>
+      <i class="nq-flake nq-flake--glow" style="--x:20.66%;--s:0.78cqw;--o:0.64;--dur:13.1s;--d:-9.59s;--drift:3.58cqw"></i>
+  </div>
+
+  <div class="nq-wrap">
+    <div class="nq-copy">
+      <p class="nq-eyebrow">وصول مبكر · أندرويد</p>
+      <h1 class="nq-title" id="nq-title">كن أول المستخدمين<span class="nq-t2">احجز مكانك قبل الجميع</span></h1>
+      <a class="nq-cta" href="#waitlist">سجّل الآن</a>
+      <p class="nq-url"><a href="#waitlist">noqtaegypt.com/#waitlist</a></p>
     </div>
   </div>
 </section>
