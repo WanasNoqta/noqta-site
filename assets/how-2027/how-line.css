@@ -1,0 +1,173 @@
+/* ==========================================================================
+   Noqta — homepage "كيف يعمل" as a metro line.
+   Five steps as stations on one red line; the line fills to the station the
+   reader has reached, and the sticky phone beside it shows that step's real
+   0.4.25 screen. Everything is scoped to #how and reuses the site tokens.
+   ========================================================================== */
+
+#how .hl-head{max-width:58ch}
+#how .hl-head h2{margin:0}
+#how .hl-head .lede{margin:10px 0 0}
+
+#how .hl-body{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 320px;
+  gap:clamp(32px,4vw,64px);
+  margin-top:clamp(28px,3.5vw,48px);
+  align-items:start;
+}
+
+/* ── the line ───────────────────────────────────────────────────────────── */
+#how .hl-line{
+  position:relative;
+  list-style:none;
+  margin:0;
+  padding:0;
+  --hl-fill:0%;
+}
+#how .hl-line::before,
+#how .hl-line::after{
+  content:"";
+  position:absolute;
+  inset-inline-start:21px;
+  top:22px;
+  bottom:22px;
+  width:6px;
+  border-radius:6px;
+  pointer-events:none;
+}
+#how .hl-line::before{
+  background:repeating-linear-gradient(to bottom,var(--border-decorative,#C9D3DC) 0 7px,transparent 7px 14px);
+}
+#how .hl-line::after{
+  background:linear-gradient(to bottom,#C62828,#D33A3A);
+  height:var(--hl-fill);
+  bottom:auto;
+  transition:height .45s cubic-bezier(.22,.68,.32,1);
+}
+
+#how .hl-st{
+  position:relative;
+  display:grid;
+  grid-template-columns:44px minmax(0,1fr);
+  gap:22px;
+  padding:10px 0 30px;
+  min-height:240px;
+}
+#how .hl-st:last-child{padding-bottom:0;min-height:0}
+
+#how .hl-dot{
+  position:relative;
+  z-index:2;
+  width:44px;height:44px;
+  border-radius:50%;
+  display:grid;place-items:center;
+  background:var(--surface-card,#fff);
+  border:3px solid var(--border-decorative,#C9D3DC);
+  color:var(--text-muted,#546A80);
+  font-weight:700;font-size:1rem;line-height:1;
+}
+#how .hl-st.is-done .hl-dot{border-color:#C62828;color:#C62828}
+#how .hl-st.is-active .hl-dot{
+  border-color:#C62828;background:#C62828;color:#fff;
+  box-shadow:0 0 0 8px rgba(198,40,40,.16),0 10px 24px -6px rgba(198,40,40,.55);
+}
+
+#how .hl-txt{padding-top:6px}
+#how .hl-txt h3{margin:0;font-size:1.06rem;line-height:1.4;color:var(--heading,#0F2B46)}
+#how .hl-txt p{margin:7px 0 0;font-size:.97rem;line-height:1.75;color:var(--text-muted,#546A80);max-width:42ch}
+#how .hl-st.is-active .hl-txt h3{font-size:1.14rem}
+#how .hl-st.is-active .hl-txt p{color:var(--text-body,#2B3E52)}
+
+#how .hl-tag{
+  display:none;
+  margin-inline-start:10px;
+  vertical-align:2px;
+  font-size:.72rem;font-weight:700;
+  color:#C62828;
+  background:rgba(198,40,40,.09);
+  border-radius:999px;
+  padding:3px 9px;
+}
+#how .hl-st.is-active .hl-tag{display:inline-block}
+
+/* ── the phone ──────────────────────────────────────────────────────────── */
+#how .hl-stage{
+  position:sticky;
+  top:88px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:14px;
+}
+#how .hl-device{
+  position:relative;
+  margin:0;
+  width:100%;
+  aspect-ratio:9/19.5;
+  border-radius:34px;
+  padding:7px;
+  background:linear-gradient(160deg,#1C3B5A,#0B2136);
+  box-shadow:0 2px 4px rgba(15,43,70,.10),0 26px 60px -22px rgba(15,43,70,.45);
+}
+#how .hl-device::after{
+  content:"";
+  position:absolute;inset:7px;border-radius:28px;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);
+  pointer-events:none;
+}
+#how .hl-shot{
+  display:block;
+  width:100%;height:100%;
+  object-fit:cover;
+  border-radius:28px;
+}
+#how .hl-cap{
+  margin:0;
+  font-size:.8rem;
+  color:var(--text-muted,#546A80);
+}
+
+/* ── the landmarks screen, as a row under the end of the line ───────────── */
+#how .hl-extra{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 320px;
+  gap:clamp(32px,4vw,64px);
+  align-items:center;
+  margin-top:clamp(40px,5vw,72px);
+}
+#how .hl-extra-txt h3{margin:0;font-size:1.3rem;line-height:1.4;color:var(--heading,#0F2B46)}
+#how .hl-extra-txt p{margin:10px 0 0;font-size:1rem;line-height:1.75;color:var(--text-muted,#546A80);max-width:46ch}
+#how .hl-extra-device{width:100%}
+
+/* ── mobile ─────────────────────────────────────────────────────────────── */
+@media (max-width:819px){
+  /* one column: the phone pins under the header and the stations scroll past it */
+  #how .hl-body{display:flex;flex-direction:column;align-items:stretch;margin-top:22px}
+  #how .hl-stage{
+    order:-1;
+    position:sticky;
+    top:109px;
+    z-index:3;
+    padding:6px 0 10px;
+    background:linear-gradient(var(--surface-page,#F4F6F9) 0 calc(100% - 18px),rgba(244,246,249,0));
+  }
+  #how .hl-line{margin-top:14px}
+  #how .hl-extra{grid-template-columns:1fr;gap:18px;margin-top:32px}
+  #how .hl-extra-txt{order:2}
+  #how .hl-extra-device{width:132px;order:1;margin:0 auto}
+  #how .hl-device{width:118px;border-radius:20px;padding:4px}
+  #how .hl-device::after{inset:4px;border-radius:17px}
+  #how .hl-shot{border-radius:17px}
+  #how .hl-cap{display:none}
+  #how .hl-st{grid-template-columns:34px minmax(0,1fr);gap:16px;padding:8px 0 18px;min-height:0}
+  #how .hl-dot{width:34px;height:34px;font-size:.9rem;border-width:2.5px}
+  #how .hl-line::before,#how .hl-line::after{inset-inline-start:16px;top:17px;bottom:17px;width:4px}
+  #how .hl-txt h3{font-size:1rem}
+  #how .hl-txt p{font-size:.92rem;line-height:1.7}
+}
+
+/* ── motion, only where the reader asked for it ─────────────────────────── */
+@media (prefers-reduced-motion:reduce){
+  #how .hl-line::after{transition:none}
+}
