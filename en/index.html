@@ -134,24 +134,6 @@ button.nq-cta{
   -webkit-appearance:none;
   appearance:none;
 }
-
-/* the CTA now reads as a button: a slightly bigger pill with a small arrow on
-   the leading side and a real drop shadow under it. Same orange, same type. */
-.nq-cta{
-  flex-direction:row-reverse;
-  padding:0 24px;
-  min-height:46px;
-  gap:7px;
-  box-shadow:0 10px 20px -8px rgba(255,107,53,.6),0 3px 8px rgba(10,6,3,.35);
-}
-.nq-cta-arrow{width:15px;height:15px;flex:0 0 auto;display:block;pointer-events:none}
-[dir="ltr"] .nq-cta-arrow{transform:scaleX(-1)}
-/* above the phone breakpoint the hero is proportional again, so the pill keeps
-   the same proportions it has on a phone */
-@media (min-width:600px){
-  .nq-cta{padding:0 4.5cqw;min-height:7.3cqw;gap:1.6cqw}
-  .nq-cta-arrow{width:2.2cqw;height:2.2cqw}
-}
 </style>
 <link rel="stylesheet" href="/assets/how-2027/how-line.css?v=20261230b">
 <link rel="stylesheet" href="/assets/audio/nq-audio.css?v=20261230a">
@@ -353,7 +335,8 @@ button.nq-cta{
     <div class="nq-copy">
       <p class="nq-eyebrow">Early access · Android</p>
       <h1 class="nq-title" id="nq-title">Sign up for early access.<span class="nq-t2">The first riders get in.</span></h1>
-      <button class="nq-cta" type="button" aria-haspopup="dialog" data-nq-open="waitlist"><svg class="nq-cta-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true" focusable="false"><path d="M16.5 10H4.2M9.2 4.6 3.8 10l5.4 5.4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Join the waitlist</button>
+      <button class="nq-cta" type="button" aria-haspopup="dialog" data-nq-open="waitlist">Join the waitlist</button>
+      <p class="nq-url"><a href="#waitlist">noqtaegypt.com</a></p>
     </div>
   </div>
 </section>
@@ -406,7 +389,7 @@ button.nq-cta{
       <div class="hl-stage">
         <div class="hl-phone">
           <figure class="hl-device">
-            <img class="hl-shot" src="/assets/how-2027/1.webp" alt="Journey screen: where from, and where you want to go" width="1170" height="2532" fetchpriority="high" decoding="async">
+            <img class="hl-shot" src="/assets/how-2027/1-en.webp" alt="Journey screen: where from, and where you want to go" width="1170" height="2532" fetchpriority="high" decoding="async">
           </figure>
         </div>
 
@@ -414,32 +397,32 @@ button.nq-cta{
           <div class="hl-track">
             <div class="hl-line" aria-hidden="true"><span class="hl-fill"></span></div>
             <ol class="hl-sts">
-              <li class="hl-st" data-shot="/assets/how-2027/1.webp" data-alt="Journey screen: where from, and where you want to go">
+              <li class="hl-st" data-shot="/assets/how-2027/1-en.webp" data-alt="Journey screen: where from, and where you want to go">
                 <span class="hl-tag" aria-hidden="true">You are here</span>
                 <span class="hl-dot" aria-hidden="true">1</span>
                 <h3 class="hl-t">Set the destination</h3>
               </li>
-              <li class="hl-st" data-shot="/assets/how-2027/2.webp" data-alt="Typing a station name, with results labelled by mode: metro, monorail, bus">
+              <li class="hl-st" data-shot="/assets/how-2027/2-en.webp" data-alt="Typing a station name, with results labelled by mode: metro, monorail, bus">
                 <span class="hl-tag" aria-hidden="true">You are here</span>
                 <span class="hl-dot" aria-hidden="true">2</span>
                 <h3 class="hl-t">Type the station name</h3>
               </li>
-              <li class="hl-st" data-shot="/assets/how-2027/3.webp" data-alt="List of routes, each with transfer count, stop count, a time range and an estimated fare">
+              <li class="hl-st" data-shot="/assets/how-2027/3-en.webp" data-alt="List of routes, each with transfer count, stop count, a time range and an estimated fare">
                 <span class="hl-tag" aria-hidden="true">You are here</span>
                 <span class="hl-dot" aria-hidden="true">3</span>
                 <h3 class="hl-t">See the available routes</h3>
               </li>
-              <li class="hl-st" data-shot="/assets/how-2027/4.webp" data-alt="Route details: riding, walking and transfer steps, with an estimated time for each">
+              <li class="hl-st" data-shot="/assets/how-2027/4-en.webp" data-alt="Route details: riding, walking and transfer steps, with an estimated time for each">
                 <span class="hl-tag" aria-hidden="true">You are here</span>
                 <span class="hl-dot" aria-hidden="true">4</span>
                 <h3 class="hl-t">Open the route details</h3>
               </li>
-              <li class="hl-st" data-shot="/assets/how-2027/5.webp" data-alt="Step-by-step journey explanation, from boarding to arrival">
+              <li class="hl-st" data-shot="/assets/how-2027/5-en.webp" data-alt="Step-by-step journey explanation, from boarding to arrival">
                 <span class="hl-tag" aria-hidden="true">You are here</span>
                 <span class="hl-dot" aria-hidden="true">5</span>
                 <h3 class="hl-t">Follow the journey step by step</h3>
               </li>
-              <li class="hl-st" data-shot="/assets/how-2027/landmark-tab.webp" data-alt="Places screen: search by name, type or station, filters by era, type and line, and a list of landmarks linked to stations">
+              <li class="hl-st" data-shot="/assets/how-2027/landmark-tab-en.webp" data-alt="Places screen: search by name, type or station, filters by era, type and line, and a list of landmarks linked to stations">
                 <span class="hl-tag" aria-hidden="true">You are here</span>
                 <span class="hl-dot" aria-hidden="true">6</span>
                 <h3 class="hl-t">Explore the places</h3>
