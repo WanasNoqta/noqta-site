@@ -72,7 +72,9 @@
 .ev-qr p { margin: 0; font-size: .76rem; line-height: 1.5; color: var(--navy-900); text-align: center; max-width: 152px; }
 
 /* الشريط الثابت */
-body.has-ev-bar { padding-bottom: 84px; }
+body.has-ev-bar { padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
+/* الشريط الثابت بيبقى أطول لما كود الـQR يظهر (760px وأعلى)، فالمسافة تحته بتزيد معاه */
+@media (min-width: 760px) { body.has-ev-bar { padding-bottom: calc(124px + env(safe-area-inset-bottom)); } }
 .ev-bar {
   position: fixed; inset-inline: 0; bottom: 0; z-index: 30;
   background: var(--surface-card);
