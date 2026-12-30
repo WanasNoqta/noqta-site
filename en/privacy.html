@@ -69,7 +69,7 @@
     <p class="lede">What is read, what is stored, what is sent, and where.</p>
     <p>The application contains no analytics or tracking tools.</p>
     <p>The website uses a visitor counter from Cloudflare Web Analytics: no cookies and no cross-site tracking. It counts visits, pages, referrer, country and device type, and does not link a visit to a person.</p>
-    <p class="mt small muted">Last updated: 22 December 2026.</p>
+    <p class="mt small muted">Last updated: 30 December 2026.</p>
   </div>
 </section>
 
@@ -79,9 +79,8 @@
     <ul class="list">
       <li>The "My location" button.</li>
       <li>The empty journey screen.</li>
-      <li>While a trip is being recorded with "Record your trip", where the reader continues until the rider stops it.</li>
+      <li>At the moment a bus arrival report is sent: one foreground fix, used for that report only, to check that the rider is within 250 metres of the stop.</li>
     </ul>
-    <p>A bus arrival report reads one foreground fix, used for that single report.</p>
     <p>There is no background location, and no location history.</p>
   </div>
 </section>
@@ -89,7 +88,7 @@
 <section class="block">
   <div class="wrap">
     <h2>What is stored on the device</h2>
-    <p>The trip being recorded and a finished trip waiting to be sent are the only coordinates written to local storage. A trip is deleted from the device after it is sent or after seven days, whichever comes first.</p>
+    <p>Your location is not stored on the device.</p>
     <p>Selections, shortcuts and settings are kept in local device storage, and Settings provides a clear action for them.</p>
   </div>
 </section>
@@ -98,8 +97,7 @@
   <div class="wrap">
     <h2>What is sent to servers</h2>
     <ul class="list">
-      <li><strong>Bus arrival report:</strong> the server uses the coordinates to check that the rider is within 250 metres of the stop and stores none of them. It keeps the stop, the route, the time and a daily hashed network fingerprint.</li>
-      <li><strong>Recorded trip:</strong> sent at the rider's request, kept in the trips server for thirty days, then deleted.</li>
+      <li><strong>Bus arrival report:</strong> the server uses your location to check that the rider is within 250 metres of the stop and stores none of it. It keeps the stop, the route, the time and a daily hashed network fingerprint.</li>
       <li><strong>Reports from «Share with us»:</strong> sent when the rider sends them, or when the connection returns if they were written offline. What is sent: the report text and its type, the app version, the device platform, the time it was written, and any details the rider types such as the station name. No name, number or email is collected automatically, and a contact method is sent only if the rider types one. Reports are used to review and correct line, landmark and fare data.</li>
       <li><strong>Map tiles:</strong> requested from the public map server in online mode only, when the map background is switched on, and only for the visible area. Offline mode stops these requests.</li>
       <li><strong>External links:</strong> opened outside the application only when tapped.</li>
@@ -119,7 +117,7 @@
   <div class="wrap">
     <h2>Deleting data</h2>
     <p>The app has no accounts: no sign-in and no user profile, so there is no account to delete.</p>
-    <p>All data held on the device (settings, choices, shortcuts and cached map tiles) is cleared by the clear action in the app settings. A recorded trip is deleted from the device after it is sent or after seven days, whichever comes first, and from the trips server after thirty days. The clear action does not delete reports already sent, nor a contact method typed into a report.</p>
+    <p>All data held on the device (settings, choices, shortcuts and cached map tiles) is cleared by the clear action in the app settings. The clear action does not delete reports already sent, nor a contact method typed into a report.</p>
     <p>To request deletion of any data sent to the servers, or of any contact method typed into a report, email <a href="mailto:info@noqtaegypt.com">info@noqtaegypt.com</a> and say what you want deleted, with anything that helps identify it, such as the report text and its date.</p>
   </div>
 </section>
