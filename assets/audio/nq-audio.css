@@ -1,0 +1,47 @@
+/* نقطة — موسيقى الخلفية: زرار صغير في كورنر الصفحة.
+   الزرار بيفضل بعيد عن شريط الحالة (تحت خالص) وبيراعي المساحة الآمنة في
+   الأجهزة اللي ليها نوتش، وبيمشي مع اتجاه الصفحة (يمين في العربي، شمال في الإنجليزي). */
+
+.nq-audio { display: none; }
+
+.nq-audio-btn {
+  position: fixed;
+  z-index: 60;
+  inset-block-end: calc(14px + env(safe-area-inset-bottom, 0px));
+  inset-inline-end: calc(14px + env(safe-area-inset-right, 0px));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  margin: 0;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, .3);
+  border-radius: 999px;
+  background: rgba(15, 43, 70, .88);
+  color: #FFFFFF;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 6px 18px -8px rgba(15, 43, 70, .65);
+  transition: background-color .15s ease, transform .12s ease, opacity .25s ease;
+}
+.nq-audio-btn[hidden] { display: none; }
+.nq-audio-btn:hover { background: rgba(28, 64, 102, .95); }
+.nq-audio-btn:active { transform: scale(.94); }
+.nq-audio-btn:focus-visible { outline: 2px solid #FFFFFF; outline-offset: 2px; }
+.nq-audio-btn svg { display: block; width: 20px; height: 20px; }
+.nq-audio-btn .nq-audio-ico-off { display: none; }
+.nq-audio-btn[aria-pressed="false"] .nq-audio-ico-on { display: none; }
+.nq-audio-btn[aria-pressed="false"] .nq-audio-ico-off { display: block; }
+.nq-audio-btn[aria-pressed="false"] { background: rgba(15, 43, 70, .78); }
+
+@media (pointer: coarse) {
+  .nq-audio-btn { width: 44px; height: 44px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nq-audio-btn { transition: none; }
+}
