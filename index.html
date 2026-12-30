@@ -31,50 +31,43 @@
 <link rel="stylesheet" href="/hero-panels.css?v=20261219d">
 <link rel="stylesheet" href="/assets/hero-2027.css?v=20261230a">
 <style id="nq-hero-fit">
-/* ── 1. the hero is one screen tall ────────────────────────────────────────
-   The site header is sticky and in flow, so the hero takes the viewport minus
-   the header's real height: the hero's bottom edge lands exactly on the fold
-   and nothing from the next section shows under it. --nq-hdr is set from the
-   header's measured height; without it the hero is a plain 100svh. */
+/* ── 1. the hero is exactly as tall as the approved composition ────────────
+   No viewport height and no empty band: the hero's height is the copy plus the
+   device plus the small margin the design leaves under it, so the phone and its
+   shadow sit fully inside, the hoopoe stands on the bottom edge, and the next
+   section starts straight under the hero. */
 .nq-hero{
-  min-height:calc(100vh - var(--nq-hdr,63px));
-  min-height:calc(100svh - var(--nq-hdr,63px));
   --nq-shot-top:37.6cqw;
-  --nq-shot-pad:6cqw;
-  /* the one number that sets the device's size: 1 = as tall as the hero allows,
-     0.9 = 10% smaller with its bottom edge still in place (the four cards then
-     clear it completely) */
+  --nq-shot-gap:5cqw;
+  /* the one number that sets the device's size: 1 = the approved width */
   --nq-shot-fill:1;
 }
 @media (max-width:819px){
   .nq-hero{
     aspect-ratio:auto;
-    min-height:calc(100vh - var(--nq-hdr,63px));
-    min-height:calc(100svh - var(--nq-hdr,63px));
-    --nq-shot-pad:40px;
+    min-height:calc(var(--nq-shot-top) + 72.76cqw * var(--nq-shot-fill) + var(--nq-shot-gap));
   }
 }
 
-/* ── 2. the app screen fills the room the hero actually has ───────────────
-   The device keeps its aspect ratio and takes the height left under the copy
-   and above the hero's bottom edge, so the composition reaches the bottom of
-   the screen on a tall phone and gets smaller on a short one, never cut.
-   The four cards and the hoopoe stay at their approved size and place. */
+/* ── 2. the app screen at the approved size, complete with its shadow ──────
+   The four cards and the hoopoe keep the size and the place they have in the
+   approved frame. */
 .nq-shot{
   left:50%;
-  top:auto;
-  bottom:var(--nq-shot-pad);
-  width:auto;
-  height:calc((100% - var(--nq-shot-top) - var(--nq-shot-pad)) * var(--nq-shot-fill));
-  aspect-ratio:1170/2532;
+  top:var(--nq-shot-top);
+  width:calc(33.62cqw * var(--nq-shot-fill));
+  height:calc(72.76cqw * var(--nq-shot-fill));
   transform:translateX(-50%) rotate(-3.55deg);
 }
 @media (max-width:599px){
   .nq-hero{--nq-shot-top:calc(37.6cqw + 14cqw)}
 }
-/* where the device and a card meet, the card goes behind it (they never meet
-   in the approved frame, so this changes nothing there) */
+/* where the device and a card meet, the card goes behind it */
 .nq-card{z-index:2}
+/* the hoopoe: 28% of the screen's width of visible bird (the PNG carries a
+   transparent margin, so its box is wider than the bird), in front of the
+   cards and the device, feet on the hero's bottom edge */
+.nq-hoopoe{width:34.8cqw;z-index:6}
 
 /* ── 3. the sign-up card, now a dialog: overlay + card, nothing in the flow */
 .nq-modal{
