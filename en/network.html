@@ -70,17 +70,18 @@
     <div class="table-scroll">
       <table>
         <caption>Modes included in the application data</caption>
-        <thead><tr><th>Mode</th><th>What the data contains</th><th>Limits</th></tr></thead>
+        <thead><tr><th>Mode</th><th>What the data contains</th></tr></thead>
         <tbody>
-          <tr><td><span class="dot metro"></span>Cairo Metro</td><td>Lines 1, 2 and 3, with coordinates for 83 of 84 stations.</td><td>Coordinates are derived from OpenStreetMap.</td></tr>
-          <tr><td><span class="dot lrt"></span>Light Rail Transit (LRT)</td><td>12 stations and two branches in Badr.</td><td>No line coordinates in the data, so its segments are not drawn on the map.</td></tr>
-          <tr><td><span class="dot monorail"></span>Monorail East</td><td>Phases one and two, 22 stations, with coordinates for two stations only.</td><td>Most stations have no coordinates and are not drawn.</td></tr>
-          <tr><td><span class="dot brt"></span>BRT</td><td>The BRT ring.</td><td>No coordinates in the data, so its segments are not drawn.</td></tr>
-          <tr><td><span class="dot bus"></span>Bus and minibus</td><td>1,280 stops and 157 routes, with coordinates for every stop.</td><td>A historical 2025 dataset; lines may have changed.</td></tr>
-          <tr><td><span class="dot monorail"></span>Monorail West</td><td>Shown for information only.</td><td>Not used in journey planning.</td></tr>
+          <tr><td><span class="dot metro"></span>Cairo Metro</td><td>Lines 1, 2 and 3, 84 stations.</td></tr>
+          <tr><td><span class="dot lrt"></span>Light Rail Transit (LRT)</td><td>14 stations and two branches in Badr.</td></tr>
+          <tr><td><span class="dot monorail"></span>Monorail East</td><td>Phases one and two, 22 stations.</td></tr>
+          <tr><td><span class="dot brt"></span>BRT</td><td>The BRT ring, 29 operating stations.</td></tr>
+          <tr><td><span class="dot bus"></span>Bus and minibus</td><td>Close to 1,000 routes covering Greater Cairo's transport networks, and lines may change between updates.</td></tr>
+          <tr><td><span class="dot monorail"></span>Monorail West</td><td>Shown for information only, not used in journey planning.</td></tr>
         </tbody>
       </table>
     </div>
+    <p class="small muted">No timetables or headways in the data, so the app shows no confirmed arrival time.</p>
   </div>
 </section>
 
@@ -89,9 +90,9 @@
     <h2>How to read the map</h2>
     <ul class="list">
       <li>The map is schematic: segments between stops are straight lines, not the real rail or road path.</li>
-      <li>Only stops with coordinates are drawn.</li>
-      <li>The bundled background is simplified and includes the Nile and the main roads. It is derived from OpenStreetMap data and is not a complete basemap.</li>
-      <li>The OpenStreetMap tile layer is optional, loaded only in online mode when switched on, and only for the visible area.</li>
+      <li>The map does not show everything: some stops and segments are not drawn.</li>
+      <li>The bundled background is simplified, derived from OpenStreetMap data, and is not a complete basemap.</li>
+      <li>The OpenStreetMap tile layer is optional and loads only in online mode.</li>
       <li>Walking links between stations are not inferred.</li>
     </ul>
   </div>
@@ -107,7 +108,7 @@
 <section class="block">
   <div class="wrap">
     <h2>Names and languages</h2>
-    <p>Station, line and place names are shown in Arabic and English, with Arabic aliases for search. Digits in input and display are normalised to 0 to 9. Some deep naming states remain uncovered, and they are recorded in the project.</p>
+    <p>Station, line and place names are shown in Arabic and English, with Arabic aliases for search.</p>
   </div>
 </section>
 

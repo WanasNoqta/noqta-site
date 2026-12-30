@@ -68,11 +68,11 @@
     <h2>The journey path</h2>
     <p class="lede">What happens in the application, from entering a starting point to following a journey.</p>
     <ol class="steps">
-      <li><h3>Starting point</h3><p>By station, line or place name, with the "My location" button, or by typed coordinates.</p></li>
-      <li><h3>Destination</h3><p>By name in Arabic or English, by a Google Maps link read on the device and not sent anywhere, or by coordinates. A point outside the network is accepted, shown as a point with no station and no computed route, and restored after a restart.</p></li>
-      <li><h3>Available journeys</h3><p>Direct journeys, and journeys with one or two transfers at most, ranked by stop and transfer counts only.</p></li>
-      <li><h3>Journey details</h3><p>Each journey lists its steps: the mode, the line, the number of stops and the estimated time for each leg. Only legs with coordinates are drawn on the map.</p></li>
-      <li><h3>Pinning and shortcuts</h3><p>A journey can be pinned to follow it, Home and Work shortcuts saved, and the last selection restored. These items are stored on the device.</p></li>
+      <li><h3>Starting point</h3><p>By station, line or place name, or with the "My location" button.</p></li>
+      <li><h3>Destination</h3><p>By name in Arabic or English, by a Google Maps link read on the device and not sent anywhere.</p></li>
+      <li><h3>Available journeys</h3><p>Direct journeys and journeys with one or two transfers; where no shorter journey exists, journeys with three or four transfers are shown with their count.</p></li>
+      <li><h3>Journey details</h3><p>Each journey lists its steps: the mode, the line, the number of stops and the estimated time for each leg.</p></li>
+      <li><h3>Pinning and shortcuts</h3><p>A journey can be pinned to follow it, Home and Work shortcuts saved, and the last selection restored.</p></li>
     </ol>
   </div>
 </section>
@@ -82,11 +82,11 @@
     <h2>What the application does not do</h2>
     <p class="lede">Deliberate limits, stated as they are in the application.</p>
     <ul class="list">
-      <li><strong>The time is an estimated range, not a guaranteed one.</strong> The application shows a range such as "20 to 30 minutes", built on stated assumptions covering riding, walking and waiting, and it marks some distances and walking paths as estimates.</li>
+      <li><strong>The time is an estimated range, not a guaranteed one.</strong> The application shows a range such as "20 to 30 minutes", built on stated assumptions covering riding, walking and waiting.</li>
       <li><strong>It does not describe journeys as fastest or cheapest.</strong> Ranking is by stop and transfer counts only.</li>
-      <li><strong>It does not compute a walking route</strong> between the point and the station. The point is shown with the nearest station by straight line.</li>
-      <li><strong>The fare is an estimate.</strong> It is shown in Egyptian pounds where fare data exists for the journey, shown as unavailable where it does not, and never guessed.</li>
-      <li><strong>It does not search a written street address.</strong> The available inputs are names, map links, and coordinates.</li>
+      <li><strong>It does not compute an actual walking route</strong> between the point and the station. The point is shown with the nearest station by straight line, and the walk time is estimated and added to the time range as an estimate.</li>
+      <li><strong>The fare is an estimate.</strong> It is the sum of the published per-leg estimates, shown as a floor where a leg has no published fare, and never guessed.</li>
+      <li><strong>It does not search a written street address.</strong> The available inputs are names and map links.</li>
     </ul>
   </div>
 </section>
@@ -94,8 +94,6 @@
 <section class="block">
   <div class="wrap">
     <h2>Fares</h2>
-    <p>The application shows an estimated fare in Egyptian pounds where fare data exists for the journey, and shows it as unavailable where it does not, never as zero. The fare is an estimate, set by the operator's tariff, and may change.</p>
-    <p>It also shows an estimated time range for the journey, such as "20 to 30 minutes", together with the assumptions behind it: riding time, walking and waiting. The range is an estimate, not a guaranteed time.</p>
     <p class="small muted mt">Official subscription prices for the metro, the LRT and Monorail East are shown on the <a href="subscriptions.html">Subscriptions page</a>, with their source and date.</p>
   </div>
 </section>
@@ -103,7 +101,7 @@
 <section class="block">
   <div class="wrap">
     <h2>Bus arrival reports</h2>
-    <p>Each bus leg in a journey result carries one button: "Bus arrived? Report it". Tapping it asks for location permission, takes one foreground position fix, and sends one report for that leg's boarding stop and route. The report is accepted only if the rider is within 250 metres of the stop, and the server answers 202 without saying whether a quorum formed. Every refusal has a readable message: no permission, no fix, no connection, already reported, daily caps exceeded, too far, or an unsupported stop or route. Nothing is sent without the tap, and nothing is sent when permission is refused.</p>
+    <p>Each bus leg in a journey result carries one button: "Bus arrived? Report it". Tapping it asks for location permission, takes one foreground position fix, and sends one report for that leg's boarding stop and route. The report is accepted only if the rider is within 250 metres of the stop. Nothing is sent without the tap, and nothing is sent when permission is refused.</p>
   </div>
 </section>
 
