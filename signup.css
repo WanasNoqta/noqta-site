@@ -81,3 +81,7 @@
   .signup-btn { background: var(--accent); border-color: var(--accent); color: #0F2B46; }
   .signup-btn:hover { filter: brightness(1.06); }
 }
+
+.signup-consent { margin: 4px 0 0; font-size: .85rem; line-height: 1.7; color: var(--text-muted); }
+.signup-consent a { color: var(--link); text-decoration: underline; }
+.signup-consent a:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
